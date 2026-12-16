@@ -1001,7 +1001,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/qa/a7.html` | support/qa/search.html |
 | `/support/qa/a9.html` | support/qa/search.html |
 
-## External links (redirected to Wayback Machine) (189)
+## External links (redirected to Wayback Machine) (186)
 
 | target | referenced by |
 | --- | --- |
@@ -1045,9 +1045,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `http://www.dd-on.jp/pkg/s2_limitededition/` | info/detail/1/1274/index.html |
 | `http://www.dd-on.jp/pkg/s3_limitededition/` | info/detail/2/1558/index.html, info/detail/2/1689/index.html |
 | `http://www.dd-on.jp/policy/purchase/` | info/detail/1/127/index.html |
-| `http://www.dd-on.jp/starting/ps3.html` | support/inquiry/index.html |
-| `http://www.dd-on.jp/starting/ps4.html` | support/inquiry/index.html |
-| `http://www.dd-on.jp/starting/win.html#step2` | info/detail/1/127/index.html |
 | `http://www.dd-on.jp/test/alpha/` | info/detail/1/25/index.html, info/detail/1/57/index.html |
 | `http://www.elecom.co.jp/support/list/game/dd-on/index.html` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `http://www.famitsu.com/serial/ddo/` | info/detail/0/40/index.html, info/detail/4/40/index.html |

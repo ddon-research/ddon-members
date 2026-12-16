@@ -261,6 +261,12 @@ function processMdx(src, onText, tr) {
     }
   }
   flushText(body.length);
+  if (tr) {
+    out = out.replace(
+      /href="(https:\/\/ddon-research\.github\.io\/ddon-(?:manual|shop|starting)\/)(?!en\/)([^"]*)"/g,
+      'href="$1en/$2"'
+    );
+  }
   return fm + out;
 }
 

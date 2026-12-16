@@ -70,8 +70,8 @@ const config = {
         items: [
           { type: 'custom-membersDropdown', to: '/', label: english ? 'Members Site' : 'メンバーサイト', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
           { type: 'html', position: 'left', value: tab('レスタニアニュース', 'Lestania News') },
-          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + manualHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Manual' : 'マニュアル') + '</a>' },
-          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + shopHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Shop' : 'ショップ') + '</a>' },
+          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + manualHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Play Manual' : 'プレイマニュアル') + '</a>' },
+          { type: 'html', position: 'left', value: '<a class="gnavi-tab" href="' + shopHref + '" target="_blank" rel="noopener noreferrer">' + (english ? 'Shop & Goods' : 'ショップ＆グッズ') + '</a>' },
           { type: 'html', position: 'left', value: tab('マイページ', 'My Page') },
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
           { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + baseUrl + 'info/special/app_companion/top" target="_blank" rel="noopener noreferrer">' + (english ? 'Official App' : '公式アプリ') + '</a>' },

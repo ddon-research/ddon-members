@@ -19,6 +19,22 @@ const staticCommon = path.join(staticDir, 'common');
 const baseUrl = (process.env.DDON_MEMBERS_BASE_URL || '/ddon-members/').replace(/\/?$/, '/');
 const manualWebBase = 'https://ddon-research.github.io/ddon-manual/';
 const shopWebBase = 'https://ddon-research.github.io/ddon-shop/';
+const startingWebBase = 'https://ddon-research.github.io/ddon-starting/';
+
+function resolveStartingUrl(u) {
+  const m = /^(?:https?:)?\/\/www\.dd-on\.jp(?::80)?(\/[^?#]*)?([?#].*)?$/i.exec((u || '').trim());
+  if (!m) return null;
+  const p = m[1] || '/';
+  const tail = m[2] || '';
+  const frag = tail.includes('#') ? '#' + tail.split('#')[1] : '';
+  if (p === '/' || p === '/index.html') return startingWebBase + frag;
+  const sm = /^\/starting(?:\/(index|ps4|ps3|win|netcafe)(?:\.html)?)?\/?$/i.exec(p);
+  if (sm) {
+    const sub = sm[1] && sm[1].toLowerCase() !== 'index' ? 'starting/' + sm[1].toLowerCase() : 'starting';
+    return startingWebBase + sub + frag;
+  }
+  return null;
+}
 
 const ytStatusPath = path.join(root, 'src', 'data', 'youtube-status.json');
 const YT_STATUS = fs.existsSync(ytStatusPath)
@@ -151,6 +167,8 @@ function resolveLink(href, fromRel) {
       const hashPart = trimmed.includes('#') ? '#' + trimmed.split('#')[1] : '';
       return resolveLink((m[1] || '/') + hashPart, fromRel);
     }
+    const st = resolveStartingUrl(trimmed);
+    if (st) return { kind: 'starting', to: st };
     return { kind: 'external', to: trimmed };
   }
   const [rawPath, frag] = trimmed.split('#');
@@ -332,6 +350,9 @@ function jsx(n, fromRel) {
     }
     if (r.kind === 'shop') {
       return `<a href=${JSON.stringify(shopWebBase + r.slug + r.frag)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
+    }
+    if (r.kind === 'starting') {
+      return `<a href=${JSON.stringify(r.to)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
     }
     if (r.kind === 'anchor') return `<a href=${JSON.stringify(r.to)}${rest}>${kids()}</a>`;
     if (r.kind === 'missing') {
@@ -818,18 +839,20 @@ for (const comp of ['component/base/headerContents.html', 'component/base/footer
   let cTxt = readMaybeGz(srcComp)
     .replace(/<div class="ipBanner">[\s\S]*?<\/div>\s*/i, '')
     .replace(/(href)\s*=\s*(["'])\/(common|info|support|favicon\.ico)/gi, `$1=$2${baseUrl}$3`)
-    .replace(/(src)\s*=\s*(["'])\/(common|info|support|favicon\.ico)/gi, (m, a, q, rest) => {
+    .replace(/(src)\s*=\s*(["'])\/((?:common|info|support|favicon\.ico)[^"']*)\2/gi, (m, a, q, rest) => {
       if (rest.startsWith('common/img/')) {
         const res = resolveArchiveAsset('/' + rest, comp);
-        if (res && !res.missing) { copyWebImage(res); return `${a}=${q}${baseUrl}img/${res.rel}`; }
+        if (res && !res.missing) { copyWebImage(res); return `${a}=${q}${baseUrl}img/${res.rel}${q}`; }
       }
-      return `${a}=${q}${baseUrl}${rest}`;
+      return `${a}=${q}${baseUrl}${rest}${q}`;
     })
     .replace(/(href|src)\s*=\s*(["'])\/manual\//gi, `$1=$2${manualWebBase}`)
     .replace(/(href|src)\s*=\s*(["'])\/shop\//gi, `$1=$2${shopWebBase}`)
     .replace(/(href|src)\s*=\s*(["'])\/["']/gi, `$1=$2${baseUrl}$2`)
     .replace(/https?:\/\/[^\s"'<>]+/gi, (u) => {
       if (u.startsWith('https://ddon-research.github.io') || u.startsWith('https://web.archive.org')) return u;
+      const st = resolveStartingUrl(u);
+      if (st) return st;
       return 'https://web.archive.org/web/*/' + u;
     });
   const dstComp = path.join(staticDir, comp);
@@ -918,6 +941,8 @@ function sanitizeSpecialHtml(txt, relInSpecial) {
       if (isNav) {
         const yt = resolveYoutubeUrl(u);
         if (yt.isYoutube) return `${attrName}=${q}${yt.url}${q}`;
+        const st = resolveStartingUrl(u);
+        if (st) return `${attrName}=${q}${st}${q}`;
         return `${attrName}=${q}https://web.archive.org/web/*/${u.startsWith('//') ? 'https:' + u : u}${q}`;
       }
       return `${attrName}=${q}${q}`;
