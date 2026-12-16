@@ -255,6 +255,13 @@ function resolveLink(href, fromRel) {
   if (resolved === '/support/bug' || resolved === '/support/bug/') {
     return { kind: 'page', to: '/support/bug/new' + hashStr, docId: 'support/bug/new' };
   }
+  // Direct links to archived/recovered images or assets (e.g. clickable zoom images in notices)
+  if (/\.(png|jpe?g|gif|webp|bmp|svg|pdf)$/i.test(resolved)) {
+    const asset = resolveArchiveAsset(resolved, fromRel);
+    if (asset && !asset.missing) {
+      return { kind: 'asset', asset };
+    }
+  }
   return { kind: 'missing', to: resolved };
 }
 
@@ -391,6 +398,10 @@ function jsx(n, fromRel) {
     }
     if (r.kind === 'starting' || r.kind === 'netcafe') {
       return `<a href=${JSON.stringify(r.to)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
+    }
+    if (r.kind === 'asset') {
+      copyWebImage(r.asset);
+      return `<a href=${JSON.stringify(baseUrl + 'img/' + r.asset.rel)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
     }
     if (r.kind === 'anchor') return `<a href=${JSON.stringify(r.to)}${rest}>${kids()}</a>`;
     if (r.kind === 'missing') {

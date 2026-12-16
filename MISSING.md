@@ -499,7 +499,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/img/launcher_inquiry_rq.jpg` | support/inquiry.html |
 | `/support/img/launcher_support_qr.gif` | support/inquiry.html |
 
-## Missing pages (119)
+## Missing pages (116)
 
 | target | referenced by |
 | --- | --- |
@@ -555,9 +555,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/2/898` | info/detail/2/896/index.html |
 | `/info/detail/4/425` | info/detail/4/439/index.html |
 | `/info/u/image/1126_11.jpg` | info/detail/1/1126/index.html |
-| `/info/u/image/1462_2.jpg` | info/detail/4/1462/index.html |
-| `/info/u/image/1462_3.jpg` | info/detail/4/1462/index.html |
-| `/info/u/image/1462_4.jpg` | info/detail/4/1462/index.html |
 | `/info/u/image/2327_1.jpg` | info/detail/2/2327/index.html |
 | `/info/u/image/2327_2.jpg` | info/detail/2/2327/index.html |
 | `/info/u/image/2327_3.jpg` | info/detail/2/2327/index.html |
