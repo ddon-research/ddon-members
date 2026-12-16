@@ -1,0 +1,1 @@
+/* Fallback stub (unarchived script) */

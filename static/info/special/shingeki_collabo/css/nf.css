@@ -1,0 +1,112 @@
+@charset "UTF-8";
+
+/*
+ * $background
+ * 変更しない場合はそのままで問題ありません。
+*/
+#wrap .wrap_inr{
+	background:none !important;
+	background-color:#dedddd;
+}
+
+#headerVisual{display:none;}
+/*メインコンテンツ内のpadding*/
+
+/* ================================================================================
+ *
+ * キャンペーン用style
+ *
+ ================================================================================ */
+#campaignContents {
+	background:#191919;
+	width:680px;
+	overflow:hidden;
+}
+
+#campaignContents * {
+	display:none;
+}
+
+
+/***********************************************
+ メイン
+***********************************************/
+#main {
+	display:block;
+	background:url(../img/nf/main.jpg);
+	width:680px;
+	height:400px;
+}
+/***********************************************
+ ロット
+***********************************************/
+#lot {
+	display:block;
+}
+#lot .box_1 {
+	display:block;
+	background:url(../img/nf/lot_1.jpg);
+	width:680px;
+	height:840px;
+}
+#lot .box_2 {
+	display:block;
+	background:url(../img/nf/lot_2.jpg);
+	width:680px;
+	height:1400px;
+}
+#lot #campaign {
+	display:block;
+	background:url(../img/nf/campaign.jpg);
+	width:654px;
+	height:394px;
+	margin:0 auto;
+}
+#lot .btn {
+	display:block;
+}
+#lot .btn a {
+	display:block;
+	background:url(../img/nf/btn_lot.png);
+	width:382px;
+	height:75px;
+	margin:10px auto;
+}
+/***********************************************
+ イベント
+***********************************************/
+#event {
+	display:block;
+	margin-top:20px;
+}
+#event .box_1 {
+	display:block;
+	background:url(../img/nf/event_1.jpg);
+	width:680px;
+	height:1060px;
+}
+#event .box_2 {
+	display:block;
+	background:url(../img/nf/event_2.jpg);
+	width:680px;
+	height:504px;
+}
+#event .btn {
+	display:block;
+}
+#event .btn a {
+	display:block;
+	background:url(../img/nf/btn_event.png);
+	width:382px;
+	height:75px;
+	margin:10px auto;
+}
+/***********************************************/
+#campaignContents p.copyright {
+	display:block;
+	margin:10px;
+	font-size:14px;
+	line-height:1.6em;
+	text-align:center;
+	color:#fff;
+}

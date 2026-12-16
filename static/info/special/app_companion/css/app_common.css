@@ -1,0 +1,69 @@
+/* CSS Document */
+
+#wrap_campaign{background: url(../img/bg.jpg) center top; min-width: 750px; position: relative;}
+	#wrap_campaign>*{position: relative;}
+	#wrap_campaign:before{content: ' '; display: block; width: 100%; min-width: 750px; height: 1136px; overflow: hidden; position: absolute; left: 0; top: 0; background: url(../img/bg_x.jpg) repeat-x center top;}
+
+#campaignContents{width: 100%; background: url(../img/bg_y.jpg) repeat-y center top;}
+
+#fv{position: absolute; left: 0; top: 0; width: 100%; height: 960px; background: url(../img/fv.jpg) no-repeat center top;}
+	#fv h1{visibility: hidden;}
+
+.main{position: relative; padding-top: 740px;}
+
+.dl_btns{text-align: center; padding: 15px 0 25px;}
+	.dl_btns h2{text-indent: -9999em; background: no-repeat center top; width: 100%; height: 38px; padding-bottom: 25px;}
+	.dl_btns a{display: inline-block; background: no-repeat 0px 0px; height: 94px; margin: 5px; text-indent: -9999em;}
+	.dl_btns a.gp{background-image: url(../img/btn_gp.png); width: 307px;}
+	.dl_btns a.as{background-image: url(../img/btn_as.png); width: 316px;}
+	.dl_btns#top_dl_btns h2{background-image: url(../img/lbl_top_dl.png);}
+	.dl_btns#btm_dl_btns h2{background-image: url(../img/lbl_btm_dl.png);}
+
+#app_read{width: 100%; height: 306px; background: url(../img/read.png) no-repeat center top; padding: 15px 0;}
+	#app_read p{display: none;}
+
+.app_guide{padding: 25px 0;}
+.app_guide h2{text-indent: -9999em; background: no-repeat center top; width: 100%; height: 68px;}
+.app_guide h3,
+.app_guide p{padding: 8px 0; color: #220303 !important; text-shadow: 0px 0px 4px rgba(190,152,77,0.8);}
+.app_guide h3{font-size: 24px; line-height: 30px; font-family: 'Times New Roman',Times,"ヒラギノ明朝 Pro W6","Hiragino Mincho Pro","HGS明朝B","ＭＳ Ｐ明朝",serif;}
+.app_guide p{font-size: 20px !important; line-height: 28px !important;}
+.app_guide .inner{position: relative; overflow: hidden; width: 640px; margin: 0 auto;}
+	.app_guide .inner>div{float: left; position: relative;}
+	.app_guide .inner>div.ss{padding: 5px; width: 290px;}
+	.app_guide .inner>div.ss:after{content: ' '; display: block; width: 300px; height: 524px; position: absolute; left: 0px; top: 0px; background: url(../img/ss_frame.png) no-repeat 0px 0px;}
+	.app_guide .inner>div.ss p{font-size: 12px !important; line-height: 12px !important;}
+	.app_guide .inner>div.txt{padding:10px; width: 320px;}
+.app_guide#app_guide_Calendar h2{background-image: url(../img/ttl_calendar.png);}
+.app_guide#app_guide_Craft h2{background-image: url(../img/ttl_craft.png);}
+.app_guide#app_guide_Bazaar h2{background-image: url(../img/ttl_bazaar.png);}
+
+#about{padding: 15px;}
+	#about section{
+		margin: 30px auto; padding: 40px 0; width: 640px; position: relative; background: url(../img/read_ptn.jpg);
+			 -moz-box-shadow:0px 0px 16px 2px rgba(152,125,55,0.8) inset;
+		-webkit-box-shadow:0px 0px 16px 2px rgba(152,125,55,0.8) inset;
+						box-shadow:0px 0px 16px 2px rgba(152,125,55,0.8) inset;
+			 -moz-border-radius:5px;
+		-webkit-border-radius:5px;
+						border-radius:5px;
+	}
+		#about section .deco-frame{position: absolute; left: 4px; top: 5px; right: 4px; bottom: 5px;}
+			#about section .deco-frame>*{position: absolute; background: url(../img/read_deco.png) no-repeat; width: 56px; height: 52px; }
+			#about section .deco-frame .lt{left: 0; top: 0; background-position: 0px -6px;}
+			#about section .deco-frame .t{width: auto; height: 6px; left: 56px; top: 4px; right: 56px; background-position: 0px 0px; background-repeat: repeat-x;}
+			#about section .deco-frame .rt{right: 0; top: 0; background-position: -56px -6px;}
+			#about section .deco-frame .lb{left: 0; bottom: 0; background-position: -112px -6px;}
+			#about section .deco-frame .b{width: auto; height: 6px; left: 56px; bottom: 4px; right: 56px; background-position: 0px -58px; background-repeat: repeat-x;}
+			#about section .deco-frame .rb{right: 0; bottom: 0; background-position: -168px -6px;}
+		#about section .inner{padding:0 40px; position: relative;}
+			#about section h3,
+			#about section td{font-size: 24px; line-height: 30px; padding: 8px 0; color: #220303; text-shadow: 0px 0px 4px rgba(190,152,77,0.8);}
+			#about section td{text-align: left; vertical-align: top;}
+			#about section td:first-child{text-align: right;}
+			#about ul{width: 100%; color: #220303; text-shadow: 0px 0px 4px rgba(190,152,77,0.8); font-size: 18px; line-height: 24px; text-align: left; padding: 4px;}
+				#about li{text-indent: -1em; padding-left: 1em; padding-top: 4px;}
+				#about li a{text-decoration: underline; color: #DB4502;}
+				#about li span{font-size: 60%;}
+
+#footer{margin-top: 0;}

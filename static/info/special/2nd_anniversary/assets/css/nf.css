@@ -1,0 +1,54 @@
+/* Fallback stylesheet for 2nd_anniversary (pc.css not captured on Wayback) */
+#confetti { display: none !important; }
+.ie8 { display: none !important; }
+#wrap, #wrap_campaign {
+  width: 100%;
+  min-height: 100vh;
+  background: #141210;
+  color: #e8e2d5;
+  padding-bottom: 40px;
+}
+#stage { max-width: 960px; margin: 0 auto; text-align: center; }
+#stage .mv img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+#sns ul {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  margin: 12px auto;
+  padding: 0;
+}
+#main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+#main .main-inner { text-align: center; margin-bottom: 24px; }
+#main .main-inner h1.logo { display: none; }
+#main .main-inner img { width: auto; max-width: 100%; height: auto; }
+#mainContents .sec { max-width: 920px; margin: 0 auto 32px; text-align: center; }
+#mainContents .hdg-l2 { font-size: 24px; color: #f0dfaa; margin: 16px 0 8px; }
+#mainContents .comment { line-height: 1.7; margin-bottom: 16px; }
+#eventList ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+#eventList li { width: 215px; background: rgba(30,27,24,0.9); border: 1px solid #4a4130; padding: 6px; }
+#eventList li a { color: #f0dfaa; text-decoration: none; font-size: 12px; display: block; }
+#eventList li img { width: 100%; height: auto; display: block; margin-bottom: 4px; }
+.massageBox {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  text-align: left;
+  background: rgba(26,24,21,0.9);
+  border: 1px solid #4a4130;
+  padding: 16px;
+  margin: 0 auto 14px;
+  line-height: 1.7;
+}
+.massageBox .image { flex: 0 0 160px; }
+.massageBox .image img { width: 100%; height: auto; display: block; }
+.deco, .chara-mandragora, .next-img { display: inline-block; margin: 6px; }
+.deco img, .chara-mandragora img, .next-img img { max-height: 140px; width: auto; }

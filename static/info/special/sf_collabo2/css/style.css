@@ -1,0 +1,112 @@
+@charset "UTF-8";
+
+/*
+ *
+ * $下ボタン
+ *
+ *
+*/
+#campaignBtn{
+	width:300px;
+	margin:0 auto;
+}
+/* 横幅 680px以下 */
+@media screen and (max-width: 679px) {
+	
+}
+
+
+/*
+ *
+ * $キャンペーン用style
+ *
+ *
+*/
+.main{text-align:left;}
+
+
+#PC .contentBox{padding:0 20px;}
+#SP .contentBox{padding:0;}
+#NF .contentBox{width:640px; margin:0 auto;}
+
+.contentBox img{vertical-align:bottom;}
+.contentBox .alt{
+	position:absolute;
+	width:0;
+	height:0;
+	overflow:hidden;
+}
+
+.head h1{width:100%;}
+.head h1 img{width:100%;}
+
+
+.event1{position:relative; width:100%;}
+.event1 h2{width:100%;}
+.event1 h2 img{width:100%;}
+
+.event1 a.btn{position:relative; display:block; width:100%; max-width:640px; margin:8px auto;}
+#PC .event1 a.btn{opacity:0.8;}
+	#PC .event1 a.btn:hover{opacity:1;}
+
+
+.event2{margin-top:16px; margin-bottom:16px;}
+.event2 h2{width:100%; text-align:center;}
+.event2 h2 img{width:100%; max-width:640px;}
+
+.event2 ul{list-style:none; margin:0; line-height:0;}
+.event2 ul li{display:inline-block; width:48%; padding:0.7% 1%;}
+#SP .event2 ul li{display:block; width:97%; padding:1.5%;}
+.event2 ul li div{
+	position:relative;
+	width:100%;
+	border-radius:0;
+	border-bottom-left-radius:16px;
+	border-top-right-radius:8px;
+	border:1px solid #ca6;
+	border-top:1px solid #5E3E00;
+	border-right:1px solid #77581B;
+	border-bottom:1px solid #FFDF5D;
+	overflow:hidden;
+	display:block;
+	-webkit-box-shadow:0px 0px 6px 0px rgba(255,254,197,0.4);
+	box-shadow:0px 0px 6px 0px rgba(255,254,197,0.4);
+}
+
+.event2 ul li div:before{
+	position:absolute;
+	top:0;
+	left:0;
+	content:"";
+	width:100%;
+	height:100%;
+	-webkit-box-shadow:0px 0px 8px #000 inset,0px 0px 6px #000 inset,0px 0px 4px #000 inset;
+	box-shadow:0px 0px 8px #000 inset,0px 0px 6px #000 inset,0px 0px 4px #000 inset;
+}
+.event2 ul li p.close{
+	position:relative;
+	width:100%;
+	border-radius:5px;
+	border:1px solid #888;
+	overflow:hidden;
+	display:block;
+}
+.event2 ul li img{width:100%;}
+
+
+.noteBox{margin-top:20px;}
+.noteBox h2{
+font-size:110%;
+font-weight:bold;
+color:#a39a72;
+text-align:center;
+padding:24px 10px 24px;
+margin:0;
+line-height:140%;
+background:url(/ddon-members/img/common/img/parts/_parts_informationArticle_h2_pc.jpg) no-repeat center bottom;
+}
+.noteBox ul{list-style:disc; margin-left:1em; padding:0.5em 1em;}
+.noteBox ul li{font-size:100%; text-align:left; line-height:130%; margin:0; color:#d5d4d4; margin-top:0.5em;}
+.noteBox ul li:first-child{margin-top:0;}
+
+p.copySF{font-size:85%; margin:1em; text-align:center;}

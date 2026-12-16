@@ -1,0 +1,92 @@
+@charset "UTF-8";
+
+/*
+ * $background
+ * 変更しない場合はそのままで問題ありません。
+*/
+#wrap .wrap_inr{
+	background:none !important;
+	background-color:#dedddd;
+}
+
+#headerVisual{display:none;}
+/*メインコンテンツ内のpadding*/
+
+/* ================================================================================
+ *
+ * キャンペーン用style
+ *
+ ================================================================================ */
+#campaignContents {
+	background:#282000;
+	width:680px;
+	overflow:hidden;
+}
+
+#campaignContents * {
+	display:none;
+}
+
+
+/***********************************************
+ メイン
+***********************************************/
+#main {
+	display:block;
+	background:url(../img/nf/main.jpg);
+	width:680px;
+	height:580px;
+}
+/***********************************************
+ ロット
+***********************************************/
+#lot {
+	display:block;
+	background:url(../img/nf/lot.jpg);
+	width:680px;
+	height:1560px;
+}
+/***********************************************
+ イベント
+***********************************************/
+#event {
+	display:block;
+	background:url(../img/nf/event.jpg);
+	width:680px;
+	height:1340px;
+}
+/***********************************************
+ ボタン
+***********************************************/
+#campaignContents .btn {
+	position:relative;
+	width:600px;
+	height:120px;
+	margin:0 auto 20px;
+	display:block;
+}
+#campaignContents .btn * { display:block; }
+	.btn .btnBG {
+		position:absolute;
+		top:13px;
+		left:42px;
+		background:#000;
+		width:516px;
+		height:94px;
+	}
+	.btn a {
+		position:absolute;
+		top:0; left:0;
+		width:100%;
+		height:100%;
+	}
+	.btn a:after {
+		content:"";
+		position:absolute;
+		top:49px;
+		left:-10px;
+		background:url(../img/btn_arrow.png) no-repeat;
+		width:92px;
+		height:22px;
+		display:block;
+	}

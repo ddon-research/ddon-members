@@ -1,0 +1,76 @@
+/* Fallback stylesheet for season2_3 (pc.css/nf.css/sp.css not captured on Wayback) */
+.ie8 { display: none !important; }
+#wrap { background: #121110; color: #e8e2d5; padding-bottom: 40px; }
+#season2_3 { max-width: 980px; margin: 0 auto; padding: 12px 16px; }
+#navi ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 10px;
+  background: rgba(28, 25, 21, 0.94);
+  border: 1px solid #4a4130;
+}
+#navi ul li a {
+  display: inline-block;
+  padding: 5px 10px;
+  color: #f0dfaa;
+  background: #23201b;
+  border: 1px solid #524734;
+  font-size: 12px;
+  text-decoration: none;
+}
+#navi ul li a:hover { background: #342f26; color: #fff6d6; }
+#mv .inr { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-start; margin-bottom: 24px; }
+#mv .leftBox img { max-width: 100%; height: auto; display: block; margin-bottom: 8px; }
+#mv_season_final ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 20px; }
+#mv_season_final li { margin-bottom: 6px; }
+#mv_season_final li a { color: #f0dfaa; font-size: 13px; }
+.contentsBox, #sec_movie {
+  margin: 0 0 24px;
+  padding: 18px 20px;
+  background: rgba(22, 20, 18, 0.94);
+  border: 1px solid #443b2b;
+  color: #e8e2d5;
+}
+.contentsBox h2.title, #sec_movie h2.title {
+  font-size: 20px;
+  color: #f0dfaa;
+  margin: 0 0 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #4a4130;
+}
+.contentsBox h3 { font-size: 16px; color: #dcd0aa; margin: 12px 0 6px; }
+.contentsBox p { line-height: 1.7; margin: 4px 0 10px; }
+.contentsBox a { color: #f0dfaa; }
+.contentsBox img { max-width: 100%; height: auto; display: block; margin: 8px 0; }
+.s23-movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+.s23-movie-card h3 { font-size: 15px; color: #f0dfaa; margin: 0 0 8px; }
+#season2_3 .youtubeBox {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  padding-bottom: 0;
+  margin: 12px auto;
+  background: #000;
+}
+#season2_3 .youtubeBox iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  border: 0;
+}
+.customSkillBox { margin-bottom: 24px; }
+html, body { background: #121110; min-height: 100%; }
+a { color: #f0dfaa; }
+a:visited { color: #d4c08a; }
+a:hover { color: #fff6d6; }
+#season2_3 img, #wrap img { width: auto; max-width: 100%; height: auto; }

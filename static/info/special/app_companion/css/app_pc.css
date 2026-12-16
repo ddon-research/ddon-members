@@ -1,0 +1,14 @@
+/* CSS Document */
+
+
+	#parts_sns{position:fixed;top:100px;right:0; z-index: 10000;}
+		#parts_sns ul{}
+			#parts_sns ul li{width:60px;height:60px; background:#fff;margin:0 3px 3px 0;border-radius:10px;}
+				#parts_sns ul li a{
+					width:60px;height:60px;display:block;text-indent:-9999px;background:url(../img/parts_sns.jpg) no-repeat;background-size:180px 60px;border:2px solid #fff;border-radius:10px;box-sizing:border-box;
+					transition-property:all;transition-duration:0.3s;transition-timing-function:ease;
+				}
+					#parts_sns ul li a:hover{opacity:0.6;}
+				#parts_sns ul li.twitter a{ background-position:0 0;}
+				#parts_sns ul li.facebook a{ background-position:-60px 0;}
+				#parts_sns ul li.line a{ background-position:-120px 0;}

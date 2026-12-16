@@ -1,0 +1,2 @@
+function trackEvent(){}
+function trackPageView(){}

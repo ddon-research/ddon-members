@@ -1,0 +1,200 @@
+@charset "UTF-8";
+/*
+ *
+ * $body
+ *
+*/
+body{background:#000;}
+.clear{ clear:both;}
+/* ======================================================
+ * $wrap
+====================================================== */
+#wrap{width:100%;overflow:hidden;position:relative;}
+
+/* ======================================================
+ * $header
+====================================================== */
+#header{display:none;}
+
+/* ======================================================
+ * $.sub-title
+====================================================== */
+h2.sub-title{width:100%;height:29px;border:1px solid #29261c;border-width:1px 0;text-indent:-9999px;}
+/* ======================================================
+ * $footerContents
+====================================================== */
+#footerContents{}
+
+/* ======================================================
+ * $footerLink
+====================================================== */
+#footerLink{display:none;}
+
+/* ======================================================
+ * $p5
+====================================================== */
+#p5{width:610px;margin: 25px auto 0;position:relative;z-index:10;}
+
+/* ======================================================
+ * $sns
+====================================================== */
+#sns{display:none;}
+
+/* ======================================================
+ * $menu
+====================================================== */
+#menu{display:none;}
+
+/* ======================================================
+ * $ft-
+====================================================== */
+#ft-back{display:none;}
+#ft-day{display:none;}
+
+/* ======================================================
+ * $stage
+====================================================== */
+#stage{}
+
+/* ======================================================
+ * $top
+====================================================== */
+#top{padding:0 0 15px;}
+#top h2{display:none;}
+#top #top-menu h3{display:none;}
+#top #top-menu .movie{display:none;}
+/* ======================================================
+ * $3day
+====================================================== */
+/* $pv */
+#pv-title{width:100%;height:45px;background:url(../img/nf/pv_title.jpg) no-repeat center center; margin:20px 0 0;}
+#pv .thumb{display:none;}
+/* $gm */
+#gm-title{width:100%;height:45px;background:url(../img/nf/gm_title.jpg) no-repeat center center; margin:0 0 0;}
+#gm img{width:100%;}
+#gm .catch{line-height:0;}
+#gm .read{display:none;}
+/* $refine */
+#refine-title{width:100%;height:45px;background:url(../img/nf/refine_title.jpg) no-repeat center center; margin:0 0 0;}
+#refine .thumb{width:500px;margin: 0 auto;}
+#refine .refine-inr{width:530px;border: 1px solid #494848;padding:15px;background:#141414;margin:5px auto 0;overflow: hidden;}
+#refine .read{font-size:14px;text-align: left;padding:5px 0 0 30px;}
+#refine1-contents .catch{width:500px;height:70px;background:url(../img/refine1-catch.jpg) no-repeat top left;text-indent:-9999px;}
+#refine2-contents .catch{width:500px;height:35px;background:url(../img/refine2-catch.jpg) no-repeat top left;text-indent:-9999px;}
+#refine3-contents .catch{width:500px;height:70px;background:url(../img/refine3-catch.jpg) no-repeat top left;text-indent:-9999px;}
+#refine3{margin: 0 0 20px;}
+
+/* ======================================================
+ * $1day
+====================================================== */
+/* $story */
+#story-title{width:100%;height:45px;background:url(../img/nf/story_title.jpg) no-repeat center center; margin:20px 0 0;}
+#story-inr{display:none;}
+#story-contents{width:100%;}
+#story-contents img{width:100%;}
+#story-contents .read{display:none;}
+#story-contents .catch{ line-height:0;}
+
+/* $dungeon */
+#dungeon-title{width:100%;height:45px;background:url(../img/nf/dungeon_title.jpg) no-repeat center center;}
+#dungeon1-inr,#dungeon2-inr,#dungeon3-inr{display:none;}
+#dungeon1-contents,#dungeon2-contents,#dungeon3-contents{width:100%;}
+#dungeon1-contents img,#dungeon2-contents img,#dungeon3-contents img{width:100%;}
+#dungeon1-contents .name,#dungeon2-contents .name,#dungeon3-contents .name{ line-height:0;}
+#dungeon1-contents .read,#dungeon2-contents .read,#dungeon3-contents .read{display:none;}
+
+/* $enemy */
+#enemy-title{width:100%;height:45px;background:url(../img/nf/enemy_title.jpg) no-repeat center center;}
+#enemy1-inr,#enemy2-inr{display:none;}
+#enemy1-contents,#enemy2-contents{width:100%;}
+#enemy1-contents img,#enemy2-contents img{width:100%;}
+#enemy1-contents .name,#enemy2-contents .name{ line-height:0;}
+#enemy1-contents .read,#enemy2-contents .read{display:none;}
+
+/* ======================================================
+ * $2day
+====================================================== */
+/* $ex */
+#ex-title{width:100%;height:45px;background:url(../img/nf/ex_title.jpg) no-repeat center center; margin:20px 0 0;}
+#ex-inr{display:none;}
+#ex1-contents{width:100%;}
+#ex1-contents img{width:100%;}
+#ex1-contents .read{display:none;}
+#ex1-contents .catch{ line-height:0;}
+#ex2-contents .read{display:none;}
+#ex2-contents .catch{ line-height:0;}
+#ex3-contents .read{display:none;}
+#ex3-contents .catch{ line-height:0;}
+
+/* $ability */
+#ability-title{width:100%;height:45px;background:url(../img/nf/ability_title.jpg) no-repeat center center; margin:20px 0 0;}
+
+#ability-wrap .ability-inr table.ability-table{font-size: 14px;margin: 0 auto;border: 1px solid #464444;border-collapse: collapse;}
+#ability-wrap .ability-inr table.ability-table th{background-color:#000;border: 1px solid #464444; border-width:0 1px; padding:5px;font-size:12px;}
+#ability-wrap .ability-inr table.ability-table td{min-height:55px;background-color:#141414;border: 1px solid #464444; border-width:1px 1px 0; padding:10px;vertical-align:top; position:relative;}
+#ability-wrap .ability-inr table.ability-table td.job{padding:15px 5px 5px;text-align:center;font-size:10px; vertical-align:middle;}
+#ability-wrap .ability-inr table.ability-table td.ability-1{font-size:12px;}
+#ability-wrap .ability-inr table.ability-table td.ability-2{font-size:12px;}
+#ability-wrap .ability-inr table.ability-table td ._ui_jobIcon{margin:0 auto;}
+.ability-table-inr{}
+.ability-table-inr .cell{}
+.ability-table-inr .cell.icon{width:100%;}
+.ability-table-inr .cell.name{width:100%; font-weight:bold;font-size:14px; padding:5px 0 0;}
+.ability-table-inr .cell.read{padding:10px 0 0;}
+._ui_jobIcon{width:29px;height:34px;background:url(../img/nf/common-jobIcon.png) no-repeat;background-size:260px 34px;}
+._ui_jobIcon.fighter{background-position:0px 0px;}
+._ui_jobIcon.hunter{background-position:-29px 0;}
+._ui_jobIcon.priest{background-position:-58px 0;}
+._ui_jobIcon.shieldsage{background-position:-87px 0;}
+._ui_jobIcon.seeker{background-position:-116px 0;}
+._ui_jobIcon.sorcerer{background-position:-145px 0;}
+._ui_jobIcon.elearcher{background-position:-174px 0;}
+._ui_jobIcon.warrior{background-position:-203px 0;}
+._ui_jobIcon.alchemist{background-position:-232px 0;}
+._ui_abilityIcon{width:50px;height:50px;background:url(../img/common-abilityIcon.jpg) no-repeat;margin:0 auto;}
+.ability01{background-position:0px 0px;}
+.ability02{background-position:-50px 0px;}
+.ability03{background-position:-100px 0px;}
+.ability04{background-position:-150px 0px;}
+.ability05{background-position:-200px 0px;}
+.ability06{background-position:0px -50px;}
+.ability07{background-position:-50px -50px;}
+.ability08{background-position:-100px -50px;}
+.ability09{background-position:-150px -50px;}
+
+
+/* ======================================================
+ * $pmenu
+====================================================== */
+#wrap .pmenu{width:680px;height:540px;background:#000;position:fixed;top:0px;left:0px;z-index:11;display:none;}
+#wrap .pmenu .close{width:148px;height:38px;position:absolute;top:15px;right:15px;background:url(../img/nf/pmenu_close.jpg);}
+#wrap .pmenu .close #pclose{width:80px;height:28px;display:block;}
+
+#wrap .pmenu ul{width:80%;margin:160px auto 0;}
+#wrap .pmenu ul li.day3 a{width:100%;border:2px solid #858585;padding:15px 0;margin:0 0 10px;display:block;color:#fff;}
+#wrap .pmenu ul li.day1 a{width:100%;border:2px solid #858585;padding:15px 0;margin:0 0 10px;display:block;color:#fff;}
+#wrap .pmenu ul li.day2 a{width:100%;border:2px solid #858585;padding:15px 0;margin:0 0 10px;display:block;color:#fff;}
+#wrap .pmenu ul li.top a{width:100%;border:2px solid #858585;padding:15px 0;margin:0 0 10px; display:block; color:#fff;}
+
+#wrap #popen{width:148px;height:38px;position:fixed;top:15px;right:15px;background:url(../img/nf/pmenu_open.jpg);z-index:10;}
+#wrap #popen a{width:148px;height:38px;display:block;}
+#wrap #back{width:148px;height:38px;position:fixed;top:15px;left:15px;background:url(../img/nf/pmenu_top.jpg);z-index:10;}
+#wrap #back a{width:148px;height:38px;display:block;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

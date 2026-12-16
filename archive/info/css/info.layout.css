@@ -1,0 +1,150 @@
+@charset "UTF-8";
+
+	
+/*
+ *
+ * $共通
+ *
+ *
+*/
+.info-footerBtn{
+	width:160px;
+	height:37px;
+	margin:10px auto 0;
+}
+	
+/*
+ *
+ * $list
+ *
+ *
+*/
+#info-list{
+	padding:8px 0 0;
+}
+
+/*
+ *
+ * $info-detail
+ *
+ *
+*/
+#info-detail{
+	padding:8px 0 0;
+}
+	
+	#info-detail .imp{
+		width:auto;
+		background:none;
+		text-indent:inherit;
+		color:#fc0467;
+		font-size:70%;
+		position:relative;
+		top:-1px;
+		left:0;
+	}
+	#info-detail .prevBtn{
+		float:left;
+		font-size:85%;
+		float:left;
+		padding:20px 0px 0 15px;
+	}
+		#info-detail .prevBtn a{
+			color:#a39a72;
+			padding:2px 0 0 15px;
+			background:url(../../common/img/parts/_parts_ui_breadcrumb_prev.png) no-repeat left center;
+		}
+		#info-detail .prevBtn a:hover{
+			color:#fff;
+		}
+	#info-detail .nextBtn{
+		float:right;
+		color:#a9a8a6;
+		font-size:85%;
+		float:right;
+		padding:20px 15px 0 0px;
+		
+	}
+		#info-detail .nextBtn a{
+			text-align:right;
+			color:#a39a72;
+			padding:2px 15px 0 0;
+			background:url(../../common/img/parts/_parts_ui_breadcrumb_next.png) no-repeat right center;
+		}
+		#info-detail .nextBtn a:hover{
+			color:#fff;
+		}
+/* 横幅 960px以下 */
+@media screen and (max-width: 679px){
+	#info-detail .prevBtn{
+		padding:10px 0px 0 7px;
+	}
+	#info-detail .nextBtn{
+		padding:10px 7px 0 0px;
+	}
+}
+
+/*
+ *
+ * $info-detail
+ *
+ *
+*/
+#launcher-detail{
+	width:100%;
+	padding:10px 0 0;
+	overflow:hidden;
+	background:#191919;
+}
+	#launcher-detail .informationTitleInr{
+		width:590px;
+	}
+
+	#launcher-detail .informationBody{
+		width:590px;
+	}
+	
+	#launcher-detail .info-detaile_footerBtn{
+		width:190px;
+		height:23px;
+		margin:10px auto 0;
+	}
+	
+	/* ランチャー時の再度ボタン */
+	#launcher-detail ._parts_informationArticle .prevBtn{
+		width:25px;
+		height:100px;
+		position:fixed;
+		top:220px;
+		left:8px;
+		z-index:10;
+	}
+		#launcher-detail ._parts_informationArticle .prevBtn a{
+			width:25px;
+		height:100px;
+		text-indent:-9999px;
+		display:block;
+		background:url(../../common/img/parts/_parts_ui_prevBtnVlong.jpg) no-repeat top left;
+		}
+		#launcher-detail ._parts_informationArticle .prevBtn a:hover{background-position:-25px 0;}
+	
+	#launcher-detail ._parts_informationArticle .nextBtn{
+		width:25px;
+		height:100px;
+		position:fixed;
+		top:220px;
+		right:8px;
+		z-index:10;
+	}
+		#launcher-detail ._parts_informationArticle .nextBtn a{
+			width:25px;
+			height:100px;
+			text-indent:-9999px;
+			display:block;
+			background:url(../../common/img/parts/_parts_ui_nextBtnVlong.jpg) no-repeat top left;
+		}
+		#launcher-detail ._parts_informationArticle .nextBtn a:hover{background-position:-25px 0;}
+
+
+
+

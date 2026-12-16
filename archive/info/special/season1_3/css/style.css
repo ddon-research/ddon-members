@@ -1,0 +1,1094 @@
+@charset "UTF-8";
+
+body{
+	background-image:url(../img/bg.jpg) !important;
+	background-repeat: no-repeat;
+	background-position: 50% 0;
+	background-color:#dedddd;
+	background-attachment:fixed;
+}
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px) {body{background-attachment:scroll;}}
+body#SP{font-family:'ヒラギノ角ゴ Pro W3',Osaka,'Hiragino Kaku Gothic Pro','メイリオ',Meiryo,'ＭＳ Ｐゴシック';}
+p{color:#d5d4d4;}
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px){body{background-size:1050px 470px;}}
+#wrap .wrap_inr{background:none !important;}
+.yellow{color: #fff600;}
+.textC{text-align: center !important;}
+._parts_informationArticle img{margin-bottom:0;}
+h1.contents-hd{width:640px;overflow:hidden;position:relative;}
+h1.contents-hd img{position:absolute;right:0;top:0;z-index:1;}
+@media screen and (max-width: 959px){
+	h1.contents-hd{width:100%;}
+	h1.contents-hd img{position:relative;margin:0 auto;max-width:680px;width:100%;}
+}
+h2.subtitle{width:100%;height:45px;text-indent:-9999px;}
+#season1_3 h3,#season1_3_sub h3{
+    font-size: 110%;font-weight: bold;color: #a39a72;text-align: center;padding: 24px 10px 24px;line-height: 140%;
+    background: url(../../../../common/img/parts/_parts_informationArticle_h2_pc.jpg) no-repeat center bottom;
+}
+@media screen and (max-width: 679px){
+	#season1_3 h3,#season1_3_sub h3 {font-size: 120%;line-height: 130%;padding-top: 12px;background: url(../../../../common/img/parts/_parts_informationArticle_h2.jpg) no-repeat center bottom;}
+}
+.notes{box-sizing:border-box;padding:0 15px;}
+.back{width:200px;height:130px;position:absolute;bottom:0;left:0;}
+.back a{width:200px;height:130px;display:block;}
+/*
+ *
+ * $下ボタン
+ *
+*/
+#campaignBtn{width:300px;margin:0 auto;}
+/* 横幅 680px以下 */
+@media screen and (max-width: 679px) {}
+
+
+/* ================================================================================
+ *
+ * キャンペーン共通
+ *
+ ================================================================================ */
+#headerVisual{display:none;}
+#contents{max-width:none;}
+#campaginNews{background:#191919;margin:10px 0 0;padding:0 0 10px;}
+#campaginNews .top_info{display:none;}
+#campaginNews .title_campaginNews {width:283px;height:20px;text-indent:-9999px;background: url(../img/_parts_ui_title_campaginNews@2x.png) no-repeat;background-size: 283px 20px;}
+#campaginNews .campaginNews_inr{width:100%;max-width:960px;box-sizing:border-box;margin:0 auto;padding:20px 20px 10px;}
+#campaginNews .importantList{display:none;}
+#campaginNews .importantList li a .inr,#campaginNews .newList li a .inr{width:100%;max-width:960px;box-sizing:border-box;padding:0 17px;margin:0 auto;}
+#campaginNews ._parts_border{width:100%;max-width:960px;margin:0 auto;}
+.btn_rookiesRing{width:273px;height:147px;}
+.btn_rookiesRing a{width:273px;height:147px;text-indent:-9999px;display:block;background:url('../img/btn_rookiesRing.png') no-repeat;}
+.btn_rookiesRing a:hover{background-position:left bottom;}
+#footer{margin:0;border:0;}
+
+.title_season1_3 {width:308px;height:20px;text-indent:-9999px;background: url(../img/_parts_ui_title@2x.png) no-repeat;background-size: 308px 20px;margin:0 auto;}
+.title_season1final {width:327px;height:20px;text-indent:-9999px;background: url(../img/_parts_ui_title_final@2x.png) no-repeat;background-size: 327px 20px;margin:0 auto;}
+
+
+/* 横幅 680px以下 */
+@media screen and (max-width: 959px) {
+	.btn_rookiesRing{width:267px;height:90px;}
+	.btn_rookiesRing a{width:267px;height:90px;text-indent:-9999px;display:block;background:url('../img/btn_rookiesRing_sp.png') no-repeat;background-size:267px 90px;}
+}
+
+/* ================================================================================
+ *
+ * トップ
+ *
+ ================================================================================ */
+/*
+ *
+ * $mv
+ *
+ *
+*/
+#mv{height:778px;background:url('../img/mv_pc.png?ver=0225') no-repeat top center;}
+	.mv_inr{width:960px;height:778px;margin:0 auto;position:relative;}
+	.mv_inr .mv-movie{width:567px;height:330px;background:url(../img/movie_pc.png) no-repeat;position:absolute;top:383px;right:10px;padding:14px 0 0;}
+		.mv_inr .mv-movie-inr{width:538px;position:absolute;top:15px;left:15px;}
+		.mv_inr .movieTitle{
+			position:absolute;
+			top:0;
+			left:0;
+			right:0;
+			margin:0 auto;
+			max-width:379px;
+			width:100%;
+			z-index:10;
+		}
+		.mv_inr .youtubeBox{padding-bottom: 56.25%;position: relative;width: 100%;}
+	.mv_inr .informationSNS{position:absolute;bottom:25px;}
+	.mv_inr .btn_beginner{width:204px;height:40px;position:absolute;top:80px;right:0;overflow:hidden;border-radius:5px;}
+		.mv_inr .btn_beginner a{width:204px;height:40px;display:block;text-indent:-9999px;background:url('../img/btn_beginner_pc.png') no-repeat top center;}
+		.mv_inr .btn_beginner a:hover{background-position:bottom center;}
+		.sub_mv_inr .btn_beginner a.on::before,
+		.mv_inr .btn_beginner a.on::before {
+			position: absolute;top: 0;left: -75%;z-index: 2;display: block;
+			content: '';width: 50%;height: 100%;
+			background: -webkit-linear-gradient(left, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+			background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+			-webkit-transform: skewX(-25deg);
+			transform: skewX(-25deg);
+			animation-name: shine;
+			animation-duration: .55s;
+			animation-delay: 1s;
+		}
+		@-webkit-keyframes shine {100% {left: 125%;}}
+		@keyframes shine {100% {left: 125%;}}
+	
+	
+	.mv_inr .btn_rookiesRing{
+		position:absolute;
+		top:580px;
+		left:100px;
+	}
+	
+	
+	
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px) {
+	#mv{height:auto;background:url('../img/mv_sp.png') no-repeat top center;background-size:640px 632px;}
+		.mv_inr{width:100%;height:auto;padding:632px 0 0;}
+			.mv_inr .mv-movie{background:none;width:100%;max-width:640px;position:relative;top:auto;height:auto;right:auto;box-sizing:border-box;padding:0 15px;margin:10px auto;}
+			.mv_inr .mv-movie-inr{width:100%;position:relative;top:0;left:0;}
+			.mv_inr .movieTitle{position:relative;}
+			.mv_inr .informationSNS{margin:10px 0 0;position:relative !important;top:auto;bottom:auto;}
+			.mv_inr .btn_beginner{width:267px;height:52px;position:relative;top:5px;margin:0 auto;}
+			.mv_inr .btn_beginner a{width:267px;height:52px;background:url('../img/btn_beginner_sp.png') no-repeat top center;background-size:267px 52px;}
+	
+	.mv_inr .btn_rookiesRing{position:relative;top:auto; left:auto;margin: 0 auto;}
+	
+	
+	
+}
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	#mv{height:auto;background:url('../img/mv_sp.png') no-repeat top center;background-size:463px 457px;}
+		.mv_inr{width:100%;height:auto;padding:457px 0 0;}
+}
+	
+/*
+ *
+ * $season1_3
+ *
+*/
+#season1_3._parts_box{width:960px;box-sizing:border-box;margin:10px auto 0;}
+#season1_3_sub._parts_box{width:960px;box-sizing:border-box;margin:0 auto;}
+
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px){
+	#season1_3._parts_box{width:100%;padding:0;margin:0 auto;}
+	#season1_3_sub._parts_box{width:100%;padding:0;margin:0 auto;}
+}
+
+/*
+ *
+ * $season1fainal
+ *
+*/
+#season1fainal._parts_box{width:960px;box-sizing:border-box;margin:-20px auto 0;}
+
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px){
+	#season1fainal._parts_box{width:100%;padding:0;margin:0 auto;}
+	#season1fainal._parts_box{width:100%;padding:0;margin:0 auto;}
+}
+
+/*
+ *
+ * $top
+ *
+*/
+
+#top{position:relative;}
+	#top .check{width:32px;height:32px;background:url('../img/top_check_pc.png') no-repeat top center;position:absolute;z-index:2;right:10px;bottom:10px;}
+	.new_1_3{width:46px;height:18px;background:url('../img/new_pc.png') no-repeat center center;}
+	#top .new_1_3{position:absolute;top:-5px;left:25px;z-index:10;}
+	#top  a{
+		-webkit-transition-property:all;
+		-webkit-transition-duration:0.3s;
+		-webkit-transition-timing-function:linear;
+		transition-property:all;
+		transition-duration:0.3;
+		transition-timing-function: linear;
+	}
+	.navttl{width:245px;padding:3px 0;text-align:center;font-size:12px;color:#797877;background:#191919;margin:0 0 2px;}
+	
+	/* クエスト */
+	#top #quest{width:476px;height:304px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;position:relative;}
+		#top #quest a{width:476px;height:302px;display:block;position:relative;}
+		#top #quest a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+			#top #quest .title{width:236px;height:80px;text-indent:-9999px;background:url('../img/top_title_quest.png') no-repeat top left;background-size:236px 80px;position:absolute;top:20px;left:25px;z-index:2;}
+			#top #quest .read{width:190px;position:absolute;top:100px;left:30px;z-index:2;}
+			#top #quest .image{width:476px;height:302px;position:absolute;top:0;left:3px;background:url('../img/index_quest_pc.jpg') no-repeat top left;z-index:1;}	
+			#top #quest .new_1_3{left:30px;top:15px;}
+			
+	/* コラボ */
+	#top #collabo{width:476px;height:304px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;position:absolute;top:0px;right:6px;}
+		#top #collabo a{width:476px;height:302px;display:block;position:relative;}
+		#top #collabo a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+			#top #collabo .title{width:236px;height:80px;text-indent:-9999px;background:url('../img/top_title_collabo.png') no-repeat top left;background-size:236px 80px;position:absolute;top:20px;left:25px;z-index:2;}
+			#top #collabo .read{width:190px;position:absolute;top:100px;left:30px;z-index:2;}
+			#top #collabo .image{width:476px;height:302px;position:absolute;top:0;left:3px;background:url('../img/index_collabo_pc.jpg') no-repeat top left;z-index:1;}	
+			#top #collabo .new_1_3{left:30px;top:15px;}
+	
+	/* アルケミスト */
+	#top #alchemist{width:100%;height:302px;padding:0 0 2px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom center;background-color:#000;}
+		#top #alchemist .check{bottom:143px;}
+		#top #alchemist a{width:100%;height:302px;display:block;position:relative;}
+		#top #alchemist a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+			#top #alchemist .title{width:282px;height:80px;text-indent:-9999px;background:url('../img/top_title_alchemist.png') no-repeat top left;position:absolute;top:35px;left:30px;z-index:2;}
+			#top #alchemist .read{width:385px;position:absolute;top:125px;left:30px;z-index:2;}
+			#top #alchemist .image{width:954px;height:302px;position:absolute;top:0;left:3px;background:url('../img/index_alchemist_pc.jpg') no-repeat top left;z-index:1;}
+			#top #alchemist .new_1_3{top:15px;left:32px;}
+	/* リファイン */
+	#top #refine{width:476px;height:302px;padding:0 0 2px 478px;background:#000;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;background-color:#000; position:relative;}
+		#top #refine a{width:476px;height:302px;display:block;position:relative;}
+		#top #refine a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+			#top #refine .title{width:236px;height:80px;text-indent:-9999px;background:url('../img/top_title_refine.png') no-repeat top left;background-size:236px 80px;position:absolute;top:15px;left:25px;z-index:2;}
+			#top #refine .read{width:230px;position:absolute;top:100px;left:30px;z-index:2;}
+			#top #refine .image{width:476px;height:302px;position:absolute;top:0;left:3px;background:url('../img/index_refine_pc.jpg') no-repeat top left;z-index:1;}	
+			#top #refine .new_1_3{left:505px;}
+	
+	/* ミッション */
+	#top #mission{width:477px;height:150px;position:absolute;top:304px;left:0px;padding:0 0 2px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;background-color:#000;position:absolute;}
+		#top #mission a{width:476px;height:150px;display:block;position:relative;}
+		#top #mission a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+				#top #mission .title{width:233px;height:113px;text-indent:-9999px;background:url('../img/top_title_mission.png') no-repeat top left;background-size:233px 113px;position:absolute;top:10px;left:25px;z-index:2;}
+			#top #mission .read{width:280px;position:absolute;top:120px;left:30px;z-index:2;}
+			#top #mission .image{width:476px;height:150px;position:absolute;top:0;left:3px;background:url('../img/index_mission_pc.jpg') no-repeat top left;z-index:1;}
+	
+	/* スキル */
+	#top #skill{width:477px;height:150px;position:absolute;top:456px;left:0px;padding:0 0 2px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;background-color:#000;}
+		#top #skill a{width:476px;height:150px;display:block;position:relative;}
+		#top #skill a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+				#top #skill .title{width:204px;height:82px;text-indent:-9999px;background:url('../img/top_title_skill.png') no-repeat top left;background-size:204px 82px;position:absolute;top:15px;left:25px;z-index:2;}
+			#top #skill .read{width:280px;position:absolute;top:100px;left:30px;z-index:2;}
+			#top #skill .image{width:476px;height:150px;position:absolute;top:0;left:3px;background:url('../img/index_skill_pc.jpg') no-repeat top left;z-index:1;}
+	
+	/* 最強装備 */
+	#top #weapon{width:475px;height:302px;background:#000;padding:0 0 2px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;background-color:#000;position:relative;}
+		#top #weapon a{width:475px;height:302px;display:block;position:relative;}
+		#top #weapon a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+			#top #weapon .title{width:264px;height:85px;text-indent:-9999px;background:url('../img/top_title_weapon.png') no-repeat top left;background-size:264px 85px;position:absolute;top:15px;left:25px;z-index:2;}
+			#top #weapon .read{width:240px;position:absolute;top:115px;left:30px;z-index:2;}
+			#top #weapon .image{width:474px;height:302px;position:absolute;top:0;left:3px;background:url('../img/index_weapon_pc.jpg') no-repeat top left;z-index:1;}
+	
+	/* フィールド */
+	#top #field{width:477px;height:150px;position:absolute;top:608px;right:5px;padding:0 0 2px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;background-color:#000;}
+		#top #field a{width:476px;height:150px;display:block;position:relative;}
+		#top #field a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+			#top #field .title{width:184px;height:46px;text-indent:-9999px;background:url('../img/top_title_field.png') no-repeat top left;background-size:184px 46px;position:absolute;top:15px;left:25px;z-index:2;}
+			#top #field .read{width:280px;position:absolute;top:65px;left:30px;z-index:2;}
+			#top #field .image{width:476px;height:150px;position:absolute;top:0;left:3px;background:url('../img/index_field_pc.jpg') no-repeat top left;z-index:1;}
+
+	/* モンスター */
+	#top #monster{width:477px;height:150px;position:absolute;top:760px;right:5px;padding:0 0 2px;background:url(../../../../common/img/parts/_parts_border.gif) repeat-x bottom left;background-color:#000;}
+		#top #monster a{width:476px;height:150px;display:block;position:relative;}
+		#top #monster a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)";}
+			#top #monster .title{width:188px;height:46px;text-indent:-9999px;background:url('../img/top_title_monster.png') no-repeat top left;background-size:188px 46px;position:absolute;top:15px;left:25px;z-index:2;}
+			#top #monster .read{width:190px;position:absolute;top:65px;left:30px;z-index:2;}
+			#top #monster .image{width:476px;height:150px;position:absolute;top:0;left:3px;background:url('../img/index_monster_pc.jpg') no-repeat top left;z-index:1;}
+	
+	/* 次回予告 */
+	#top #next{width:100%;margin:15px auto;box-sizing:border-box;text-align:center;padding:0 15px;}
+	#top #next img{max-width:640px;}
+
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px){
+	.new_1_3{display:none;}
+	#top .check{
+		width:22px;
+		height:90%;
+		background:url('../img/top_check_sp.jpg') no-repeat center center #535151;
+		position:absolute;
+		z-index:2;
+		right:10px;
+		bottom:10px !important;
+		top:10px;
+		margin:auto;
+	}
+	
+	/* クエスト */
+	#top #quest{width:100%;height:auto;background-color:#191919;padding:0 0 2px;position:relative;top:0;}
+		#top #quest a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #quest a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #quest .title{top:35px;left:250px;z-index:2;}
+			#top #quest .read{width:90%;position:relative;top:0px;left:0;right:0;padding:10px 0;}
+			#top #quest .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_quest.jpg') no-repeat top center;z-index:1;}
+	
+	/* コラボ */
+	#top #collabo{width:100%;height:auto;background-color:#191919;padding:0 0 2px;position:relative;top:0;}
+		#top #collabo a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #collabo a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #collabo .title{top:35px;left:250px;z-index:2;}
+			#top #collabo .read{width:90%;position:relative;top:0px;left:0;right:0;padding:10px 0;}
+			#top #collabo .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_collabo.jpg') no-repeat top center;z-index:1;}
+	
+	/* アルケミスト */
+	#top #alchemist{height:auto;background-color:#191919;}
+		#top #alchemist a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #alchemist a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #alchemist .title{top:35px;left:250px;z-index:2;}
+			#top #alchemist .read{width:90%;position:relative;top:0px;left:0;padding:10px 0;}
+			#top #alchemist .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_alchemist.jpg') no-repeat top center;z-index:1;}
+	
+	/* リファイン */
+	#top #refine{width:100%;height:auto;background-color:#191919;padding:0 0 2px;}
+		#top #refine a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #refine a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #refine .title{top:35px;left:250px;z-index:2;}
+			#top #refine .read{width:90%;position:relative;top:0px;left:0;right:0;padding:10px 0;}
+			#top #refine .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_refine.jpg') no-repeat top center;z-index:1;}
+
+	/* ミッション */
+	#top #mission{width:100%;height:auto;background-color:#191919;position:relative;top:0;}
+		#top #mission a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #mission a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #mission .title{top:20px;left:250px;z-index:2;}
+			#top #mission .read{width:90%;position:relative;top:0px;left:0;padding:10px 0;}
+			#top #mission .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_mission.jpg') no-repeat top center;z-index:1;}
+	
+	/* スキル */
+	#top #skill{width:100%;height:auto;background-color:#191919;position:relative;top:0;}
+		#top #skill a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #skill a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #skill .title{top:35px;left:250px;z-index:2;}
+			#top #skill .read{width:90%;position:relative;top:0px;left:0;padding:10px 0;}
+			#top #skill .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_skill.jpg') no-repeat top center;z-index:1;}
+			
+					
+	/* 最強武器 */	
+	#top #weapon{width:100%;height:auto;background-color:#191919;}
+		#top #weapon a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #weapon a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #weapon .title{top:35px;left:250px;z-index:2;}
+			#top #weapon .read{width:90%;position:relative;top:0px;left:0;padding:10px 0;}
+			#top #weapon .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_weapon.jpg') no-repeat top center;z-index:1;}			
+	
+	/* フィールド */	
+	#top #field{width:100%;height:auto;background-color:#191919;position:relative;top:0;left:0;}
+		#top #field a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #field a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #field .title{top:35px;left:250px;z-index:2;}
+			#top #field .read{width:90%;position:relative;top:0px;left:0;padding:10px 0;}
+			#top #field .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_field.jpg') no-repeat top center;z-index:1;}	
+			
+	/* モンスター */	
+	#top #monster{width:100%;height:auto;background-color:#191919;position:relative;top:0;left:0;}
+		#top #monster a{width:100%;height:auto;box-sizing:border-box;padding:15px 0 0 15px;}
+		#top #monster a:hover{opacity:1;filter: alpha(opacity=100);-ms-filter: "alpha(opacity=100)";}
+			#top #monster .title{top:35px;left:250px;z-index:2;}
+			#top #monster .read{width:90%;position:relative;top:0px;left:0;padding:10px 0;}
+			#top #monster .image{width:214px;height:125px;position:relative;background:url('../img/nav_icon_sp/nav_icon_monster.jpg') no-repeat top center;z-index:1;}	
+
+}
+
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px){
+	/* リファイン */
+	#top #quest .title{width:180px;height:61px;top:20px;left:135px;z-index:2;background-size:150px auto;}
+	#top #quest .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #quest .image{width:107px;height:62px;background-size:107px 62px;}
+	/* リファイン */
+	#top #collabo .title{width:180px;height:61px;top:20px;left:135px;z-index:2;background-size:150px auto;}
+	#top #collabo .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #collabo .image{width:107px;height:62px;background-size:107px 62px;}
+	/* アルケミスト */
+	#top #alchemist .title{width:141px;height:40px;top:26px;left:135px;z-index:2;background-size:141px 40px;}
+	#top #alchemist .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #alchemist .image{width:107px;height:62px;background-size:107px 62px;}
+	/* リファイン */
+	#top #refine .title{width:180px;height:61px;top:20px;left:135px;z-index:2;background-size:150px auto;}
+	#top #refine .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #refine .image{width:107px;height:62px;background-size:107px 62px;}
+	/* ミッション */
+	#top #mission .title{width:173px;height:81px;top:11px;left:135px;z-index:2;background-size:150px auto;}
+	#top #mission .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #mission .image{width:107px;height:62px;background-size:107px 62px;}
+	/* スキル */
+	#top #skill .title{width:180px;height:58px;top:16px;left:135px;z-index:2;background-size:150px auto;}
+	#top #skill .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #skill .image{width:107px;height:62px;background-size:107px 62px;}
+	/* 最強武器 */	
+	#top #weapon .title{width:180px;height:58px;top:16px;left:135px;z-index:2;background-size:180px 58px;}
+	#top #weapon .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #weapon .image{width:107px;height:62px;background-size:107px 62px;}
+	/* ダンジョン */
+	#top #field .title{width:130px;height:32px;top:30px;left:135px;z-index:2;background-size:130px 32px;}
+	#top #field .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #field .image{width:107px;height:62px;background-size:107px 62px;}
+	/* 最強武器 */	
+	#top #monster .title{width:132px;height:32px;top:30px;left:135px;z-index:2;background-size:132px 32px;}
+	#top #monster .read{width:85%;position:relative;top:0px;left:0;padding:10px 0;}
+	#top #monster .image{width:107px;height:62px;background-size:107px 62px;}
+	/* 次回予告 */	
+	.next_pc{display:none;}
+	.next_sp{display:block;}
+}
+/* 横幅 370px以下 */
+@media screen and (max-width: 369px){
+	#top #weapon .title{width:160px;height:52px;top:18px;left:135px;z-index:2;background-size:160px 52px;}
+}
+
+
+/* ================================================================================
+ *
+ * 下位層ページ共通
+ *
+ ================================================================================ */
+#sub_mv{width:100%;}
+	.sub_mv_inr{width:960px;height:188px;margin:0 auto;position:relative;background:url('../img/mv_sub_pc.png') no-repeat bottom center;}
+	.sub_mv_inr .btn_beginner{width:204px;height:40px;position:absolute;top:80px;right:0;overflow:hidden;}
+	.sub_mv_inr .btn_beginner a{width:204px;height:40px;display:block;text-indent:-9999px;background:url('../img/btn_beginner_pc.png') no-repeat top center;}
+	.sub_mv_inr .btn_beginner a:hover{background-position:bottom center;}
+
+.sub{overflow:hidden;padding:0 0 15px;position:relative;}
+	.sub .contents{width:655px;padding:0 0 0 298px;min-height:650px;}
+	.sub .navigation{width:286px;padding:80px 0 80px 0;box-sizing:border-box;position:absolute;top:10px;left:0px;}
+	.sub .navigation .nav-hd{width:286px;height:82px;background:url('../img/nav_pc.png') no-repeat top left;position:absolute;top:0;right:0;z-index:4;}
+	.sub .navigation .nav-ft{width:286px;height:80px;background:url('../img/nav_pc.png') no-repeat bottom left;position:absolute;bottom:0;right:0;z-index:5;}
+	.sub .navigation .nav-body{padding:0 0 0 22px;margin:-18px 0 0;height:660px;box-sizing:border-box;background:url('../img/nav_pc.png') repeat-y top right;position:relative;z-index:6;}
+	.sub .navigation .nav-body ul li{position:relative;}
+	.sub .navigation .nav-body ul li a{width:245px;display:block;text-indent:-9999px;overflow:hidden;background:url('../img/nav_icon_pc.png') no-repeat;}
+	.sub .navigation .new_1_3{position:absolute;top:28px;left:-15px;}
+	
+	.sub .navigation .nav-body ul li.nav-quest a{height:72px;background-position:0 -546px;}
+	.sub .navigation .nav-body ul li.nav-collabo a{height:72px;background-position:0 -618px;}
+	
+	.sub .navigation .nav-body ul li.nav-alchemist a{height:72px;background-position:0 -42px;}
+	.sub .navigation .nav-body ul li.nav-weapon a{height:72px;background-position:0 -114px;}
+	.sub .navigation .nav-body ul li.nav-field a{height:72px;background-position:0 -186px;}
+	.sub .navigation .nav-body ul li.nav-monster a{height:72px;background-position:0 -258px;}
+	.sub .navigation .nav-body ul li.nav-mission a{height:72px;background-position:0 -474px;}
+	.sub .navigation .nav-body ul li.nav-skill a{height:72px;background-position:0 -402px;}
+	.sub .navigation .nav-body ul li.nav-refine a{height:72px;background-position:0 -330px;}
+	.sub .navigation .nav-body ul li a:hover{background-position-x:-245px;}
+	.sub .navigation .nav-back{width:182px;height:35px;position:absolute;bottom:-10px;left:0;right:0;margin:0 auto;z-index:6;border-radius:5px;overflow:hidden;}
+	.sub .navigation .nav-back a{width:182px;height:35px;display:block;text-indent:-9999px;background:url('../img/btn_back_pc.png') no-repeat;}
+	.sub .navigation .nav-back a::before {
+		position: absolute;top: 0;left: -75%;z-index: 2;display: block;content: '';width: 50%;height: 100%;
+		background:-webkit-linear-gradient(left, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+		background:linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,.3) 100%);
+		-webkit-transform: skewX(-25deg);transform: skewX(-25deg);
+	}
+	.sub .navigation .nav-back a:hover::before {
+		-webkit-animation: shine .55s;
+		animation: shine .55s;
+	}
+	@-webkit-keyframes shine {100% {left: 125%;}}
+	@keyframes shine {100% {left: 125%;}}
+	.sub .navigation .btn_rookiesRing{position:absolute;top:820px;left:7px;}
+	.sub .contents-body{width:640px;}
+	.table{width:100%;}
+	
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px){
+	#sub_mv{display:none;}
+		.sub_mv_inr{}
+		.sub .contents{width:100%;padding:0;}
+		.sub .contents-body{width:100%;max-width:640px;margin:0 auto;padding:0 15px;box-sizing:border-box;}
+		.sub .navigation{display:none;}
+}
+
+.navBox{width:100%;max-width:640px;margin:0 auto;box-sizing:border-box;position:relative;}
+	.btn_back{width:118px;height:47px;position:absolute;left:10px;top:10px;}
+		.btn_back a{width:118px;height:47px;background:url('../img/btn_back_sp.jpg') no-repeat;background-size:118px 47px;display:block;}
+	.btn_nav{width:118px;height:47px;position:absolute;right:10px;top:10px;}
+		.btn_nav a{width:118px;height:47px;display:block;background:url('../img/btn_nav_sp.jpg') no-repeat;background-size:118px 47px;}
+		.btn_nav a.ac{background:url('../img/btn_nav_sp_on.jpg') no-repeat;background-size:118px 47px;}
+	.navBox{}
+	.navBoxInr{width:100%;max-width:620px;box-sizing:border-box;padding:0 10px 10px;overflow:hidden;margin:0 auto;}
+		.navBoxInr ul{}
+		.navBoxInr ul li{width:33.3333%;float:left;line-height:0;font-size:0;}
+		.navBoxInr ul li a{width:100%;display:block;line-height:0;}
+		.navBoxInr ul li.nav-alchemist a{background-position:0 0;}
+	#nav1{display:none;}
+	.navBox1{padding:67px 0 0;display:none;}
+	.navBox2{padding:15px 0 0;display:none;border:1px solid #302f2f;border-width:1px 0 0;}
+	.navBox2 .btn_back{display:none;}
+	.navBox2 .btn_nav{display:none;}
+	
+/* 横幅 960px以下 */
+@media screen and (max-width: 959px){
+	.navBox,.navBox2{display:block;}
+}
+
+/* ================================================================================
+ *
+ * アルケミスト
+ *
+ ================================================================================ */
+#alchemist{
+}
+	#alchemist .contents-hd{width:100%;height:268px;line-height:0;}
+	
+	#alchemist .anker_nav{width:100%;overflow: hidden;position: relative;}
+		#alchemist .anker_nav ul{float:left;position: relative;left: 50%;}
+		#alchemist .anker_nav li{float:left;position:relative;left: -50%;}
+		#alchemist .anker_nav ul li a{display:block;height:50px;text-indent:-9999px;background:url('../img/alchemist_submenu.jpg') no-repeat;}
+		#alchemist .anker_nav ul li a:hover{opacity:0.5;filter: alpha(opacity=50);-ms-filter: "alpha(opacity=50)"; }
+		#alchemist .anker_nav ul li.sec1 a{width:80px;background-position:0 center;}
+		#alchemist .anker_nav ul li.sec2 a{width:100px;background-position:-80px center;}
+		#alchemist .anker_nav ul li.sec3 a{width:140px;background-position:-180px center;}
+	#alchemist .subtitle{background:url('../img/alchemist_subtitle.jpg') no-repeat;background-size:206px 135px;}
+	#alchemist h2.subtitle01{background-position:0 0px;}
+	#alchemist h2.subtitle02{background-position:0 -45px;}
+	#alchemist h2.subtitle03{background-position:0 -90px;}
+	#alchemist ._parts_informationArticle img{width:40px;}
+	
+	#alchemist .movieFlame{
+		width: 567px;
+    	height: 330px;
+		background:url(../img/movie_pc.png) no-repeat;
+		padding: 13px 0 0;
+		position:relative;
+		margin:0 auto 15px;
+	}
+	#alchemist .movieFlame .alchemist-movie-inr{
+		width: 538px;
+		position: absolute;
+		top: 15px;
+		left: 15px;
+	}
+
+
+@media screen and (max-width: 959px){
+	#alchemist .contents-hd{
+		height:auto;
+	}
+}
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	#alchemist .anker_nav{
+		display:none;
+	}
+	#alchemist .subtitle{
+		height:30px;
+		background:url('../img/alchemist_subtitle.jpg') no-repeat;
+		background-size:auto 100px;
+	}
+	#alchemist h2.subtitle01{
+		background-position:0 0px;
+	}
+	#alchemist h2.subtitle02{
+		background-position:0 -32px;
+	}
+	#alchemist h2.subtitle03{
+		background-position:0 -68px;
+	}
+	#alchemist .movieFlame{
+		width:100%;
+		height:auto;
+		background:none;
+	}
+	#alchemist .movieFlame .alchemist-movie-inr{
+		position:relative;
+		top:0;
+		left:0;
+		width:100%;
+	}
+}
+
+
+
+/* ================================================================================
+ *
+ * スキル
+ *
+ ================================================================================ */
+#skill{
+}
+	#skill .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	
+	#skill .anker_nav{
+		width:100%;
+		 overflow: hidden;
+    	position: relative;
+	}
+		#skill .anker_nav ul{
+			float:left;
+			position: relative;
+			left: 50%;
+		}
+		#skill .anker_nav li{
+			float:left;
+			position:relative;
+			left: -50%;
+		}
+		#skill .anker_nav ul li a{
+			display:block;
+			height:50px;
+			text-indent:-9999px;
+			background:url('../img/skill_submenu.jpg') no-repeat;
+		}
+		#skill .anker_nav ul li a:hover{
+			opacity:0.5;
+			filter: alpha(opacity=50);
+			-ms-filter: "alpha(opacity=50)"; 
+		}
+		#skill .anker_nav ul li.sec1 a{
+			width:96px;
+			background-position:0 center;
+		}
+		#skill .anker_nav ul li.sec2 a{
+			width:128px;
+			background-position:-96px center;
+		}
+
+	#skill .subtitle{
+		background:url('../img/skill_subtitle.jpg') no-repeat;
+		background-size:206px 135px;
+	}
+	#skill h2.subtitle01{
+		background-position:0 0px;
+	}
+	#skill h2.subtitle02{
+		background-position:0 -45px;
+	}
+@media screen and (max-width: 959px){
+	#skill .contents-hd{
+		height:auto;
+	}
+}
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	
+	#skill table img{
+		width:26px;
+	}
+	
+	#skill .anker_nav{
+		display:none;
+	}
+	#skill .subtitle{
+		height:30px;
+		background:url('../img/skill_subtitle.jpg') no-repeat;
+		background-size:auto 100px;
+	}
+	#skill h2.subtitle01{
+		background-position:0 0px;
+	}
+	#skill h2.subtitle02{
+		background-position:0 -32px;
+	}
+}
+
+/* ================================================================================
+ *
+ * ミッション
+ *
+ ================================================================================ */
+#mission{
+}
+	#mission .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	
+	#mission .anker_nav{
+		width:100%;
+		 overflow: hidden;
+    	position: relative;
+	}
+		#mission .anker_nav ul{
+			float:left;
+			position: relative;
+			left: 50%;
+		}
+		#mission .anker_nav li{
+			float:left;
+			position:relative;
+			left: -50%;
+		}
+		#mission .anker_nav ul li a{
+			display:block;
+			height:50px;
+			text-indent:-9999px;
+			background:url('../img/mission_submenu.jpg') no-repeat;
+		}
+		#mission .anker_nav ul li a:hover{
+			opacity:0.5;
+			filter: alpha(opacity=50);
+			-ms-filter: "alpha(opacity=50)"; 
+		}
+		#mission .anker_nav ul li.sec1 a{
+			width:250px;
+			background-position:0 center;
+		}
+		#mission .anker_nav ul li.sec2 a{
+			width:320px;
+			background-position:-250px center;
+		}
+
+	#mission .subtitle{
+		height:54px;
+		background:url('../img/mission_subtitle.jpg') no-repeat;
+		background-size:525px 162px;
+	}
+	#mission h2.subtitle01{
+		background-position:0 0px;
+	}
+	#mission h2.subtitle02{
+		background-position:0 -54px;
+	}
+@media screen and (max-width: 959px){
+	#mission .contents-hd{
+		height:auto;
+	}
+}
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	
+	#mission table img{
+		width:26px;
+	}
+	
+	#mission .anker_nav{
+		display:none;
+	}
+	#mission .subtitle{
+		height:30px;
+		background:url('../img/mission_subtitle.jpg') no-repeat;
+		background-size:auto 100px;
+	}
+	#mission h2.subtitle01{
+		background-position:0 0px;
+	}
+	#mission h2.subtitle02{
+		background-position:0 -32px;
+	}
+}
+
+/* ================================================================================
+ *
+ * リファイン
+ *
+ ================================================================================ */
+#refine{
+}
+	#refine .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	
+	#refine .anker_nav{
+		width:100%;
+		 overflow: hidden;
+    	position: relative;
+	}
+		#refine .anker_nav ul{
+			float:left;
+			position: relative;
+			left: 50%;
+		}
+		#refine .anker_nav li{
+			float:left;
+			position:relative;
+			left: -50%;
+		}
+		#refine .anker_nav ul li a{
+			display:block;
+			height:50px;
+			text-indent:-9999px;
+			background:url('../img/refine_submenu.jpg') no-repeat;
+		}
+		#refine .anker_nav ul li a:hover{
+			opacity:0.5;
+			filter: alpha(opacity=50);
+			-ms-filter: "alpha(opacity=50)"; 
+		}
+		#refine .anker_nav ul li.sec1 a{width:235px;background-position:0 center;}
+		#refine .anker_nav ul li.sec2 a{width:204px;background-position:-274px center;}
+		#refine .anker_nav ul li.sec3 a{width:145px;background-position:-478px center;}
+
+	#refine .subtitle{
+		height:54px;
+		background:url('../img/refine_subtitle.jpg') no-repeat;
+		background-size:525px 162px;
+	}
+	#refine h2.subtitle01{background-position:0 0px;}
+	#refine h2.subtitle02{background-position:0 -54px;}
+	#refine h2.subtitle03{background-position:0 -108px;}
+@media screen and (max-width: 959px){
+	#refine .contents-hd{
+		height:auto;
+	}
+}
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	#refine table img{width:26px;}
+	#refine .anker_nav{display:none;}
+	#refine .subtitle{height:30px;background:url('../img/refine_subtitle.jpg') no-repeat;background-size:auto 100px;}
+	#refine h2.subtitle01{background-position:0 0px;}
+	#refine h2.subtitle02{background-position:0 -32px;}
+	#refine h2.subtitle03{background-position:0 -64px;}
+}
+
+/* ================================================================================
+ *
+ * 武器
+ *
+ ================================================================================ */
+#weapon{
+}
+	#weapon .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	
+	#weapon .anker_nav{
+		width:100%;
+		 overflow: hidden;
+    	position: relative;
+	}
+		#weapon .anker_nav ul{
+			float:left;
+			position: relative;
+			left: 50%;
+		}
+		#weapon .anker_nav li{
+			float:left;
+			position:relative;
+			left: -50%;
+		}
+		#weapon .anker_nav ul li a{
+			display:block;
+			height:50px;
+			text-indent:-9999px;
+			background:url('../img/wepon_submenu.jpg') no-repeat;
+		}
+		#weapon .anker_nav ul li a:hover{
+			opacity:0.5;
+			filter: alpha(opacity=50);
+			-ms-filter: "alpha(opacity=50)"; 
+		}
+		#weapon .anker_nav ul li.sec1 a{
+			width:260px;
+			background-position:-230px center;
+		}
+		#weapon .anker_nav ul li.sec2 a{
+			width:230px;
+			background-position:0 center;
+		}
+
+	#weapon .subtitle{
+		background:url('../img/wepon_subtitle.jpg') no-repeat;
+		background-size:420px 135px;
+	}
+	#weapon h2.subtitle01{
+		background-position:0 0px;
+	}
+	#weapon h2.subtitle02{
+		background-position:0 -45px;
+	}
+	#weapon ul.sp_list{
+		display:none;
+	}
+	
+	
+	#weapon .table{
+		width:100%;
+	}
+
+
+
+@media screen and (max-width: 959px){
+	#weapon .contents-hd{
+		height:auto;
+	}
+}
+/* 横幅 640px以下 */
+@media screen and (max-width: 639px) {
+	#weapon .anker_nav{
+		display:none;
+	}
+	#weapon ul.sp_list{
+		display:block;
+	}
+	#weapon ul.pc_list{
+		display:none;
+	}
+	#weapon ul.sp_list li img{
+		width:100%;
+		height:auto;
+	}
+	#weapon .subtitle{
+		height:28px;
+		background:url('../img/wepon_subtitle.jpg') no-repeat;
+		background-size:210px auto;
+	}
+	#weapon h2.subtitle01{
+		background-position:0 0;
+	}
+	#weapon h2.subtitle02{
+		background-position:0 -23px;
+	}
+}
+
+/* ================================================================================
+ *
+ * モンスター
+ *
+ ================================================================================ */
+#monster{
+}
+	#monster .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	#monster ul.sp_list{
+		display:none;
+	}
+	@media screen and (max-width: 959px){
+		#monster .contents-hd{
+			height:auto;
+		}
+	}
+	/* 横幅 640px以下 */
+	@media screen and (max-width: 639px) {
+		#monster .contents-hd{
+			width:100%;
+			height:auto;
+		}
+		#monster ul.sp_list{
+			display:block;
+		}
+		#monster ul.pc_list{
+			display:none;
+		}
+		#monster ul.sp_list li img{
+			width:100%;
+			height:auto;
+		}
+	}
+/* ================================================================================
+ *
+ * エリア
+ *
+ ================================================================================ */
+#field{
+}
+	#field .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	#field ul.sp_list{
+		display:none;
+	}
+	@media screen and (max-width: 959px){
+		#field .contents-hd{
+			height:auto;
+		}
+	}
+	/* 横幅 640px以下 */
+	@media screen and (max-width: 639px) {
+		#field .contents-hd{
+			width:100%;
+			height:auto;
+		}
+		#field ul.sp_list{
+			display:block;
+		}
+		#field ul.pc_list{
+			display:none;
+		}
+		#field ul.sp_list li img{
+			width:100%;
+			height:auto;
+		}
+	}
+
+
+/* ================================================================================
+ *
+ * クエスト
+ *
+ ================================================================================ */
+#quest{
+}
+	#quest .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	#quest ul.sp_list{
+		display:none;
+	}
+	@media screen and (max-width: 959px){
+		#quest .contents-hd{
+			height:auto;
+		}
+	}
+	/* 横幅 640px以下 */
+	@media screen and (max-width: 639px) {
+		#quest .contents-hd{
+			width:100%;
+			height:auto;
+		}
+		#quest ul.sp_list{
+			display:block;
+		}
+		#quest ul.pc_list{
+			display:none;
+		}
+		#quest ul.sp_list li img{
+			width:100%;
+			height:auto;
+		}
+	}
+
+
+
+/* ================================================================================
+ *
+ * コラボ
+ *
+ ================================================================================ */
+#collabo{
+}
+	#collabo .contents-hd{
+		width:100%;
+		height:268px;
+		line-height:0;
+	}
+	#collabo ul.sp_list{
+		display:none;
+	}
+	@media screen and (max-width: 959px){
+		#collabo .contents-hd{
+			height:auto;
+		}
+	}
+	/* 横幅 640px以下 */
+	@media screen and (max-width: 639px) {
+		#collabo .contents-hd{
+			width:100%;
+			height:auto;
+		}
+		#collabo ul.sp_list{
+			display:block;
+		}
+		#collabo ul.pc_list{
+			display:none;
+		}
+		#collabo ul.sp_list li img{
+			width:100%;
+			height:auto;
+		}
+	}
+
+
+
+
+	.banner{
+		border:1px solid #4f4f4f;
+	}
+
+	@media screen and (max-width: 599px) {
+		.banner{width:100%;
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+

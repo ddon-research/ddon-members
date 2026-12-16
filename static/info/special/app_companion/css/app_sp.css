@@ -1,0 +1,52 @@
+/* CSS Document */
+#wrap_campaign{background-size: 250px 250px; min-width: 320px;}
+#wrap_campaign:before{min-width: 320px; height: 538px; background-size: 1000px 568px; background-position: center -30px;}
+#campaignContents{background-size: 386px 1000px;}
+#fv{height: 450px; background-size: 640px 480px; background-position: center -30px;}
+.main{padding-top: 340px;}
+
+.dl_btns{padding: 8px 0 14px;}
+	.dl_btns h2{height: 19px; padding-bottom: 14px; background-size: auto 19px;}
+	.dl_btns a{height: 47px; margin: 2px;}
+	.dl_btns a.gp{background-size: contain; width: 154px;}
+	.dl_btns a.as{background-size: contain; width: 158px;}
+
+#app_read{height: 153px; background-size: 316px 153px; padding: 0;}
+
+.app_guide{padding: 14px 0;}
+.app_guide h2{height: 34px; background-size: auto 34px;}
+.app_guide h3,
+.app_guide p{padding: 4px 0;}
+.app_guide h3{font-size: 14px; line-height: 18px;}
+.app_guide p{font-size: 14px !important; line-height: 16px !important;}
+.app_guide .inner{width: 320px;}
+	.app_guide .inner>div.ss{padding: 2.5px; width: 145px; /*height: 256px;*/}
+	.app_guide .inner>div.ss img{
+		width: 145px;
+	   -moz-box-shadow:0px 0px 2px 0px #333d3e, 0px 0px 1px 1px #192f32 inset;
+	-webkit-box-shadow:0px 0px 2px 0px #333d3e, 0px 0px 1px 1px #192f32 inset;
+	        box-shadow:0px 0px 2px 0px #333d3e, 0px 0px 1px 1px #192f32 inset;
+	}
+	.app_guide .inner>div.ss:after{display: none;}
+	.app_guide .inner>div.ss p{font-size: 10px !important; line-height: 10px !important;}
+	.app_guide .inner>div.txt{padding:5px; width: 160px;}
+
+#about{padding: 0; padding-bottom: 15px;}
+	#about section{width: 320px; padding: 24px 0;}
+		#about section .inner{padding:0 20px;}
+			#about section h3{font-size: 18px; line-height: 24px; padding: 4px 0;}
+			#about section td{font-size: 12px; line-height: 24px; padding: 4px 0;}
+			#about ul{font-size: 10px; line-height: 14px;}
+				#about li span{font-size: 60%;}
+
+
+
+	#parts_sns{position:relative; width: 100%;}
+		#parts_sns ul{text-align: center;}
+			#parts_sns ul li{width:60px; height:60px; background:#fff; margin:3px; border-radius:10px; display: inline-block;}
+				#parts_sns ul li a{
+					width:60px; height:60px; display:block; text-indent:-9999px; background:url(../img/parts_sns.jpg) no-repeat; background-size:180px 60px; border:2px solid #fff; border-radius:10px; box-sizing:border-box;
+				}
+				#parts_sns ul li.twitter a{ background-position:0 0;}
+				#parts_sns ul li.facebook a{ background-position:-60px 0;}
+				#parts_sns ul li.line a{ background-position:-120px 0;}

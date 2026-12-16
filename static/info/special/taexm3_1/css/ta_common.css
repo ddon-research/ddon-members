@@ -1,0 +1,93 @@
+/* Fallback stylesheet for season3_0 / season3_1 / season3_2 (pc CSS not captured on Wayback) */
+.ie8 { display: none !important; }
+html, body { margin: 0; padding: 0; background: #121110; color: #e8e2d5; font-family: sans-serif; }
+#wrap { background: #121110; color: #e8e2d5; min-height: 100vh; padding-bottom: 40px; }
+#header { background: rgba(16, 15, 14, 0.96); border-bottom: 1px solid #3c362a; }
+#header ul, #header aside ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 10px 16px;
+}
+#header li.capcom, #header .capcom { width: 110px; flex: 0 0 110px; display: inline-block; }
+#header li.cog, #header .cog { width: 140px; flex: 0 0 140px; display: inline-block; }
+#header li img, #header .capcom img, #header .cog img { width: 100%; max-height: 36px; object-fit: contain; display: block; }
+#header li a { color: #f0dfaa; font-size: 13px; text-decoration: none; }
+#header li a:hover { text-decoration: underline; }
+.navi-wrap, #mainContents, #contents { max-width: 980px; margin: 0 auto; padding: 0 16px; box-sizing: border-box; }
+#navi h1 img, .logo-box h1 img { max-height: 90px; width: auto !important; max-width: 100%; display: block; margin: 12px 0 6px; }
+.logo-box .capcom img, .logo-box .cog img { max-width: 140px; max-height: 36px; width: auto; display: inline-block; margin-right: 12px; }
+#navi h2 { font-size: 16px; color: #dcd0aa; margin: 4px 0 10px; }
+#navi ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 10px;
+  margin: 10px 0 20px;
+  background: rgba(28, 25, 21, 0.94);
+  border: 1px solid #4a4130;
+}
+#navi li a, #navi li p {
+  display: inline-block;
+  padding: 5px 10px;
+  margin: 0;
+  color: #f0dfaa;
+  background: #23201b;
+  border: 1px solid #524734;
+  font-size: 13px;
+  text-decoration: none;
+}
+#navi li.crr p, #navi li.crr a { background: #4a4130; color: #fff6d6; }
+.act-box, .contentsBox, section .inr > div {
+  margin: 0 0 24px;
+  padding: 18px 20px;
+  background: rgba(22, 20, 18, 0.94);
+  border: 1px solid #443b2b;
+}
+.act-box h2, .contentsBox h2 {
+  font-size: 22px;
+  color: #f0dfaa;
+  margin: 0 0 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #4a4130;
+}
+.act-box h3, .contentsBox h3 { font-size: 17px; color: #e2d5ae; margin: 14px 0 6px; }
+.act-box p, .contentsBox p { line-height: 1.7; margin: 4px 0 10px; }
+.act-box img, .contentsBox img { max-width: 100%; height: auto; display: block; margin: 8px 0; }
+.act-box a, .contentsBox a { color: #f0dfaa; }
+.ss ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+}
+.ss li img { width: 100%; height: auto; border: 1px solid #4a4130; }
+#note { max-width: 980px; margin: 20px auto; padding: 0 16px; text-align: center; color: #c8c0ad; font-size: 13px; }
+#sns ul { display: flex; justify-content: center; gap: 14px; list-style: none; padding: 0; margin: 0 0 10px; }
+#sns li a { color: #f0dfaa; text-decoration: none; font-size: 13px; }
+#footer, footer { max-width: 980px; margin: 24px auto 0; padding: 16px; border-top: 1px solid #3c362a; text-align: center; }
+#footer ul, footer ul { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 14px; list-style: none; padding: 0; margin: 8px 0; }
+#footer li img, footer li img { max-height: 36px; max-width: 140px; width: auto !important; height: auto; display: block; }
+.youtubeBox { position: relative; z-index: 20; width: 100%; max-width: 640px; aspect-ratio: 16 / 9; padding-bottom: 0; margin: 12px auto; background: #000; }
+.youtubeBox iframe { position: absolute; top: 0; left: 0; width: 100% !important; height: 100% !important; border: 0; }
+#stage, #hero, #an, #event, #campaignContents { max-width: 960px; margin: 0 auto; padding: 16px; box-sizing: border-box; }
+body#top #stage img, body#top #hero img, body#top #an img, body#top #event img { max-width: 520px; width: auto !important; max-height: 320px; height: auto; display: block; margin: 10px auto; }
+body#top #stage #link img { max-width: 360px; }
+#event .read { line-height: 1.8; color: #e8e2d5; margin: 12px auto; max-width: 720px; }
+#campaignContents h1 { margin: 16px 0 12px; padding-top: 8px; font-size: 24px; color: #f0dfaa; line-height: 1.4; }
+a { color: #f0dfaa; }
+a:visited { color: #d4c08a; }
+a:hover { color: #fff6d6; }
+img { width: auto; max-width: 100%; height: auto; }
+canvas { max-width: 100%; height: auto; }
+body, h1, h2, h3, p, li, label, td, th { line-height: 1.6; }
+h1, h2 { margin: 14px 0 8px; color: #f0dfaa; }
+.main-inner, #wrap_campaign, .main { max-width: 980px; margin: 0 auto; padding: 12px 16px; box-sizing: border-box; }
+.capcom img, .cog img, li.capcom img, li.cog img { max-width: 140px !important; max-height: 36px !important; width: auto !important; height: auto !important; display: inline-block; }
