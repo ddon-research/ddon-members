@@ -623,7 +623,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/qa/a7.html` | support/qa/search.html |
 | `/support/qa/a9.html` | support/qa/search.html |
 
-## External links (redirected to Wayback Machine) (186)
+## External links (redirected to Wayback Machine) (179)
 
 | target | referenced by |
 | --- | --- |
@@ -635,13 +635,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `http://live.nicovideo.jp/watch/lv242392855` | info/detail/4/439/index.html |
 | `http://live.nicovideo.jp/watch/lv271575875` | info/detail/2/993/index.html |
 | `http://live.nicovideo.jp/watch/lv304309880` | info/detail/4/1690/index.html |
-| `http://netcafe.dd-on.jp/` | info/detail/2/583/index.html, info/detail/2/619/index.html, info/detail/2/636/index.html, info/detail/2/888/index.html, info/detail/2/912/index.html (+9 more) |
-| `http://netcafe.dd-on.jp/campaign/mvsd1602/ddon.html` | info/detail/2/636/index.html |
-| `http://netcafe.dd-on.jp/notes/before.html` | info/detail/2/1283/index.html, info/detail/2/1731/index.html, info/detail/2/2228/index.html, info/detail/2/2432/index.html, info/detail/2/501/index.html (+2 more) |
-| `http://netcafe.dd-on.jp/notice/notice2223.html` | info/detail/2/2663/index.html |
-| `http://netcafe.dd-on.jp/notice/notice2227.html` | info/detail/0/2712/index.html, info/detail/1/2712/index.html |
-| `http://netcafe.dd-on.jp/privilege/index.html` | info/detail/2/1283/index.html, info/detail/2/1731/index.html, info/detail/2/2228/index.html, info/detail/2/2432/index.html, info/detail/2/501/index.html (+2 more) |
-| `http://netcafe.dd-on.jp/support/obstacle.html` | info/detail/2/1283/index.html, info/detail/2/1731/index.html, info/detail/2/2228/index.html, info/detail/2/2432/index.html, info/detail/2/501/index.html (+2 more) |
 | `http://search.rakuten.co.jp/search/inshop-mall/TK%EF%BC%8DFCM062/-/sid.193217-st.A` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `http://search.shopping.yahoo.co.jp/search?first=1&dnow=&dtype=&tab_ex=commerce&p=TK-FCM062&cid=` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `http://shoten.kadokawa.co.jp/emerald/` | info/detail/4/1462/index.html |

@@ -21,6 +21,7 @@ const manualWebBase = 'https://ddon-research.github.io/ddon-manual/';
 const shopWebBase = 'https://ddon-research.github.io/ddon-shop/';
 const startingWebBase = 'https://ddon-research.github.io/ddon-starting/';
 const newsWebBase = 'https://ddon-research.github.io/ddon-news/';
+const netcafeWebBase = 'https://ddon-research.github.io/ddon-netcafe/';
 
 function resolveNewsUrl(u) {
   const m = /^(?:https?:\/\/members\.dd-on\.jp(?::80)?)?\/lestanianews\/([^?#]*)([?#].*)?$/i.exec((u || '').trim());
@@ -45,6 +46,28 @@ function resolveStartingUrl(u) {
   if (sm) {
     const sub = sm[1] && sm[1].toLowerCase() !== 'index' ? 'starting/' + sm[1].toLowerCase() : 'starting';
     return startingWebBase + sub + frag;
+  }
+  return null;
+}
+
+function resolveNetcafeUrl(u) {
+  const m = /^(?:https?:)?\/\/netcafe\.dd-on\.jp(?::80)?(\/[^?#]*)?([?#].*)?$/i.exec((u || '').trim());
+  if (!m) return null;
+  const p = m[1] || '/';
+  const tail = m[2] || '';
+  const frag = tail.includes('#') ? '#' + tail.split('#')[1] : '';
+  const clean = p
+    .replace(/\/index\.html?$/i, '')
+    .replace(/\.html?$/i, '')
+    .replace(/^\/+/, '')
+    .replace(/\/+$/, '');
+  if (!clean) return netcafeWebBase + frag;
+  if (
+    /^(?:privilege|notes\/(?:before|inform)|support\/(?:obstacle|QA|inquiry)|notice\/(?:list|notice[^/]+)|campaign\/mvsd1602\/ddon|shop\/(?:list|collaboroom)|usage\/play)$/i.test(
+      clean,
+    )
+  ) {
+    return netcafeWebBase + clean + frag;
   }
   return null;
 }
@@ -182,6 +205,8 @@ function resolveLink(href, fromRel) {
     }
     const st = resolveStartingUrl(trimmed);
     if (st) return { kind: 'starting', to: st };
+    const nc = resolveNetcafeUrl(trimmed);
+    if (nc) return { kind: 'netcafe', to: nc };
     return { kind: 'external', to: trimmed };
   }
   const [rawPath, frag] = trimmed.split('#');
@@ -364,7 +389,7 @@ function jsx(n, fromRel) {
     if (r.kind === 'shop') {
       return `<a href=${JSON.stringify(shopWebBase + r.slug + r.frag)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
     }
-    if (r.kind === 'starting') {
+    if (r.kind === 'starting' || r.kind === 'netcafe') {
       return `<a href=${JSON.stringify(r.to)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
     }
     if (r.kind === 'anchor') return `<a href=${JSON.stringify(r.to)}${rest}>${kids()}</a>`;
@@ -825,6 +850,10 @@ function sanitizeCommonAsset(srcPath, relPath) {
           if (/members\.dd-on\.jp\/shop/i.test(u)) return shopWebBase;
           const nw = resolveNewsUrl(u);
           if (nw) return nw;
+          const st = resolveStartingUrl(u);
+          if (st) return st;
+          const nc = resolveNetcafeUrl(u);
+          if (nc) return nc;
           return baseUrl;
         })
         .replace(/function setYoutubeMovie\(id,arr\)\{[\s\S]*?\n\}/, `function setYoutubeMovie(id,arr){\n\tif(!isNF){\n\t\tvar dead=${deadList};\n\t\tif(dead.indexOf(id)>=0){\n\t\t\tdocument.write('<div class="youtubeBox" style="padding:16px;text-align:center;"><a href="https://web.archive.org/web/*/https://www.youtube.com/watch?v='+id+'" target="_blank" rel="noopener noreferrer" style="color:#f0dfaa;">Wayback Machineで見る ('+id+')</a></div>');\n\t\t}else{\n\t\t\tdocument.write('<div class="youtubeBox"><iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>');\n\t\t}\n\t}\n}`);
@@ -837,6 +866,10 @@ function sanitizeCommonAsset(srcPath, relPath) {
         if (/members\.dd-on\.jp\/shop/i.test(u)) return shopWebBase;
         const nw = resolveNewsUrl(u);
         if (nw) return nw;
+        const st = resolveStartingUrl(u);
+        if (st) return st;
+        const nc = resolveNetcafeUrl(u);
+        if (nc) return nc;
         return baseUrl;
       })
       .replace(/(["'])\/lestanianews\/top\1/g, `$1${newsWebBase}$1`)
@@ -880,6 +913,8 @@ for (const comp of ['component/base/headerContents.html', 'component/base/footer
       if (u.startsWith('https://ddon-research.github.io') || u.startsWith('https://web.archive.org')) return u;
       const st = resolveStartingUrl(u);
       if (st) return st;
+      const nc = resolveNetcafeUrl(u);
+      if (nc) return nc;
       return 'https://web.archive.org/web/*/' + u;
     });
   const dstComp = path.join(staticDir, comp);
@@ -971,6 +1006,8 @@ function sanitizeSpecialHtml(txt, relInSpecial) {
         if (yt.isYoutube) return `${attrName}=${q}${yt.url}${q}`;
         const st = resolveStartingUrl(u);
         if (st) return `${attrName}=${q}${st}${q}`;
+        const nc = resolveNetcafeUrl(u);
+        if (nc) return `${attrName}=${q}${nc}${q}`;
         return `${attrName}=${q}https://web.archive.org/web/*/${u.startsWith('//') ? 'https:' + u : u}${q}`;
       }
       if (attrName.toLowerCase() === 'src' && /^https?:\/\/(?:www\.)?youtube(?:-nocookie)?\.com\/embed\//i.test(u)) {

@@ -19,7 +19,7 @@ const NOT_REQUESTS = [
   /^https?:\/\/(?:www\.|m\.)?youtube\.com\/(?:watch\?(?:[^"'`\s]*&)?v=[A-Za-z0-9_-]{11}|watch\?v=$|user\/cogmovie(?:[/?#]|$))/i,
   /^https:\/\/www\.youtube-nocookie\.com\/embed\/(?:[A-Za-z0-9_-]{11}(?:\?[^"'`\s]*)?)?$/,
   /^https?:\/\/youtu\.be\/[A-Za-z0-9_-]{11}(?:[/?#]|$)/i,
-  /^https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|shop|starting)(?:\/|$)/,
+  /^https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|shop|starting|netcafe)(?:\/|$)/,
   /^https:\/\/docusaurus\.io\/docs\/docusaurus\.config\.js\/#baseUrl$/,
 ];
 

@@ -21,7 +21,7 @@ function revealActive(root) {
 export default function ContentWrapper(props) {
   const root = useRef(null);
   const { pathname } = useLocation();
-  const { words } = useLocale();
+  const { locale, words } = useLocale();
   const netcafeBanner = useBaseUrl('/img/common/img/banner/left/banner_left_netcafe.jpg');
 
   useEffect(() => {
@@ -91,10 +91,10 @@ export default function ContentWrapper(props) {
         </div>
         <div className="pm-sidebar-banners">
           <a
-            href="https://web.archive.org/web/*/http://netcafe.dd-on.jp/"
+            href={'https://ddon-research.github.io/ddon-netcafe/' + (locale === 'en' ? 'en/' : '')}
             target="_blank"
             rel="noopener noreferrer"
-            title={`${words.netcafeTitle} (Wayback Machine)`}
+            title={words.netcafeTitle}
           >
             <img src={netcafeBanner} width="270" height="120" alt={words.netcafeTitle} />
           </a>

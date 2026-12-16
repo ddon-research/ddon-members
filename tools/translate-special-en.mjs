@@ -218,7 +218,7 @@ function rewriteSpecialHref(href, isEnBuild) {
   if (/^(?:https?:)?\/\//i.test(t)) {
     if (isEnBuild) {
       return href.replace(
-        /^(https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|shop|starting)\/)(?!en\/)/i,
+        /^(https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|shop|starting|netcafe)\/)(?!en\/)/i,
         '$1en/',
       );
     }
