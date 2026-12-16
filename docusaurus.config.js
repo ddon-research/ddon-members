@@ -4,10 +4,10 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 const baseUrl = process.env.DDON_MEMBERS_BASE_URL || '/ddon-members/';
 const english = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
+const newsHref = 'https://ddon-research.github.io/ddon-news/' + (english ? 'en/' : '');
 const manualHref = 'https://ddon-research.github.io/ddon-manual/' + (english ? 'en/' : '');
 const shopHref = 'https://ddon-research.github.io/ddon-shop/' + (english ? 'en/' : '');
 const startingHref = 'https://ddon-research.github.io/ddon-starting/' + (english ? 'en/' : '');
-const tab = (ja, en) => `<span class="gnavi-tab">${english ? en : ja}</span>`;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -70,7 +70,7 @@ const config = {
       navbar: {
         items: [
           { type: 'custom-membersDropdown', to: '/', label: english ? 'Members Site' : 'メンバーサイト', position: 'left', className: 'gnavi-tab gnavi-current', activeBaseRegex: '.*' },
-          { type: 'html', position: 'left', value: tab('レスタニアニュース', 'Lestania News') },
+          { type: 'custom-newsDropdown', href: newsHref, label: english ? 'Lestania News' : 'レスタニアニュース', position: 'left', className: 'gnavi-tab' },
           { type: 'custom-manualPlatformDropdown', href: manualHref, label: english ? 'Play Manual' : 'プレイマニュアル', position: 'left', className: 'gnavi-tab' },
           { type: 'custom-shopDropdown', href: shopHref, label: english ? 'Shop & Goods' : 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab' },
           { type: 'custom-startingDropdown', href: startingHref, label: english ? 'Starting Guide' : 'ゲームの始め方', position: 'left', className: 'gnavi-tab' },
