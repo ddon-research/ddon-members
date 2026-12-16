@@ -8,7 +8,7 @@
     "port": "node tools/port.mjs",
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "build": "docusaurus build && node tools/check-external.mjs build && node tools/check-text.mjs build",
+    "build": "docusaurus build && node tools/translate-special-en.mjs apply && node tools/check-external.mjs build && node tools/check-text.mjs build",
     "check-external": "node tools/check-external.mjs build",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear"

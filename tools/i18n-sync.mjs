@@ -266,6 +266,14 @@ function processMdx(src, onText, tr) {
       /href="(https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|shop|starting)\/)(?!en\/)([^"]*)"/g,
       'href="$1en/$2"'
     );
+    out = out.replace(
+      /href="\/ddon-members\/(?!en\/)(info|support)(\/[^"]*)?"/g,
+      'href="/ddon-members/en/$1$2"'
+    );
+    out = out.replace(
+      /href="\/ddon-members\/"/g,
+      'href="/ddon-members/en/"'
+    );
   }
   return fm + out;
 }

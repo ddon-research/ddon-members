@@ -75,7 +75,7 @@ const config = {
           { type: 'custom-shopDropdown', href: shopHref, label: english ? 'Shop & Goods' : 'ショップ＆グッズ', position: 'left', className: 'gnavi-tab' },
           { type: 'custom-startingDropdown', href: startingHref, label: english ? 'Starting Guide' : 'ゲームの始め方', position: 'left', className: 'gnavi-tab' },
           { type: 'localeDropdown', position: 'right', className: 'gnavi-tab gnavi-simple' },
-          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + baseUrl + 'info/special/app_companion/top" target="_blank" rel="noopener noreferrer">' + (english ? 'Official App' : '公式アプリ') + '</a>' },
+          { type: 'html', position: 'right', value: '<a class="gnavi-tab gnavi-simple" href="' + baseUrl + (english ? 'en/' : '') + 'info/special/app_companion/top" target="_blank" rel="noopener noreferrer">' + (english ? 'Official App' : '公式アプリ') + '</a>' },
         ],
       },
       prism: { theme: prismThemes.github },
