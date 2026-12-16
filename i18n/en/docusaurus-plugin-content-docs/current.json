@@ -1,0 +1,77 @@
+{
+  "sidebar.members.category.お知らせ": {
+    "message": "Announcements"
+  },
+  "sidebar.members.doc.トップ": {
+    "message": "Top"
+  },
+  "sidebar.members.doc.一覧": {
+    "message": "List"
+  },
+  "sidebar.members.doc.運営・サービス": {
+    "message": "Operations & Service"
+  },
+  "sidebar.members.doc.イベント・キャンペーン": {
+    "message": "Events & Campaigns"
+  },
+  "sidebar.members.doc.アップデート・メンテナンス": {
+    "message": "Update & Maintenance"
+  },
+  "sidebar.members.doc.その他": {
+    "message": "Other"
+  },
+  "sidebar.members.doc.スペシャル": {
+    "message": "Special"
+  },
+  "sidebar.members.category.プレイマナー": {
+    "message": "Play Manner"
+  },
+  "sidebar.members.doc.はじめてのDDONマナー講座": {
+    "message": "First-Time DDON Manner Lesson"
+  },
+  "sidebar.members.doc.ID・パスワードの管理": {
+    "message": "ID and Password Management"
+  },
+  "sidebar.members.doc.セキュリティ対策をしよう": {
+    "message": "Take Security Measures"
+  },
+  "sidebar.members.doc.犯罪予告について": {
+    "message": "Regarding Crime Threats"
+  },
+  "sidebar.members.doc.規約違反に関する罰則規定": {
+    "message": "Penalty Regulations Regarding Terms of Service Violations"
+  },
+  "sidebar.members.category.ヘルプ・サポート": {
+    "message": "Help & Support"
+  },
+  "sidebar.members.doc.Q＆A": {
+    "message": "Q&A"
+  },
+  "sidebar.members.doc.不具合対応状況": {
+    "message": "Bug Response Status"
+  },
+  "sidebar.members.doc.お問い合わせ": {
+    "message": "Inquiries"
+  },
+  "sidebar.members.doc.ご意見・ご要望": {
+    "message": "Opinions and Requests"
+  },
+  "sidebar.members.doc.ご利用上の注意": {
+    "message": "Notes on Usage"
+  },
+  "sidebar.members.doc.保護者のみなさまへ": {
+    "message": "To Parents and Guardians"
+  },
+  "sidebar.members.doc.利用規約": {
+    "message": "Terms of Service"
+  },
+  "sidebar.members.doc.プレイ料金ポリシー": {
+    "message": "Play Fee Policy"
+  },
+  "sidebar.members.doc.プライバシーポリシー": {
+    "message": "Privacy Policy"
+  },
+  "sidebar.members.category.アーカイブ記事": {
+    "message": "Archive Articles"
+  }
+}

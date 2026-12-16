@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import Navbar from '@theme-original/Navbar';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -33,7 +33,21 @@ export default function NavbarWrapper(props) {
   const base = useBaseUrl('/');
   const heroUrl = useBaseUrl('/img/common/img/banner/header/headerVisual_20190926.png');
   const { pathname } = useLocation();
+  const { words } = useLocale();
   const isHome = pathname === base || pathname === base.slice(0, -1) || pathname === '/';
+
+  useEffect(() => {
+    const onClick = (e) => {
+      const a = e.target?.closest?.('.navbar a[lang]');
+      if (!a) return;
+      const lang = a.getAttribute('lang');
+      if (lang === 'ja' || lang === 'en') {
+        try { localStorage.setItem('ddon-members-locale', lang); } catch {}
+      }
+    };
+    document.addEventListener('click', onClick, true);
+    return () => document.removeEventListener('click', onClick, true);
+  }, []);
 
   return (
     <>
@@ -44,7 +58,7 @@ export default function NavbarWrapper(props) {
       {isHome && (
         <div id="headerVisual" className="members-hero-visual">
           <div className="inr">
-            <img src={heroUrl} width="1024" alt="ドラゴンズドグマ オンライン(DDON)" className="headerVisual_pc" />
+            <img src={heroUrl} width="1024" alt={words.heroAlt} className="headerVisual_pc" />
           </div>
         </div>
       )}

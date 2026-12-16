@@ -44,11 +44,21 @@ export default function ContentWrapper(props) {
           </div>
           <div className="pm-maint-body">
             <span className="note4">
-              定期メンテナンスは<br />毎週木曜日(10:00～14:00)<br />に実施致します。
+              {words.maintScheduleLines.map((line, i) => (
+                <React.Fragment key={i}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
             </span>
             <br />
             <span className="s gray att">
-              ※作業内容により時間が前後する場合が<br />　ございます。
+              {words.maintNoteLines.map((line, i) => (
+                <React.Fragment key={i}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
             </span>
           </div>
         </div>
@@ -64,7 +74,7 @@ export default function ContentWrapper(props) {
                 rel="noopener noreferrer"
                 aria-label="DDON official Twitter (Wayback Machine)"
               >
-                公式Twitterアカウント
+                {words.twitterLabel}
               </a>
             </li>
             <li className="facebook">
@@ -74,7 +84,7 @@ export default function ContentWrapper(props) {
                 rel="noopener noreferrer"
                 aria-label="DDON official Facebook (Wayback Machine)"
               >
-                公式Facebookアカウント
+                {words.facebookLabel}
               </a>
             </li>
           </ul>
@@ -84,9 +94,9 @@ export default function ContentWrapper(props) {
             href="https://web.archive.org/web/*/http://netcafe.dd-on.jp/"
             target="_blank"
             rel="noopener noreferrer"
-            title="ドラゴンズドグマ オンライン(DDON) 公認ネットカフェサイト (Wayback Machine)"
+            title={`${words.netcafeTitle} (Wayback Machine)`}
           >
-            <img src={netcafeBanner} width="270" height="120" alt="ドラゴンズドグマ オンライン(DDON) 公認ネットカフェサイト" />
+            <img src={netcafeBanner} width="270" height="120" alt={words.netcafeTitle} />
           </a>
         </div>
       </div>

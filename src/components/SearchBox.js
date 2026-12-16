@@ -11,8 +11,8 @@ function snippet(text, at, length) {
 }
 
 export default function SearchBox() {
-  const { words } = useLocale();
-  const indexUrl = useBaseUrl('/search-index.json');
+  const { locale, words } = useLocale();
+  const indexUrl = useBaseUrl(locale === 'en' ? '/search-index.en.json' : '/search-index.json');
   const [index, setIndex] = useState(null);
   const [input, setInput] = useState('');
   const [query, setQuery] = useState('');

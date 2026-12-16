@@ -1,17 +1,9 @@
 import React, { useState } from 'react';
 import Link from '@docusaurus/Link';
 import MissingLink from '@site/src/components/MissingLink';
-import noticesData from '@site/src/data/notices.generated.json';
+import { useLocale } from '@site/src/components/locale';
 
-const TABS = [
-  { cat: 0, id: 'listArrival', label: '一覧' },
-  { cat: 1, id: 'listService', label: '運営・サービス' },
-  { cat: 2, id: 'listEvent', label: 'イベント・キャンペーン' },
-  { cat: 3, id: 'listUp', label: 'アップデート・メンテナンス' },
-  { cat: 4, id: 'listEtc', label: 'その他' },
-];
-
-function NoticeItem({ item }) {
+function NoticeItem({ item, importantTag }) {
   const inner = (
     <div className="inr">
       <div className="head">
@@ -19,7 +11,7 @@ function NoticeItem({ item }) {
         <span className="date">{item.date}</span>
       </div>
       <div className="ttl">
-        {item.important && <span className="imp">[重要] </span>}
+        {item.important && <span className="imp">{importantTag}</span>}
         {item.title}
       </div>
     </div>
@@ -40,13 +32,14 @@ function NoticeItem({ item }) {
 
 export default function HomeNoticeTabs() {
   const [cat, setCat] = useState(0);
-  const snap = noticesData.toplistSnapshots[String(cat)] || { important: [], recent: [] };
+  const { words, notices } = useLocale();
+  const snap = notices?.toplistSnapshots?.[String(cat)] || { important: [], recent: [] };
 
   return (
     <div id="index-infomation">
       <div className="_parts_informationTab" id="informationTab">
         <ul>
-          {TABS.map((t) => (
+          {words.tabs.map((t) => (
             <li key={t.cat} id={t.id}>
               <a
                 href={`#cat-${t.cat}`}
@@ -70,7 +63,7 @@ export default function HomeNoticeTabs() {
                 <div className="_parts_border" />
                 <ul>
                   {snap.important.map((it, idx) => (
-                    <NoticeItem key={`imp-${idx}`} item={it} />
+                    <NoticeItem key={`imp-${idx}`} item={it} importantTag={words.importantTag} />
                   ))}
                 </ul>
                 <div className="_parts_border" />
@@ -80,14 +73,14 @@ export default function HomeNoticeTabs() {
               <div className="newList">
                 <ul>
                   {snap.recent.map((it, idx) => (
-                    <NoticeItem key={`rec-${idx}`} item={it} />
+                    <NoticeItem key={`rec-${idx}`} item={it} importantTag={words.importantTag} />
                   ))}
                 </ul>
               </div>
             )}
           </div>
           <div className="_parts_ui_moreBtn top_info">
-            <Link to={`/info/list/${cat}`}>MORE</Link>
+            <Link to={`/info/list/${cat}`}>{words.moreBtn}</Link>
           </div>
         </div>
       </div>

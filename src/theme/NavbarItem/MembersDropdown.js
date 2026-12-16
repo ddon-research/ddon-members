@@ -2,10 +2,11 @@ import React, { useState } from 'react';
 import Link from '@docusaurus/Link';
 import DefaultNavbarItem from '@theme-original/NavbarItem/DefaultNavbarItem';
 import sidebars from '@site/sidebars.generated.json';
+import { useLocale } from '@site/src/components/locale';
 
 const toPath = (id) => (id === 'index' ? '/' : '/' + id);
 
-const MENU_ENTRIES = (sidebars.members || [])
+const RAW_ENTRIES = (sidebars.members || [])
   .filter((e) => e.type === 'category' && !String(e.className || '').includes('hidden-sidebar-group'))
   .map((cat) => ({
     key: cat.label,
@@ -17,6 +18,7 @@ const MENU_ENTRIES = (sidebars.members || [])
 
 export default function MembersDropdown({ type: _type, ...props }) {
   const [open, setOpen] = useState(false);
+  const { trLabel } = useLocale();
 
   if (props.mobile) {
     return <DefaultNavbarItem {...props} />;
@@ -30,14 +32,14 @@ export default function MembersDropdown({ type: _type, ...props }) {
     >
       <DefaultNavbarItem {...props} />
       <ul className="pm-gnavi-shop-menu">
-        {MENU_ENTRIES.map((cat) => (
+        {RAW_ENTRIES.map((cat) => (
           <li key={cat.key} className="pm-gnavi-shop-item has-children">
-            <span className="pm-gnavi-shop-label">{cat.label}</span>
+            <span className="pm-gnavi-shop-label">{trLabel(cat.label)}</span>
             <ul className="pm-gnavi-shop-sub">
               {cat.items.map((sub) => (
                 <li key={sub.id}>
                   <Link to={sub.to} onClick={() => setOpen(false)}>
-                    {sub.label}
+                    {trLabel(sub.label)}
                   </Link>
                 </li>
               ))}

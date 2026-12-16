@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import Link from '@docusaurus/Link';
 import { useDoc } from '@docusaurus/plugin-content-docs/client';
 import ContentVisibility from '@theme/ContentVisibility';
@@ -6,7 +6,6 @@ import DocItemContent from '@theme/DocItem/Content';
 import PageTopButton from '@site/src/components/PageTopButton';
 import { useLocale } from '@site/src/components/locale';
 import dates from '@site/src/data/dates.generated.json';
-import noticesData from '@site/src/data/notices.generated.json';
 
 function PageDates({ id }) {
   const { words } = useLocale();
@@ -33,16 +32,16 @@ function PageDates({ id }) {
   );
 }
 
-const CAT0_NOTICES = noticesData.catLists['0'] || [];
-const DOC_INDEX_IN_CAT0 = new Map(CAT0_NOTICES.map((n, idx) => [n.docId, idx]));
-
 export default function DocItemLayout({ children }) {
   const { metadata } = useDoc();
-  const { frames, words } = useLocale();
+  const { frames, words, notices } = useLocale();
   const frame = frames[metadata.id];
   const titleClass = frame?.titleClass || 'title_infomation';
   const isHome = metadata.id === 'index';
   const articleRef = useRef(null);
+
+  const cat0Notices = notices?.catLists?.['0'] || [];
+  const docIndexInCat0 = useMemo(() => new Map(cat0Notices.map((n, idx) => [n.docId, idx])), [cat0Notices]);
 
   let prevLink = metadata.previous ? { to: metadata.previous.permalink, label: metadata.previous.title } : null;
   let nextLink = metadata.next ? { to: metadata.next.permalink, label: metadata.next.title } : null;
@@ -50,14 +49,14 @@ export default function DocItemLayout({ children }) {
   if (metadata.id.startsWith('info/detail/')) {
     const mCat = /^info\/detail\/(\d+)\//.exec(metadata.id);
     detailListHref = `/info/list/${mCat ? mCat[1] : '0'}`;
-    const idx = DOC_INDEX_IN_CAT0.get(metadata.id);
+    const idx = docIndexInCat0.get(metadata.id);
     if (idx != null) {
-      const newer = idx > 0 ? CAT0_NOTICES[idx - 1] : null;
-      const older = idx < CAT0_NOTICES.length - 1 ? CAT0_NOTICES[idx + 1] : null;
+      const newer = idx > 0 ? cat0Notices[idx - 1] : null;
+      const older = idx < cat0Notices.length - 1 ? cat0Notices[idx + 1] : null;
       prevLink = newer ? { to: '/' + newer.docId, label: newer.title } : null;
       nextLink = older ? { to: '/' + older.docId, label: older.title } : null;
     } else {
-      prevLink = { to: '/info/list/0', label: 'お知らせ一覧' };
+      prevLink = { to: '/info/list/0', label: words.noticeListLabel };
       nextLink = null;
     }
   }
@@ -82,7 +81,7 @@ export default function DocItemLayout({ children }) {
           p.style.display = match ? '' : 'none';
           if (match) shown++;
         }
-        if (countEl) countEl.textContent = `検索結果(全${shown}件)`;
+        if (countEl) countEl.textContent = words.qaResults(shown);
       };
       applyQaFilter();
       if (sel) {
@@ -119,7 +118,7 @@ export default function DocItemLayout({ children }) {
 
       const applyBugFilter = () => {
         const catVal = sel ? sel.value : '0';
-        const catText = sel && sel.selectedOptions?.[0] ? sel.selectedOptions[0].textContent : '全て表示';
+        const catText = sel && sel.selectedOptions?.[0] ? sel.selectedOptions[0].textContent : '';
         let shown = 0;
         for (const p of panels) {
           const okCat = !catVal || catVal === '0' || p.classList.contains('cat_' + catVal);
@@ -128,10 +127,10 @@ export default function DocItemLayout({ children }) {
           p.style.display = show ? '' : 'none';
           if (show) shown++;
         }
-        if (countEl) countEl.textContent = `${catText}　${shown}件`;
+        if (countEl) countEl.textContent = words.bugCount(catText, shown);
         if (emptyNote) {
           if (shown === 0 && activeStatus !== '0') {
-            emptyNote.textContent = 'このステータスの専用ページは Wayback Machine に未収録です（新着ページ収録分の絞り込み結果：0件）。';
+            emptyNote.textContent = words.bugMissingStatus;
             emptyNote.style.display = 'block';
           } else {
             emptyNote.style.display = 'none';
@@ -172,7 +171,7 @@ export default function DocItemLayout({ children }) {
     return () => {
       for (const fn of cleanups) fn();
     };
-  }, [metadata.id]);
+  }, [metadata.id, words]);
 
   if (isHome) {
     return (
@@ -211,7 +210,7 @@ export default function DocItemLayout({ children }) {
             {detailListHref && (
               <div className="info-footerBtn">
                 <div className="_parts_ui_s_Btn">
-                  <Link to={detailListHref}>一覧</Link>
+                  <Link to={detailListHref}>{words.noticeListShort}</Link>
                 </div>
               </div>
             )}
