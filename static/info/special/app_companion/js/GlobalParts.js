@@ -186,7 +186,7 @@ GlobalParts = (function () {
 				var elm='';
 				elm += '<div id="spGlobalnavi"><ul class="_parts_header_spGlobalnavi">';
 				elm += '<li class="spG_members"><a href="/"><div class="spG_icon"></div><p>メンバーサイト</p></a></li>';
-				elm += '<li class="spG_lestanianews"><a href="/lestanianews/top"><div class="spG_icon"></div><p>レスタニア<br/>ニュース</p></a></li>';
+				elm += '<li class="spG_lestanianews"><a href="https://ddon-research.github.io/ddon-news/"><div class="spG_icon"></div><p>レスタニア<br/>ニュース</p></a></li>';
 				elm += '<li class="spG_manual"><a href="/manual/"><div class="spG_icon"></div><p>マニュアル</p></a></li>';
 				elm += '<li class="spG_shop"><a href="/shop/payment/stone/top"><div class="spG_icon"></div><p>ショップ</p></a></li>';
 				elm += '<li class="spG_my"><a href="/my/ss/public"><div class="spG_icon"></div><p>マイページ</p></a></li>';

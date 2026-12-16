@@ -263,7 +263,7 @@ function processMdx(src, onText, tr) {
   flushText(body.length);
   if (tr) {
     out = out.replace(
-      /href="(https:\/\/ddon-research\.github\.io\/ddon-(?:manual|shop|starting)\/)(?!en\/)([^"]*)"/g,
+      /href="(https:\/\/ddon-research\.github\.io\/ddon-(?:news|manual|shop|starting)\/)(?!en\/)([^"]*)"/g,
       'href="$1en/$2"'
     );
   }

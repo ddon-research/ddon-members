@@ -68,7 +68,13 @@ $(function(){
     //////////////////////////////////////////////////////////////////
     // Youtube 動画
     //////////////////////////////////////////////////////////////////
-    $('.youtube').attr({ target: '_blank', rel: 'noopener noreferrer' });
+    $('.youtube').each(function(){
+            var href = $(this).attr('href') || '';
+            var m = /(?:youtube\.com\/watch\?[^#]*?v=|youtu\.be\/)([A-Za-z0-9_-]{11})/i.exec(href);
+            if (!m) return;
+            var box = $('<div class="youtubeBox" style="position:relative;width:100%;max-width:640px;aspect-ratio:16/9;margin:12px auto;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '?rel=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div>');
+            $(this).replaceWith(box);
+          });
     //////////////////////////////////////////////////////////////////
     // click event
     //////////////////////////////////////////////////////////////////

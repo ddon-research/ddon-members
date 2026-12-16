@@ -20,6 +20,19 @@ const baseUrl = (process.env.DDON_MEMBERS_BASE_URL || '/ddon-members/').replace(
 const manualWebBase = 'https://ddon-research.github.io/ddon-manual/';
 const shopWebBase = 'https://ddon-research.github.io/ddon-shop/';
 const startingWebBase = 'https://ddon-research.github.io/ddon-starting/';
+const newsWebBase = 'https://ddon-research.github.io/ddon-news/';
+
+function resolveNewsUrl(u) {
+  const m = /^(?:https?:\/\/members\.dd-on\.jp(?::80)?)?\/lestanianews\/([^?#]*)([?#].*)?$/i.exec((u || '').trim());
+  if (!m) return null;
+  const sub = m[1].replace(/\/index\.html?$/i, '').replace(/\.html?$/i, '').replace(/\/+$/, '');
+  const tail = m[2] || '';
+  if (!sub || sub === 'top') return newsWebBase + tail;
+  if (/^(?:ss\/gallery|item\/(?:weapon\/handsword|armor\/head|material\/metal|useitem)|quest\/(?:list|reward))$/i.test(sub)) {
+    return newsWebBase + sub + tail;
+  }
+  return null;
+}
 
 function resolveStartingUrl(u) {
   const m = /^(?:https?:)?\/\/www\.dd-on\.jp(?::80)?(\/[^?#]*)?([?#].*)?$/i.exec((u || '').trim());
@@ -363,7 +376,12 @@ function jsx(n, fromRel) {
       note(report.external, r.to, fromRel);
       const yt = resolveYoutubeUrl(r.to);
       if (yt.isYoutube) {
-        return `<a className="external-link" href=${JSON.stringify(yt.url)} target="_blank" rel="noopener noreferrer" title=${JSON.stringify(yt.isLive ? 'YouTubeで見る' : 'アーカイブリンク (YouTube非公開): ' + r.to)}>${kids()}</a>`;
+        const link = `<a className="external-link" href=${JSON.stringify(yt.url)} target="_blank" rel="noopener noreferrer" title=${JSON.stringify(yt.isLive ? 'YouTubeで見る' : 'アーカイブリンク (YouTube非公開): ' + r.to)}>${kids()}</a>`;
+        if (yt.isLive && yt.vid && fromRel !== 'info/detail/1/1428.html' && fromRel !== 'info/detail/0/1428.html') {
+          const emb = `<span className="youtubeBox" style={{display:'block',marginTop:'8px'}}><iframe src={${JSON.stringify('https://www.youtube-nocookie.com/embed/' + yt.vid + '?rel=0')}} title={${JSON.stringify(yt.title || 'YouTube video ' + yt.vid)}} frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen loading="lazy" /></span>`;
+          return link + emb;
+        }
+        return link;
       }
       const wb = 'https://web.archive.org/web/*/' + r.to;
       return `<a className="external-link" href=${JSON.stringify(wb)} target="_blank" rel="noopener noreferrer" title=${JSON.stringify('アーカイブリンク: ' + r.to)}>${kids()}</a>`;
@@ -805,6 +823,8 @@ function sanitizeCommonAsset(srcPath, relPath) {
         .replace(/https?:\/\/(?:members|www|cp|netcafe)\.dd-on\.jp[^\s'"]*/g, (u) => {
           if (/members\.dd-on\.jp\/manual/i.test(u)) return manualWebBase;
           if (/members\.dd-on\.jp\/shop/i.test(u)) return shopWebBase;
+          const nw = resolveNewsUrl(u);
+          if (nw) return nw;
           return baseUrl;
         })
         .replace(/function setYoutubeMovie\(id,arr\)\{[\s\S]*?\n\}/, `function setYoutubeMovie(id,arr){\n\tif(!isNF){\n\t\tvar dead=${deadList};\n\t\tif(dead.indexOf(id)>=0){\n\t\t\tdocument.write('<div class="youtubeBox" style="padding:16px;text-align:center;"><a href="https://web.archive.org/web/*/https://www.youtube.com/watch?v='+id+'" target="_blank" rel="noopener noreferrer" style="color:#f0dfaa;">Wayback Machineで見る ('+id+')</a></div>');\n\t\t}else{\n\t\t\tdocument.write('<div class="youtubeBox"><iframe src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>');\n\t\t}\n\t}\n}`);
@@ -815,8 +835,11 @@ function sanitizeCommonAsset(srcPath, relPath) {
       .replace(/https?:\/\/(?:members|www|cp|netcafe)\.dd-on\.jp[^\s'"]*/g, (u) => {
         if (/members\.dd-on\.jp\/manual/i.test(u)) return manualWebBase;
         if (/members\.dd-on\.jp\/shop/i.test(u)) return shopWebBase;
+        const nw = resolveNewsUrl(u);
+        if (nw) return nw;
         return baseUrl;
       })
+      .replace(/(["'])\/lestanianews\/top\1/g, `$1${newsWebBase}$1`)
       .replace(/https?:\/\/(?:www\.google-analytics\.com|platform\.twitter\.com|connect\.facebook\.net)[^\s'"]*/g, '');
     return Buffer.from(txt, 'utf8');
   }
@@ -848,6 +871,10 @@ for (const comp of ['component/base/headerContents.html', 'component/base/footer
     })
     .replace(/(href|src)\s*=\s*(["'])\/manual\//gi, `$1=$2${manualWebBase}`)
     .replace(/(href|src)\s*=\s*(["'])\/shop\//gi, `$1=$2${shopWebBase}`)
+    .replace(/(href)\s*=\s*(["'])(\/lestanianews\/[^"']*)\2/gi, (full, a, q, u) => {
+      const nw = resolveNewsUrl(u);
+      return nw ? `${a}=${q}${nw}${q}` : full;
+    })
     .replace(/(href|src)\s*=\s*(["'])\/["']/gi, `$1=$2${baseUrl}$2`)
     .replace(/https?:\/\/[^\s"'<>]+/gi, (u) => {
       if (u.startsWith('https://ddon-research.github.io') || u.startsWith('https://web.archive.org')) return u;
@@ -897,7 +924,7 @@ function sanitizeSpecialHtml(txt, relInSpecial) {
       /yjtag\.jp/i.test(body) ? '' : full
     )
     .replace(/<link[^>]+href=["']https?:\/\/fonts\.googleapis\.com[^"']*["'][^>]*>/gi, '')
-    .replace(/<meta[^>]+(?:og:url|og:image)[^>]*>/gi, '');
+    .replace(/<meta[^>]+(?:og:url|og:image|twitter:image|twitter:url)[^>]*>/gi, '');
 
   // Rewrite <meta http-equiv="refresh" content="0; URL='/info/special/...'">
   txt = txt.replace(/(<meta\b[^>]*http-equiv\s*=\s*["']?refresh["']?[^>]*content\s*=\s*["'][^"']*?URL\s*=\s*['"]?)([^"'>]+)(['"]?[^>]*>)/gi, (full, pre, rawUrl, post) => {
@@ -1011,6 +1038,10 @@ function sanitizeSpecialHtml(txt, relInSpecial) {
   // Rewrite root-relative PackageLoader paths in inline JS calls inside special HTML
   txt = txt.replace(/(PackageLoader\.(?:updateRootPath|loadScript|loadCss)\(\s*["'])\/(info\/)/gi, `$1${baseUrl}$2`);
 
+  if (relInSpecial === 'season3_0/report3.html' || relInSpecial === 'season3_2/highscepter.html') {
+    txt = txt.replace(/<a(?![^>]*\bclass=)\s+([^>]*href=["']https:\/\/www\.youtube\.com\/watch\?[^"']+["'][^>]*)>/gi, '<a class="youtube" $1>');
+  }
+
   // Neutralize leftover literal URLs inside inline scripts (keep live YouTube URLs)
   txt = txt.replace(/(["'`])https?:\/\/(?!(?:ddon-research\.github\.io|web\.archive\.org|www\.w3\.org|(?:www\.)?youtube(?:-nocookie)?\.com\/embed\/))([A-Za-z0-9.-]+\.[A-Za-z]{2,}[^"'`\s]*)\1/g, (full, q, rest) => {
     const orig = 'https://' + rest;
@@ -1116,6 +1147,7 @@ function sanitizeSpecialCssOrJs(txt, relInSpecial, isCss) {
         }
         return `${q}${baseUrl}${p.slice(1)}${q}`;
       })
+      .replace(/(["'])\/(lestanianews\/top)\1/g, `$1${newsWebBase}$1`)
       .replace(/(?<!\+\s*)(["'])\/(info\/special\/|common\/|component\/)/g, `$1${baseUrl}$2`)
       .replace(/(?:\.\.\/)+common\/img\/([^"'\s)]+)/g, (full, p) => {
         const res = resolveArchiveAsset('/common/img/' + p, '/info/special/' + relInSpecial);
@@ -1145,7 +1177,13 @@ function sanitizeSpecialCssOrJs(txt, relInSpecial, isCss) {
       txt = txt
         .replace(
           /\$\('\.youtube'\)\.each\([\s\S]*?\$\(["']\.youtube["']\)\.colorbox\(\{[\s\S]*?\}\);/,
-          "$('.youtube').attr({ target: '_blank', rel: 'noopener noreferrer' });"
+          `$('.youtube').each(function(){
+            var href = $(this).attr('href') || '';
+            var m = /(?:youtube\\.com\\/watch\\?[^#]*?v=|youtu\\.be\\/)([A-Za-z0-9_-]{11})/i.exec(href);
+            if (!m) return;
+            var box = $('<div class="youtubeBox" style="position:relative;width:100%;max-width:640px;aspect-ratio:16/9;margin:12px auto;background:#000;"><iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '?rel=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;"></iframe></div>');
+            $(this).replaceWith(box);
+          });`
         )
         .replace(/page\[getFileName\(href\)\]\.end\(\);/g, 'if (page[getFileName(href)]) page[getFileName(href)].end();')
         .replace(/pageTopBtn\.end\(\);/g, 'if (pageTopBtn) pageTopBtn.end();')
