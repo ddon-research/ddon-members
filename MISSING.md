@@ -2,7 +2,7 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp`).
 
-## Missing images / assets (870)
+## Missing images / assets (866)
 
 | target | referenced by |
 | --- | --- |
@@ -290,10 +290,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/2131_1.jpg` | info/detail/2/2131/index.html |
 | `/info/u/image/2132_3.png` | info/detail/2/2340/index.html, info/detail/2/2505/index.html |
 | `/info/u/image/2154_3.jpg` | info/detail/2/2176/index.html |
-| `/info/u/image/2170_1.jpg` | info/detail/2/2170/index.html |
-| `/info/u/image/2170_3.jpg` | info/detail/2/2170/index.html |
-| `/info/u/image/2170_5.jpg` | info/detail/2/2170/index.html |
-| `/info/u/image/2170_6.jpg` | info/detail/2/2170/index.html |
 | `/info/u/image/2185_1.jpg` | info/detail/2/2185/index.html |
 | `/info/u/image/2186_1.jpg` | info/detail/2/2186/index.html |
 | `/info/u/image/2186_3.jpg` | info/detail/2/2186/index.html |

@@ -939,14 +939,19 @@ function sanitizeSpecialHtml(txt, relInSpecial) {
     }
     if (/^(?:https?:)?\/\//i.test(u)) {
       if (isNav) {
+        if (/^https?:\/\/(?:web\.archive\.org\/|ddon-research\.github\.io\/)/i.test(u)) return full;
         const yt = resolveYoutubeUrl(u);
         if (yt.isYoutube) return `${attrName}=${q}${yt.url}${q}`;
         const st = resolveStartingUrl(u);
         if (st) return `${attrName}=${q}${st}${q}`;
         return `${attrName}=${q}https://web.archive.org/web/*/${u.startsWith('//') ? 'https:' + u : u}${q}`;
       }
+      if (attrName.toLowerCase() === 'src' && /^https?:\/\/(?:www\.)?youtube(?:-nocookie)?\.com\/embed\//i.test(u)) {
+        return full;
+      }
       return `${attrName}=${q}${q}`;
     }
+    if (u.startsWith(baseUrl)) return full;
     if (u.startsWith('/')) {
       const [rawP, frag] = u.split('#');
       const fragStr = frag ? '#' + frag : '';
@@ -1007,7 +1012,7 @@ function sanitizeSpecialHtml(txt, relInSpecial) {
   txt = txt.replace(/(PackageLoader\.(?:updateRootPath|loadScript|loadCss)\(\s*["'])\/(info\/)/gi, `$1${baseUrl}$2`);
 
   // Neutralize leftover literal URLs inside inline scripts (keep live YouTube URLs)
-  txt = txt.replace(/(["'`])https?:\/\/(?!(?:ddon-research\.github\.io|web\.archive\.org|www\.w3\.org))([A-Za-z0-9.-]+\.[A-Za-z]{2,}[^"'`\s]*)\1/g, (full, q, rest) => {
+  txt = txt.replace(/(["'`])https?:\/\/(?!(?:ddon-research\.github\.io|web\.archive\.org|www\.w3\.org|(?:www\.)?youtube(?:-nocookie)?\.com\/embed\/))([A-Za-z0-9.-]+\.[A-Za-z]{2,}[^"'`\s]*)\1/g, (full, q, rest) => {
     const orig = 'https://' + rest;
     const yt = resolveYoutubeUrl(orig);
     if (yt.isYoutube) return `${q}${yt.url}${q}`;
@@ -1188,14 +1193,28 @@ for (const abs of specialEntries) {
   }
 }
 
-// Also copy recovered assets belonging to info/special/** if not already present in static/info/special
+// Also copy/sanitize recovered files belonging to info/special/** if not already present in static/info/special
 const recSpecialRoot = path.join(recoveredRoot, 'info', 'special');
 if (fs.existsSync(recSpecialRoot)) {
   for (const abs of walkFiles(recSpecialRoot).sort()) {
     const relInSpecial = path.relative(recSpecialRoot, abs).replace(/\\/g, '/');
     const dst = path.join(staticSpecial, relInSpecial);
-    if (!fs.existsSync(dst)) {
-      fs.mkdirSync(path.dirname(dst), { recursive: true });
+    if (fs.existsSync(dst)) continue;
+    fs.mkdirSync(path.dirname(dst), { recursive: true });
+    const ext = path.extname(relInSpecial).toLowerCase();
+    if (ext === '.html' || ext === '.htm') {
+      const rawHtml = fs.readFileSync(abs, 'utf8');
+      const titleM = /<title>([\s\S]*?)<\/title>/i.exec(rawHtml);
+      const spTitle = titleM ? titleM[1].replace(/\s+/g, ' ').split('｜')[0].trim() : relInSpecial;
+      specialPages.push({
+        rel: relInSpecial,
+        rawRel: relInSpecial,
+        folder: posixpath.dirname(relInSpecial),
+        title: spTitle,
+        reconstructed: true,
+      });
+      fs.writeFileSync(dst, sanitizeSpecialHtml(rawHtml, relInSpecial), 'utf8');
+    } else {
       fs.copyFileSync(abs, dst);
     }
   }
@@ -1819,7 +1838,12 @@ if (!fs.existsSync(warMissionIndexJs)) {
   const rows = specialPages.map((p) => {
     const href = `${baseUrl}info/special/${p.rel.replace(/\.html?$/i, '')}`;
     const snap = sourcesMap.get('info/special/' + p.rel)?.url || sourcesMap.get('info/special/' + p.rawRel)?.url || '';
-    return `<li><a href=${JSON.stringify(href)} target="_blank" rel="noopener noreferrer">${p.title || p.rel}</a> <span style={{color:'#9c9586', fontSize:'12px'}}>（<code>${p.rel}</code>）</span>${snap ? ` — <a href=${JSON.stringify(snap)} target="_blank" rel="noopener noreferrer" style={{fontSize:'12px'}}>Archive.org</a>` : ''}</li>`;
+    const noteBadge = p.reconstructed
+      ? ` — <span style={{color:'#c9b478', fontSize:'12px'}}>再構成ページ（プレスリリース・保存資料より）</span>`
+      : snap
+        ? ` — <a href=${JSON.stringify(snap)} target="_blank" rel="noopener noreferrer" style={{fontSize:'12px'}}>Archive.org</a>`
+        : '';
+    return `<li><a href=${JSON.stringify(href)} target="_blank" rel="noopener noreferrer">${p.title || p.rel}</a> <span style={{color:'#9c9586', fontSize:'12px'}}>（<code>${p.rel}</code>）</span>${noteBadge}</li>`;
   }).join('\n');
   const specialDocBody = `<div className="contents members-special-index">
   <div className="_parts_info_title"><h3>スペシャルページ一覧（アーカイブ収録）</h3></div>
