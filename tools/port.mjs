@@ -1279,26 +1279,29 @@ for (const abs of specialEntries) {
   }
 }
 
-// Also copy/sanitize recovered files belonging to info/special/** if not already present in static/info/special
+// Also copy/sanitize recovered files belonging to info/special/** (overriding re-zero_collabo with fuller archive.ph capture)
 const recSpecialRoot = path.join(recoveredRoot, 'info', 'special');
 if (fs.existsSync(recSpecialRoot)) {
   for (const abs of walkFiles(recSpecialRoot).sort()) {
     const relInSpecial = path.relative(recSpecialRoot, abs).replace(/\\/g, '/');
     const dst = path.join(staticSpecial, relInSpecial);
-    if (fs.existsSync(dst)) continue;
+    if (fs.existsSync(dst) && !relInSpecial.startsWith('re-zero_collabo/')) continue;
     fs.mkdirSync(path.dirname(dst), { recursive: true });
     const ext = path.extname(relInSpecial).toLowerCase();
     if (ext === '.html' || ext === '.htm') {
       const rawHtml = fs.readFileSync(abs, 'utf8');
       const titleM = /<title>([\s\S]*?)<\/title>/i.exec(rawHtml);
       const spTitle = titleM ? titleM[1].replace(/\s+/g, ' ').split('｜')[0].trim() : relInSpecial;
-      specialPages.push({
-        rel: relInSpecial,
-        rawRel: relInSpecial,
-        folder: posixpath.dirname(relInSpecial),
-        title: spTitle,
-        reconstructed: true,
-      });
+      if (!seenSpecialDst.has(relInSpecial)) {
+        seenSpecialDst.add(relInSpecial);
+        specialPages.push({
+          rel: relInSpecial,
+          rawRel: relInSpecial,
+          folder: posixpath.dirname(relInSpecial),
+          title: spTitle,
+          reconstructed: true,
+        });
+      }
       fs.writeFileSync(dst, sanitizeSpecialHtml(rawHtml, relInSpecial), 'utf8');
     } else {
       fs.copyFileSync(abs, dst);
