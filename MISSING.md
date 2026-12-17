@@ -2,7 +2,7 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp`).
 
-## Missing images / assets (492)
+## Missing images / assets (483)
 
 | target | referenced by |
 | --- | --- |
@@ -95,13 +95,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1296_1.jpg` | info/detail/2/1296/index.html, info/detail/2/1975/index.html |
 | `/info/u/image/1296_2.jpg` | info/detail/2/1296/index.html, info/detail/2/1300/index.html |
 | `/info/u/image/1300_2.jpg` | info/detail/2/1300/index.html |
-| `/info/u/image/1358_1.jpg` | info/detail/2/1358/index.html |
-| `/info/u/image/1358_2.jpg` | info/detail/2/1358/index.html |
-| `/info/u/image/1358_3.jpg` | info/detail/2/1358/index.html |
-| `/info/u/image/1358_4.jpg` | info/detail/2/1358/index.html |
-| `/info/u/image/1358_5.jpg` | info/detail/2/1358/index.html |
-| `/info/u/image/1358_6.png` | info/detail/2/1358/index.html |
-| `/info/u/image/1358_7.jpg` | info/detail/2/1358/index.html |
 | `/info/u/image/1411_1.jpg` | info/detail/2/2055/index.html |
 | `/info/u/image/1420_10.jpg` | info/detail/3/1420/index.html |
 | `/info/u/image/1420_11.jpg` | info/detail/3/1420/index.html |
@@ -121,12 +114,10 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1550_1.png` | info/detail/2/1550/index.html |
 | `/info/u/image/1550_2.jpg` | info/detail/2/1550/index.html |
 | `/info/u/image/1560_1.jpg` | info/detail/2/1560/index.html, info/detail/2/1615/index.html, info/detail/2/1653/index.html |
-| `/info/u/image/1562_12.jpg` | info/detail/2/1562/index.html |
 | `/info/u/image/1562_2.jpg` | info/detail/2/1562/index.html |
 | `/info/u/image/1567_1.png` | info/detail/2/1567/index.html |
 | `/info/u/image/1567_2.jpg` | info/detail/2/1567/index.html |
 | `/info/u/image/1620_1.jpg` | info/detail/2/1620/index.html |
-| `/info/u/image/1643_2.jpg` | info/detail/2/1643/index.html |
 | `/info/u/image/1656_1.png` | info/detail/2/1656/index.html |
 | `/info/u/image/1656_2.jpg` | info/detail/2/1656/index.html |
 | `/info/u/image/1662_1.jpg` | info/detail/2/1662/index.html |
