@@ -179,10 +179,23 @@ for (const cat of ['1', '2', '3', '4', '0']) {
   }
 }
 
-const supportFiles = walkFiles(path.join(archRoot, 'support'))
-  .filter((p) => p.endsWith('.html'))
-  .map((p) => path.relative(archRoot, p).replace(/\\/g, '/'))
-  .sort();
+const supportSourceRoot = new Map();
+const supportSet = new Set();
+for (const p of walkFiles(path.join(archRoot, 'support'))) {
+  if (!p.endsWith('.html')) continue;
+  const rel = path.relative(archRoot, p).replace(/\\/g, '/');
+  supportSet.add(rel);
+  supportSourceRoot.set(rel, archRoot);
+}
+for (const p of walkFiles(path.join(recoveredRoot, 'support'))) {
+  if (!p.endsWith('.html')) continue;
+  const rel = path.relative(recoveredRoot, p).replace(/\\/g, '/');
+  if (!supportSet.has(rel)) {
+    supportSet.add(rel);
+    supportSourceRoot.set(rel, recoveredRoot);
+  }
+}
+const supportFiles = [...supportSet].sort();
 
 const docIdOf = (rel) => {
   if (rel === 'index.html') return 'index';
@@ -472,16 +485,21 @@ function jsx(n, fromRel) {
   return `<${tag}${attrs(n, [], fromRel)}>${kids()}</${tag}>`;
 }
 
-// ---- read SOURCES.tsv ---------------------------------------------------------------------
+// ---- read SOURCES.tsv (+ SOURCES-CC.tsv) -------------------------------------------------
 const sourcesMap = new Map();
-for (const line of fs.readFileSync(path.join(archRoot, 'SOURCES.tsv'), 'utf8').split(/\r?\n/).slice(1)) {
-  if (!line.trim()) continue;
-  const [rel, snapUrl, ts] = line.split('\t');
-  sourcesMap.set(rel, {
-    captured: ts ? `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}` : '',
-    url: snapUrl || '',
-    origPath: rel.replace(/\/index\.html$/, ''),
-  });
+for (const srcTsv of [path.join(archRoot, 'SOURCES.tsv'), path.join(recoveredRoot, 'SOURCES-CC.tsv')]) {
+  if (!fs.existsSync(srcTsv)) continue;
+  for (const line of fs.readFileSync(srcTsv, 'utf8').split(/\r?\n/).slice(1)) {
+    if (!line.trim()) continue;
+    const [rel, snapUrl, ts] = line.split('\t');
+    if (rel && !sourcesMap.has(rel)) {
+      sourcesMap.set(rel, {
+        captured: ts ? `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}` : '',
+        url: snapUrl || '',
+        origPath: rel.replace(/\/index\.html$/, ''),
+      });
+    }
+  }
 }
 
 // ---- clean output dirs --------------------------------------------------------------------
@@ -798,7 +816,9 @@ const PLAYMANNER_IDS = new Set([
 
 for (const rel of supportFiles) {
   const id = docIdOf(rel);
-  const doc = parse(readMaybeGz(path.join(archRoot, rel)));
+  const srcRoot = supportSourceRoot.get(rel) || archRoot;
+  const srcLabel = srcRoot === recoveredRoot ? 'recovered' : 'archive';
+  const doc = parse(readMaybeGz(path.join(srcRoot, rel)));
   const titleTag = find(doc, (x) => x.tagName === 'title');
   const h3 = find(doc, (x) => x.tagName === 'h3');
   const title = (h3 ? textOf(h3).replace(/\s+/g, ' ').trim() : '') || (titleTag ? textOf(titleTag).split('｜')[0].trim() : id);
@@ -815,8 +835,8 @@ for (const rel of supportFiles) {
     }
   }
   const mdxBody = innerNodes.map((n) => jsx(n, rel)).join('').replace(/\n{2,}/g, '\n').trim();
-  const interactiveAttr = id === 'support/qa/search' ? ' data-interactive="qa"' : id === 'support/bug/new' ? ' data-interactive="bug"' : '';
-  writeMdxDoc(id, '/' + id, title, `<div className="contents members-support-doc"${interactiveAttr}>\n${mdxBody}\n</div>`, `Ported from archive/${rel} by tools/port.mjs`);
+  const interactiveAttr = id === 'support/qa/search' ? ' data-interactive="qa"' : id.startsWith('support/bug/') ? ' data-interactive="bug"' : '';
+  writeMdxDoc(id, '/' + id, title, `<div className="contents members-support-doc"${interactiveAttr}>\n${mdxBody}\n</div>`, `Ported from ${supportSourceRoot.get(rel) === recoveredRoot ? 'recovered' : 'archive'}/${rel} by tools/port.mjs`);
   if (sourcesMap.has(rel)) dates[id] = sourcesMap.get(rel);
   search.push({ id, title, text: innerNodes.map(textOf).join(' ').replace(/\s+/g, ' ').trim() });
   report.pages.push(id);
@@ -1119,9 +1139,15 @@ function sanitizeSpecialHtml(txt, relInSpecial) {
     txt = txt.replace(/<a(?![^>]*\bclass=)\s+([^>]*href=["']https:\/\/www\.youtube\.com\/watch\?[^"']+["'][^>]*)>/gi, '<a class="youtube" $1>');
   }
 
-  // Neutralize leftover literal URLs inside inline scripts (keep live YouTube URLs)
-  txt = txt.replace(/(["'`])https?:\/\/(?!(?:ddon-research\.github\.io|web\.archive\.org|www\.w3\.org|(?:www\.)?youtube(?:-nocookie)?\.com\/embed\/))([A-Za-z0-9.-]+\.[A-Za-z]{2,}[^"'`\s]*)\1/g, (full, q, rest) => {
+  // Neutralize leftover literal URLs inside inline scripts (keep live YouTube URLs & prefix templates)
+  txt = txt.replace(/(["'`])https?:\/\/(?!(?:ddon-research\.github\.io|web\.archive\.org|www\.w3\.org|www\.youtube-nocookie\.com\/embed\/))([A-Za-z0-9.-]+\.[A-Za-z]{2,}[^"'`\s]*)\1/g, (full, q, rest) => {
     const orig = 'https://' + rest;
+    if (/^https?:\/\/(?:www\.|m\.)?youtube\.com\/watch\?v=$/i.test(orig)) {
+      return `${q}https://www.youtube.com/watch?v=${q}`;
+    }
+    if (/^https?:\/\/(?:www\.|m\.)?youtube\.com\/embed\/$/i.test(orig)) {
+      return `${q}https://www.youtube-nocookie.com/embed/${q}`;
+    }
     const yt = resolveYoutubeUrl(orig);
     if (yt.isYoutube) return `${q}${yt.url}${q}`;
     return `${q}https://web.archive.org/web/*/${orig}${q}`;
@@ -2043,7 +2069,7 @@ const sidebar = [
     collapsed: true,
     className: 'hidden-sidebar-group',
     items: [
-      ...['support/qa/a2', 'support/qa/a5', 'support/qa/a39', 'support/inquiry-launcher'].filter((x) => allDocIds.has(x)),
+      ...['support/qa/a2', 'support/qa/a5', 'support/qa/a39', 'support/inquiry-launcher', 'support/bug/done', 'support/bug/impossible'].filter((x) => allDocIds.has(x)),
       ...detailFiles.map(docIdOf),
     ],
   },

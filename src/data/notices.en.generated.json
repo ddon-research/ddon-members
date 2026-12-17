@@ -198,8 +198,8 @@
         {
           "aid": "752",
           "cat": 2,
-          "docId": null,
-          "missingTo": "/info/detail/2/752",
+          "docId": "info/detail/2/752",
+          "missingTo": null,
           "date": "2016/04/07",
           "icon": "event",
           "important": false,
@@ -1238,6 +1238,15 @@
         "title": "Clear Main Quests to get a total of Silver Ticket x600!"
       },
       {
+        "id": "2641",
+        "cat": 2,
+        "docId": "info/detail/2/2641",
+        "date": "2019/04/04",
+        "icon": "event",
+        "important": false,
+        "title": "Extreme Mission \"War Demon Alliance Echoing in the Fortress\" Now Available"
+      },
+      {
         "id": "2640",
         "cat": 2,
         "docId": "info/detail/2/2640",
@@ -1382,6 +1391,15 @@
         "title": "Get rare crests in \"Special! Crest RUSH\""
       },
       {
+        "id": "2616",
+        "cat": 2,
+        "docId": "info/detail/2/2616",
+        "date": "2019/03/14",
+        "icon": "event",
+        "important": false,
+        "title": "[Starts March 20] \"White Dragon Festival - Dedication\" Advance Information"
+      },
+      {
         "id": "2615",
         "cat": 2,
         "docId": "info/detail/2/2615",
@@ -1508,6 +1526,15 @@
         "title": "[Fixed] Issue Where White Day Event Quests Were Not Being Distributed"
       },
       {
+        "id": "2598",
+        "cat": 2,
+        "docId": "info/detail/2/2598",
+        "date": "2019/03/01",
+        "icon": "campaign",
+        "important": false,
+        "title": "Guaranteed to Receive! 7-Eleven x BitCash Campaign"
+      },
+      {
         "id": "2603",
         "cat": 3,
         "docId": "info/detail/3/2603",
@@ -1553,6 +1580,24 @@
         "title": "[Ending Soon] [Addictive! Rich Concentrated Chocolate Style] Valentine's Equipment Sale"
       },
       {
+        "id": "2596",
+        "cat": 2,
+        "docId": "info/detail/2/2596",
+        "date": "2019/02/21",
+        "icon": "event",
+        "important": false,
+        "title": "Obtain Massive Experience points! 'Board Quest Festa & Bounty Grand Subjugation'"
+      },
+      {
+        "id": "2591",
+        "cat": 2,
+        "docId": "info/detail/2/2591",
+        "date": "2019/02/21",
+        "icon": "event",
+        "important": false,
+        "title": "\"Akkershell Retrospective Chronicles\" 1st Cumulative Points Ranking Published"
+      },
+      {
         "id": "2578",
         "cat": 2,
         "docId": "info/detail/2/2578",
@@ -1589,6 +1634,15 @@
         "title": "[Resolved] February 15 Issue Where Players May Be Disconnected from the Game and Unable to Log In"
       },
       {
+        "id": "2586",
+        "cat": 2,
+        "docId": "info/detail/2/2586",
+        "date": "2019/02/15",
+        "icon": "event",
+        "important": false,
+        "title": "[Addendum] [Starts February 21] \"White Dragon Festival - Dedication\" Advance Information"
+      },
+      {
         "id": "2588",
         "cat": 2,
         "docId": "info/detail/2/2588",
@@ -1614,6 +1668,15 @@
         "icon": "campaign",
         "important": false,
         "title": "Armor Box Treasure Lot \"Battle-Tested Military Uniform\" Sale"
+      },
+      {
+        "id": "2584",
+        "cat": 2,
+        "docId": "info/detail/2/2584",
+        "date": "2019/02/14",
+        "icon": "campaign",
+        "important": false,
+        "title": "Weapon Box Treasure Lot \"Glacial Fierce Blade\" On Sale"
       },
       {
         "id": "2567",
@@ -1650,6 +1713,42 @@
         "icon": "maintenance",
         "important": false,
         "title": "Notice Regarding February 20th Rakuten Edy Maintenance"
+      },
+      {
+        "id": "2583",
+        "cat": 3,
+        "docId": "info/detail/3/2583",
+        "date": "2019/02/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Schedule Changed] Notice of February 14 COG System Maintenance"
+      },
+      {
+        "id": "2581",
+        "cat": 3,
+        "docId": "info/detail/3/2581",
+        "date": "2019/02/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 19 \"NET CASH\" Maintenance"
+      },
+      {
+        "id": "2580",
+        "cat": 3,
+        "docId": "info/detail/3/2580",
+        "date": "2019/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 18 \"au Easy Payment\" Maintenance"
+      },
+      {
+        "id": "2579",
+        "cat": 3,
+        "docId": "info/detail/3/2579",
+        "date": "2019/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 18 \"WebMoney\" Maintenance"
       },
       {
         "id": "2577",
@@ -1697,6 +1796,15 @@
         "title": "Notice of January 31 Update to the \"Bug Response Status\" Page"
       },
       {
+        "id": "2571",
+        "cat": 3,
+        "docId": "info/detail/3/2571",
+        "date": "2019/01/31",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 31 Update Contents"
+      },
+      {
         "id": "2569",
         "cat": 2,
         "docId": "info/detail/2/2569",
@@ -1733,6 +1841,15 @@
         "title": "[Addendum] [Until January 31] [Overall Reward Item Sale] \"White Dragon Festival ~Dedication~\""
       },
       {
+        "id": "2547",
+        "cat": 2,
+        "docId": "info/detail/2/2547",
+        "date": "2019/01/30",
+        "icon": "campaign",
+        "important": false,
+        "title": "Treasure Lot \"Sacred Relics of Heroic Spirits\" On Sale"
+      },
+      {
         "id": "2565",
         "cat": 3,
         "docId": "info/detail/3/2565",
@@ -1740,6 +1857,51 @@
         "icon": "maintenance",
         "important": false,
         "title": "Notice Regarding February 5th Partial Credit Card Payment Maintenance"
+      },
+      {
+        "id": "2563",
+        "cat": 2,
+        "docId": "info/detail/2/2563",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "[Until January 31] [War Mission] \"Special Battle Condition\" Guaranteed from 22:00 to 24:00!"
+      },
+      {
+        "id": "2562",
+        "cat": 2,
+        "docId": "info/detail/2/2562",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "[Let's Head to Bitterblack!] Get Massive Amounts of Two Types of Deed Boxes!"
+      },
+      {
+        "id": "2561",
+        "cat": 2,
+        "docId": "info/detail/2/2561",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "[Preview] [From February 7] \"[Limit Zone] Power to Destroy Logic\" Now Available"
+      },
+      {
+        "id": "2560",
+        "cat": 2,
+        "docId": "info/detail/2/2560",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "Main Quest \"Where All Paths Lead\" & Extreme Mission \"Great Dragon Crystal Destruction Battle: Offered Ruined Capital\" Now Available"
+      },
+      {
+        "id": "2559",
+        "cat": 2,
+        "docId": "info/detail/2/2559",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "\"Daily Thrills! Rare Steal [Red] Appraisal Squad\" Held"
       },
       {
         "id": "2554",
@@ -1796,6 +1958,51 @@
         "title": "Notice Regarding January 21st au Easy Payment System Maintenance"
       },
       {
+        "id": "2551",
+        "cat": 3,
+        "docId": "info/detail/3/2551",
+        "date": "2019/01/10",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 10 Update Contents"
+      },
+      {
+        "id": "2548",
+        "cat": 2,
+        "docId": "info/detail/2/2548",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "Main Quest \"Arisen of the White Dragon\" & Extreme Mission \"Great Dragon Crystal Destruction Battle: Masterless Old Castle\" Now Available"
+      },
+      {
+        "id": "2546",
+        "cat": 2,
+        "docId": "info/detail/2/2546",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "[Starts January 17] \"White Dragon Festival - Dedication\" Advance Information"
+      },
+      {
+        "id": "2545",
+        "cat": 2,
+        "docId": "info/detail/2/2545",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "[Until January 17] [War Mission] \"Special Battle Condition\" Guaranteed from 22:00 to 24:00!"
+      },
+      {
+        "id": "2544",
+        "cat": 2,
+        "docId": "info/detail/2/2544",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "Get Up to 4 Golden Gemstones! \"Special Login Bonus\""
+      },
+      {
         "id": "2550",
         "cat": 4,
         "docId": "info/detail/4/2550",
@@ -1803,6 +2010,24 @@
         "icon": "etc",
         "important": false,
         "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "2549",
+        "cat": 3,
+        "docId": "info/detail/3/2549",
+        "date": "2019/01/09",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 16 \"Rakuten Edy\" Maintenance"
+      },
+      {
+        "id": "2535",
+        "cat": 2,
+        "docId": "info/detail/2/2535",
+        "date": "2019/01/09",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Bursting with Treasures! \"DDON Lucky Bag 2019\" On Sale"
       },
       {
         "id": "2523",
@@ -1850,6 +2075,24 @@
         "title": "[Until January 3] [War Missions] \"Special BattleSituation\" guaranteed delivery from 22:00 to 24:00!"
       },
       {
+        "id": "2539",
+        "cat": 2,
+        "docId": "info/detail/2/2539",
+        "date": "2018/12/27",
+        "icon": "event",
+        "important": false,
+        "title": "Clear Eligible World Quests to Earn Up to 28,000 Blood Orbs & 7,000 High Orbs!"
+      },
+      {
+        "id": "2538",
+        "cat": 3,
+        "docId": "info/detail/3/2538",
+        "date": "2018/12/27",
+        "icon": "update",
+        "important": false,
+        "title": "Regarding Adjustments to the Extreme Mission \"Great Dragon Crystal Destruction Battle: Stolen Royal Palace\""
+      },
+      {
         "id": "2537",
         "cat": 2,
         "docId": "info/detail/2/2537",
@@ -1857,6 +2100,42 @@
         "icon": "campaign",
         "important": false,
         "title": "[Until January 10] Start the New Year with a makeover! \"Beauty Salon\" discounted from 5 to 3 tokens"
+      },
+      {
+        "id": "2536",
+        "cat": 2,
+        "docId": "info/detail/2/2536",
+        "date": "2018/12/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "Year-End & New Year Limited Value Box Treasure Lot: \"Stylish Lucky Bag Vol. 3\""
+      },
+      {
+        "id": "2534",
+        "cat": 3,
+        "docId": "info/detail/3/2534",
+        "date": "2018/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 15:00] Notice of Time Change for Thursday, January 10 Regular Maintenance"
+      },
+      {
+        "id": "2533",
+        "cat": 3,
+        "docId": "info/detail/3/2533",
+        "date": "2018/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Regarding the Skipping of Regular Maintenance on Thursday, January 3"
+      },
+      {
+        "id": "2532",
+        "cat": 2,
+        "docId": "info/detail/2/2532",
+        "date": "2018/12/27",
+        "icon": "event",
+        "important": false,
+        "title": "Win 100 Million Gold or Golden Gemstones! \"2019 New Year DDON Jumbo\" Held"
       },
       {
         "id": "2526",
@@ -1913,6 +2192,15 @@
         "title": "Notice of December 20 Update to the \"Bug Response Status\" Page"
       },
       {
+        "id": "2528",
+        "cat": 3,
+        "docId": "info/detail/3/2528",
+        "date": "2018/12/20",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of December 20 Update Contents"
+      },
+      {
         "id": "2527",
         "cat": 4,
         "docId": "info/detail/4/2527",
@@ -1956,6 +2244,33 @@
         "icon": "demand",
         "important": false,
         "title": "Notice of December 13 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "2521",
+        "cat": 3,
+        "docId": "info/detail/3/2521",
+        "date": "2018/12/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 14:30] Notice of Completion of Thursday, December 13 Regular Maintenance"
+      },
+      {
+        "id": "2520",
+        "cat": 3,
+        "docId": "info/detail/3/2520",
+        "date": "2018/12/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 14:30] Notice of Thursday, December 13 Regular Maintenance"
+      },
+      {
+        "id": "2519",
+        "cat": 3,
+        "docId": "info/detail/3/2519",
+        "date": "2018/12/13",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of December 13 Update Contents"
       },
       {
         "id": "2516",
@@ -2010,6 +2325,15 @@
         "icon": "etc",
         "important": false,
         "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "2515",
+        "cat": 3,
+        "docId": "info/detail/3/2515",
+        "date": "2018/12/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 19 \"Rakuten Edy\" Maintenance"
       },
       {
         "id": "2514",
@@ -2093,6 +2417,15 @@
         "title": "[Limited Time] Season 3.4 Update Commemorative \"Become LV.90 Right Now\" Campaign"
       },
       {
+        "id": "2495",
+        "cat": 2,
+        "docId": "info/detail/2/2495",
+        "date": "2018/12/06",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get rewards for Clan membership! \"New Arisen Clan Joining & Clan Development\" Campaign]"
+      },
+      {
         "id": "2493",
         "cat": 2,
         "docId": "info/detail/2/2493",
@@ -2120,6 +2453,24 @@
         "title": "[Resolved] Notice of December 4 PSN Outage"
       },
       {
+        "id": "2499",
+        "cat": 3,
+        "docId": "info/detail/3/2499",
+        "date": "2018/12/03",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 10 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "2498",
+        "cat": 3,
+        "docId": "info/detail/3/2498",
+        "date": "2018/12/03",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 10 \"WebMoney\" Maintenance"
+      },
+      {
         "id": "2492",
         "cat": 2,
         "docId": "info/detail/2/2492",
@@ -2138,6 +2489,15 @@
         "title": "Obtain Massive Experience points! 'Board Quest Festa & Bounty Grand Subjugation'"
       },
       {
+        "id": "2487",
+        "cat": 3,
+        "docId": "info/detail/3/2487",
+        "date": "2018/11/29",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 6 Season 3.4 Update Maintenance"
+      },
+      {
         "id": "2486",
         "cat": 2,
         "docId": "info/detail/2/2486",
@@ -2145,6 +2505,15 @@
         "icon": "event",
         "important": false,
         "title": "[[Let's go to Bitterblack Maze.] Get massive Bitterblack Deed Boxes!]"
+      },
+      {
+        "id": "2451",
+        "cat": 2,
+        "docId": "info/detail/2/2451",
+        "date": "2018/11/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Angel and Demon-Themed Costume Equipment On Sale"
       },
       {
         "id": "2485",
@@ -2237,6 +2606,15 @@
         "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
       },
       {
+        "id": "2475",
+        "cat": 3,
+        "docId": "info/detail/3/2475",
+        "date": "2018/11/14",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of November 21 \"Rakuten Edy\" Maintenance"
+      },
+      {
         "id": "2463",
         "cat": 2,
         "docId": "info/detail/2/2463",
@@ -2244,6 +2622,33 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] Job-specific \"Dragon-Engraved Secret Equipment\" on Sale"
+      },
+      {
+        "id": "2469",
+        "cat": 3,
+        "docId": "info/detail/3/2469",
+        "date": "2018/11/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of November 19 \"Credit Card Payment\" Maintenance"
+      },
+      {
+        "id": "2468",
+        "cat": 3,
+        "docId": "info/detail/3/2468",
+        "date": "2018/11/09",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[November 9, 11:00 - 11:55] Notice of Emergency Maintenance Completion"
+      },
+      {
+        "id": "2467",
+        "cat": 3,
+        "docId": "info/detail/3/2467",
+        "date": "2018/11/09",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Addendum] [November 9, 11:00 - 11:55] Notice of Emergency Maintenance"
       },
       {
         "id": "2462",
@@ -2282,6 +2687,15 @@
         "title": "Notice of November 1 Update to the \"Bug Response Status\" Page"
       },
       {
+        "id": "2453",
+        "cat": 2,
+        "docId": "info/detail/2/2453",
+        "date": "2018/10/31",
+        "icon": "event",
+        "important": false,
+        "title": "Event \"Gifts of Angels and Demons\" - Obtain Limited Angel and Demon-Themed Equipment!"
+      },
+      {
         "id": "2413",
         "cat": 2,
         "docId": "info/detail/2/2413",
@@ -2300,6 +2714,15 @@
         "title": "Notice of October 30 Update to the \"Bug Response Status\" Page"
       },
       {
+        "id": "2452",
+        "cat": 3,
+        "docId": "info/detail/3/2452",
+        "date": "2018/10/26",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of November 2 \"Credit Card Payment\" Maintenance"
+      },
+      {
         "id": "2450",
         "cat": 1,
         "docId": "info/detail/1/2450",
@@ -2307,6 +2730,15 @@
         "icon": "demand",
         "important": false,
         "title": "Notice of October 25 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "2449",
+        "cat": 3,
+        "docId": "info/detail/3/2449",
+        "date": "2018/10/25",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of October 25 Update Contents"
       },
       {
         "id": "2448",
@@ -2343,6 +2775,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] War Mission \"Resurrected Flame of Despair\" Countermeasure Set Sale"
+      },
+      {
+        "id": "2438",
+        "cat": 3,
+        "docId": "info/detail/3/2438",
+        "date": "2018/10/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Addendum] [October 12, 10:00 - 10:40] Notice of Temporary Maintenance"
       },
       {
         "id": "2437",
@@ -2561,6 +3002,15 @@
         "title": "[Halloween Event \"Horror Night Lestania\" Held]"
       },
       {
+        "id": "2409",
+        "cat": 2,
+        "docId": "info/detail/2/2409",
+        "date": "2018/09/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get Halloween Items] Adventure Passport Exclusive Treasure Lot"
+      },
+      {
         "id": "2402",
         "cat": 2,
         "docId": "info/detail/2/2402",
@@ -2577,6 +3027,15 @@
         "icon": "event",
         "important": false,
         "title": "[Thank you for over 200 million deliveries! \"Overlord\" Collaboration Part 2 Held!]"
+      },
+      {
+        "id": "2399",
+        "cat": 2,
+        "docId": "info/detail/2/2399",
+        "date": "2018/09/26",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
       },
       {
         "id": "2382",
@@ -2615,6 +3074,15 @@
         "title": "Notice Regarding September 20th Update Contents"
       },
       {
+        "id": "2403",
+        "cat": 2,
+        "docId": "info/detail/2/2403",
+        "date": "2018/09/20",
+        "icon": "event",
+        "important": false,
+        "title": "Chance to Obtain IR118 Weapons in \"Epitaph Road Section 3\"!"
+      },
+      {
         "id": "2398",
         "cat": 1,
         "docId": "info/detail/1/2398",
@@ -2640,6 +3108,15 @@
         "icon": "demand",
         "important": false,
         "title": "[Fixed] [PC Version] Issue Where the Game May Force Quit in The Epitaph Road"
+      },
+      {
+        "id": "2394",
+        "cat": 1,
+        "docId": "info/detail/1/2394",
+        "date": "2018/09/13",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of September 13 Update to the \"Bug Response Status\" Page"
       },
       {
         "id": "2388",
@@ -2721,6 +3198,24 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] \"Adventure + Storage Chest Passport 1 (90 Days)\" on sale"
+      },
+      {
+        "id": "2387",
+        "cat": 1,
+        "docId": "info/detail/1/2387",
+        "date": "2018/09/11",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of September 11 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "2384",
+        "cat": 1,
+        "docId": "info/detail/1/2384",
+        "date": "2018/09/11",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Regarding the Outage Preventing CAP Charges"
       },
       {
         "id": "2379",
@@ -2991,6 +3486,15 @@
         "icon": "campaign",
         "important": false,
         "title": "Guaranteed to Receive! 'DDON 3.3 Update Commemorative Lawson Campaign'"
+      },
+      {
+        "id": "2259",
+        "cat": 2,
+        "docId": "info/detail/2/2259",
+        "date": "2018/08/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Alluring Swimwear 2018 On Sale] A Cheerful Arisen's Summer Has Arrived!"
       },
       {
         "id": "2331",
@@ -3272,6 +3776,15 @@
         "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
       },
       {
+        "id": "2283",
+        "cat": 4,
+        "docId": "info/detail/4/2283",
+        "date": "2018/07/11",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
         "id": "2271",
         "cat": 2,
         "docId": "info/detail/2/2271",
@@ -3326,6 +3839,15 @@
         "title": "[Ending Soon] Play Points Acquisition 5x Course Sale"
       },
       {
+        "id": "2254",
+        "cat": 2,
+        "docId": "info/detail/2/2254",
+        "date": "2018/06/28",
+        "icon": "event",
+        "important": false,
+        "title": "Earn Up to 84,000 Blood Orbs in \"Heaping BO Chance!\""
+      },
+      {
         "id": "2248",
         "cat": 2,
         "docId": "info/detail/2/2248",
@@ -3369,6 +3891,15 @@
         "icon": "event",
         "important": false,
         "title": "[War Missions] 'Death Battle in the Foggy Forest' 1st Cumulative Points Ranking Published"
+      },
+      {
+        "id": "2242",
+        "cat": 4,
+        "docId": "info/detail/4/2242",
+        "date": "2018/06/15",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding the End of In-Game CAP Charging via \"Docomo Payment\""
       },
       {
         "id": "2238",
@@ -3443,6 +3974,24 @@
         "title": "[Official Net Cafe] Limited Weapon 'Ouhring Wand' Present Campaign"
       },
       {
+        "id": "2240",
+        "cat": 4,
+        "docId": "info/detail/4/2240",
+        "date": "2018/06/13",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "2227",
+        "cat": 4,
+        "docId": "info/detail/4/2227",
+        "date": "2018/06/11",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      },
+      {
         "id": "2225",
         "cat": 2,
         "docId": "info/detail/2/2225",
@@ -3495,6 +4044,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
+        "id": "2212",
+        "cat": 2,
+        "docId": "info/detail/2/2212",
+        "date": "2018/05/31",
+        "icon": "event",
+        "important": false,
+        "title": "Get Limited Animal Equipment and a Steaming Hell Bath! \"Animal Panic\""
       },
       {
         "id": "2170",
@@ -3560,6 +4118,24 @@
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
       },
       {
+        "id": "2187",
+        "cat": 2,
+        "docId": "info/detail/2/2187",
+        "date": "2018/05/23",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Appraisal Jewelry Fever [Water]\" - Chance to Get Fleetness LV4 and Protection LV4"
+      },
+      {
+        "id": "2200",
+        "cat": 4,
+        "docId": "info/detail/4/2200",
+        "date": "2018/05/17",
+        "icon": "etc",
+        "important": false,
+        "title": "AP Kitamura Plays an Area Mission! \"AP Kitamura's DDON Now!\""
+      },
+      {
         "id": "2189",
         "cat": 2,
         "docId": "info/detail/2/2189",
@@ -3587,6 +4163,15 @@
         "title": "Chance to Get Season 3.2 Strongest 'Leg Clothing' in 'The Epitaph Road' Sector 2!"
       },
       {
+        "id": "2162",
+        "cat": 4,
+        "docId": "info/detail/4/2162",
+        "date": "2018/05/10",
+        "icon": "etc",
+        "important": false,
+        "title": "[DDON Raji Friday] DDON After Golden Week!"
+      },
+      {
         "id": "2191",
         "cat": 4,
         "docId": "info/detail/4/2191",
@@ -3594,6 +4179,15 @@
         "icon": "etc",
         "important": false,
         "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      },
+      {
+        "id": "2135",
+        "cat": 2,
+        "docId": "info/detail/2/2135",
+        "date": "2018/05/09",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Adventure + Storage Chest Passport 1 (90 Days)\" on sale"
       },
       {
         "id": "2177",
@@ -3695,6 +4289,33 @@
         "title": "Movie 'Berserk: The Golden Age Arc' Collaboration Decision Commemoration! Countdown Campaign"
       },
       {
+        "id": "2138",
+        "cat": 2,
+        "docId": "info/detail/2/2138",
+        "date": "2018/04/20",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Addendum] [Gift for Everyone] 1,000,000 Experience Points Gift Campaign"
+      },
+      {
+        "id": "2116",
+        "cat": 3,
+        "docId": "info/detail/3/2116",
+        "date": "2018/04/17",
+        "icon": "update",
+        "important": false,
+        "title": "[Addendum] Notice of Season 3.2 Update Information"
+      },
+      {
+        "id": "2132",
+        "cat": 2,
+        "docId": "info/detail/2/2132",
+        "date": "2018/04/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[New Products] Treasure Lots and \"Orb to Reach LV90\" On Sale"
+      },
+      {
         "id": "2131",
         "cat": 2,
         "docId": "info/detail/2/2131",
@@ -3720,6 +4341,15 @@
         "icon": "event",
         "important": false,
         "title": "Obtain Rewards by Training High Scepter: 'LV UP Challenge!'"
+      },
+      {
+        "id": "2128",
+        "cat": 2,
+        "docId": "info/detail/2/2128",
+        "date": "2018/04/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get Rewards by Joining a Clan!] New Arisen Clan Joining & Clan Development Campaign"
       },
       {
         "id": "2127",
@@ -3839,6 +4469,15 @@
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
       },
       {
+        "id": "2082",
+        "cat": 2,
+        "docId": "info/detail/2/2082",
+        "date": "2018/03/28",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Appraisal Jewelry Fever\" Chance to get high-performance jewelry"
+      },
+      {
         "id": "2099",
         "cat": 2,
         "docId": "info/detail/2/2099",
@@ -3866,6 +4505,24 @@
         "title": "Defeat 1 Monster Daily to Obtain a Total of 1.4 Million Experience points and 252 Play Points: 'Daily Missions'"
       },
       {
+        "id": "2089",
+        "cat": 2,
+        "docId": "info/detail/2/2089",
+        "date": "2018/03/22",
+        "icon": "event",
+        "important": false,
+        "title": "[War Mission] \"Battle for Fort Jifool\" 3rd Cumulative Points Ranking Published"
+      },
+      {
+        "id": "2087",
+        "cat": 2,
+        "docId": "info/detail/2/2087",
+        "date": "2018/03/15",
+        "icon": "event",
+        "important": false,
+        "title": "Get Wind-Crest Ring Plates! \"White Dragon Festival Support BINGO\" Held"
+      },
+      {
         "id": "2084",
         "cat": 2,
         "docId": "info/detail/2/2084",
@@ -3884,6 +4541,42 @@
         "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
       },
       {
+        "id": "2075",
+        "cat": 2,
+        "docId": "info/detail/2/2075",
+        "date": "2018/03/12",
+        "icon": "event",
+        "important": false,
+        "title": "[Addendum] Get Rewards by Subduing Cyclopes Daily! \"Step-Up Cyclops\" Held"
+      },
+      {
+        "id": "2074",
+        "cat": 2,
+        "docId": "info/detail/2/2074",
+        "date": "2018/03/08",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until March 22] Receive \"PP x1,008\" When Purchasing an \"Adventure Passport\""
+      },
+      {
+        "id": "2073",
+        "cat": 2,
+        "docId": "info/detail/2/2073",
+        "date": "2018/03/08",
+        "icon": "event",
+        "important": false,
+        "title": "[Receive Daily!] \"Stamp Bonus\" Reward Amount 3x!"
+      },
+      {
+        "id": "2071",
+        "cat": 2,
+        "docId": "info/detail/2/2071",
+        "date": "2018/03/08",
+        "icon": "event",
+        "important": false,
+        "title": "[Mogok Appears] Recommended LV90 Extreme Mission \"Defense of Fort Gritten\""
+      },
+      {
         "id": "2057",
         "cat": 2,
         "docId": "info/detail/2/2057",
@@ -3900,6 +4593,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
+        "id": "2031",
+        "cat": 2,
+        "docId": "info/detail/2/2031",
+        "date": "2018/03/07",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Crests Effective in War Missions On Sale"
       },
       {
         "id": "2065",
@@ -3974,6 +4676,15 @@
         "title": "Weapons & Full-Body Armor Treasure Lot Sale"
       },
       {
+        "id": "2050",
+        "cat": 3,
+        "docId": "info/detail/3/2050",
+        "date": "2018/02/20",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of \"Credit Card Payment\" Maintenance on February 27, March 6, and March 9"
+      },
+      {
         "id": "2046",
         "cat": 2,
         "docId": "info/detail/2/2046",
@@ -4028,6 +4739,24 @@
         "title": "[Results Announcement] Valentine's Event \"True Love Choco Project\""
       },
       {
+        "id": "2034",
+        "cat": 2,
+        "docId": "info/detail/2/2034",
+        "date": "2018/02/08",
+        "icon": "event",
+        "important": false,
+        "title": "Clear Quests to Obtain the Newly Introduced \"War-Ready Crushing Crest 4\"!"
+      },
+      {
+        "id": "2033",
+        "cat": 2,
+        "docId": "info/detail/2/2033",
+        "date": "2018/02/08",
+        "icon": "event",
+        "important": false,
+        "title": "Subdue Daily to Get High-Grade Cocoa Powder and More! \"Daily Subjugation Missions\" Held"
+      },
+      {
         "id": "2029",
         "cat": 4,
         "docId": "info/detail/4/2029",
@@ -4037,6 +4766,15 @@
         "title": "Featuring Voice Actress Rie Tanaka! [DDON Mini Radio] \"DDON Raji Friday\""
       },
       {
+        "id": "2030",
+        "cat": 3,
+        "docId": "info/detail/3/2030",
+        "date": "2018/02/06",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 13 \"NET CASH\" Maintenance"
+      },
+      {
         "id": "2012",
         "cat": 2,
         "docId": "info/detail/2/2012",
@@ -4044,6 +4782,15 @@
         "icon": "event",
         "important": false,
         "title": "[Week 2] [Receive Daily!] \"Consecutive Stamp Bonus\" Get Golden Gemstones on Day 7!"
+      },
+      {
+        "id": "2021",
+        "cat": 3,
+        "docId": "info/detail/3/2021",
+        "date": "2018/01/31",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 7 \"au Easy Payment\" System Maintenance"
       },
       {
         "id": "2018",
@@ -4062,6 +4809,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[\"Appraisal Jewelry Fever [Soar]\" Chance to Obtain Onslaught LV4 or Twin Magic LV4]"
+      },
+      {
+        "id": "2004",
+        "cat": 2,
+        "docId": "info/detail/2/2004",
+        "date": "2018/01/31",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Crests Effective Against Evil Eye On Sale"
       },
       {
         "id": "2013",
@@ -4127,6 +4883,24 @@
         "title": "[Until January 25] [War Missions] Special Battle Situation \"General Subjugation\" Guaranteed Distribution!"
       },
       {
+        "id": "2003",
+        "cat": 2,
+        "docId": "info/detail/2/2003",
+        "date": "2018/01/18",
+        "icon": "event",
+        "important": false,
+        "title": "Area Mission \"Into the Ancient Darkness\" Now Available"
+      },
+      {
+        "id": "2001",
+        "cat": 3,
+        "docId": "info/detail/3/2001",
+        "date": "2018/01/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 23 COG System Maintenance"
+      },
+      {
         "id": "1997",
         "cat": 2,
         "docId": "info/detail/2/1997",
@@ -4172,6 +4946,15 @@
         "title": "[New SS Released] [Until January 18] \"New Vocation Delusion\" Campaign Held"
       },
       {
+        "id": "1985",
+        "cat": 3,
+        "docId": "info/detail/3/1985",
+        "date": "2018/01/04",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 4 Update Contents"
+      },
+      {
         "id": "1982",
         "cat": 2,
         "docId": "info/detail/2/1982",
@@ -4179,6 +4962,15 @@
         "icon": "event",
         "important": false,
         "title": "[Complete Daily Tasks to Get New Year's Money] \"New Year! Greeting the Area Master\""
+      },
+      {
+        "id": "1980",
+        "cat": 2,
+        "docId": "info/detail/2/1980",
+        "date": "2018/01/04",
+        "icon": "event",
+        "important": false,
+        "title": "[Until January 11] [War Mission] Special Battle Condition \"Subdue the General\" Guaranteed!"
       },
       {
         "id": "1979",
@@ -4190,6 +4982,24 @@
         "title": "[Until January 11] Start of Month Makeover Special! \"Hairdresser\" Discounted from 5 to 3"
       },
       {
+        "id": "1961",
+        "cat": 2,
+        "docId": "info/detail/2/1961",
+        "date": "2018/01/04",
+        "icon": "event",
+        "important": false,
+        "title": "\"Overlord\" Collaboration Confirmed! \"Memory Battle\" Held"
+      },
+      {
+        "id": "1978",
+        "cat": 2,
+        "docId": "info/detail/2/1978",
+        "date": "2018/01/01",
+        "icon": "campaign",
+        "important": false,
+        "title": "[New Year's 3-Day Exclusive] Adventure Passport Exclusive Treasure Lot with Guaranteed Raffle Tickets"
+      },
+      {
         "id": "1956",
         "cat": 1,
         "docId": "info/detail/1/1956",
@@ -4197,6 +5007,15 @@
         "icon": "notice",
         "important": false,
         "title": "New Year's Greetings"
+      },
+      {
+        "id": "1977",
+        "cat": 2,
+        "docId": "info/detail/2/1977",
+        "date": "2017/12/26",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until January 3] Save Up to 47 Golden Gemstones! \"Pine-Bamboo-Plum Course Sets\" On Sale"
       },
       {
         "id": "1975",
@@ -4226,6 +5045,15 @@
         "title": "[Addendum] Increased Subjugation Experience Points for LV60 and Above! \"Bounty Monster Great Subjugation\""
       },
       {
+        "id": "1969",
+        "cat": 3,
+        "docId": "info/detail/3/1969",
+        "date": "2017/12/21",
+        "icon": "update",
+        "important": false,
+        "title": "[Addendum] Notice of December 21 Update Contents"
+      },
+      {
         "id": "1967",
         "cat": 2,
         "docId": "info/detail/2/1967",
@@ -4253,6 +5081,15 @@
         "title": "[Until February 1] Get Rewards Based on Total Level! \"Total LV Training Event\""
       },
       {
+        "id": "1963",
+        "cat": 2,
+        "docId": "info/detail/2/1963",
+        "date": "2017/12/21",
+        "icon": "event",
+        "important": false,
+        "title": "[Until December 28] [War Mission] Special Battle Condition \"Subdue the General\" Guaranteed!"
+      },
+      {
         "id": "1959",
         "cat": 2,
         "docId": "info/detail/2/1959",
@@ -4271,6 +5108,15 @@
         "title": "[Until January 4] [Immediate Activation] Various Courses (7 Days) on Sale & Simultaneous Activation Campaign"
       },
       {
+        "id": "1942",
+        "cat": 2,
+        "docId": "info/detail/2/1942",
+        "date": "2017/12/21",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Purchase Bonus Added] Treasure Lot \"Decorations Coloring the Holy Night\""
+      },
+      {
         "id": "1935",
         "cat": 2,
         "docId": "info/detail/2/1935",
@@ -4278,6 +5124,24 @@
         "icon": "event",
         "important": false,
         "title": "[Reprint] \"Monster Hunter x DDON Collaboration\" Held!"
+      },
+      {
+        "id": "1917",
+        "cat": 2,
+        "docId": "info/detail/2/1917",
+        "date": "2017/12/21",
+        "icon": "event",
+        "important": false,
+        "title": "Time Attack \"Roar of Despair and Tragedy: Limit Zone\" Final Ranking Results Announced!"
+      },
+      {
+        "id": "1945",
+        "cat": 2,
+        "docId": "info/detail/2/1945",
+        "date": "2017/12/14",
+        "icon": "campaign",
+        "important": false,
+        "title": "Obtain Powerful Weapons from the Silver Ticket Exclusive \"Campaign Instigator\""
       },
       {
         "id": "1944",
@@ -4361,6 +5225,24 @@
         "title": "[13,876 RTs Achieved] Get Gifts by Retweeting Season 3.1!"
       },
       {
+        "id": "1936",
+        "cat": 3,
+        "docId": "info/detail/3/1936",
+        "date": "2017/12/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 20 \"Rakuten Edy\" Maintenance"
+      },
+      {
+        "id": "1926",
+        "cat": 2,
+        "docId": "info/detail/2/1926",
+        "date": "2017/12/13",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Play Points (PP) 5x Gain Course & 3x Gain Course On Sale"
+      },
+      {
         "id": "1915",
         "cat": 2,
         "docId": "info/detail/2/1915",
@@ -4395,6 +5277,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Until December 14] Start of Month Makeover Special! \"Hairdresser\" Discounted from 5 to 3"
+      },
+      {
+        "id": "1925",
+        "cat": 3,
+        "docId": "info/detail/3/1925",
+        "date": "2017/12/07",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 14 Season 3.1 Update Maintenance"
       },
       {
         "id": "1924",
@@ -4451,6 +5342,42 @@
         "title": "[Get Your Hands on \"Supreme Jewelry\"!] \"White Dragon Festival ~Offering~\" Held"
       },
       {
+        "id": "1883",
+        "cat": 2,
+        "docId": "info/detail/2/1883",
+        "date": "2017/11/21",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Appraisal Jewelry Fever\" Chance to get high-performance jewelry"
+      },
+      {
+        "id": "1892",
+        "cat": 2,
+        "docId": "info/detail/2/1892",
+        "date": "2017/11/16",
+        "icon": "event",
+        "important": false,
+        "title": "[Until November 22] \"Alternating Monsters!\" Earn Daily Rewards"
+      },
+      {
+        "id": "1890",
+        "cat": 2,
+        "docId": "info/detail/2/1890",
+        "date": "2017/11/16",
+        "icon": "campaign",
+        "important": false,
+        "title": "Increased Drop Rate for IR83 Equipment in Treasure Lots \"Pioneer of the Pale Storm\" and \"Vast Storm\""
+      },
+      {
+        "id": "1884",
+        "cat": 2,
+        "docId": "info/detail/2/1884",
+        "date": "2017/11/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
         "id": "1863",
         "cat": 2,
         "docId": "info/detail/2/1863",
@@ -4458,6 +5385,24 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Roomwear Sale] Your Evening Begins with This Outfit"
+      },
+      {
+        "id": "1885",
+        "cat": 2,
+        "docId": "info/detail/2/1885",
+        "date": "2017/11/09",
+        "icon": "event",
+        "important": false,
+        "title": "Earn Rewards in Undiscovered Quests! \"Treasure Rush\" Event Held"
+      },
+      {
+        "id": "1882",
+        "cat": 2,
+        "docId": "info/detail/2/1882",
+        "date": "2017/11/09",
+        "icon": "event",
+        "important": false,
+        "title": "Board Quest Reward Boost Event Held for Eligible Areas"
       },
       {
         "id": "1867",
@@ -5000,6 +5945,15 @@
         "title": "[Limited-Time Crests Also Available] Crest sales begin in the Online Shop"
       },
       {
+        "id": "1761",
+        "cat": 2,
+        "docId": "info/detail/2/1761",
+        "date": "2017/09/07",
+        "icon": "event",
+        "important": false,
+        "title": "Board Quest Reward Boost Event Held for Eligible Areas"
+      },
+      {
         "id": "1689",
         "cat": 2,
         "docId": "info/detail/2/1689",
@@ -5063,6 +6017,15 @@
         "title": "[Chance to Get 30 Ghosts 'n Goblins Coins] Adventure Passport Exclusive Treasure Lot"
       },
       {
+        "id": "1746",
+        "cat": 2,
+        "docId": "info/detail/2/1746",
+        "date": "2017/09/01",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Addendum] For Everyone Without Exception! Get 10 Golden Gemstones Campaign"
+      },
+      {
         "id": "1747",
         "cat": 2,
         "docId": "info/detail/2/1747",
@@ -5088,6 +6051,15 @@
         "icon": "etc",
         "important": false,
         "title": "Official Service 2nd Anniversary Thank-You Special!"
+      },
+      {
+        "id": "1738",
+        "cat": 1,
+        "docId": "info/detail/1/1738",
+        "date": "2017/08/25",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] Bug Where Crests on Emblem Stones Are Unintentionally Discarded"
       },
       {
         "id": "1735",
@@ -5198,6 +6170,15 @@
         "title": "Progress your training to earn rewards! \"Mandragora Observation Diary\" held"
       },
       {
+        "id": "1706",
+        "cat": 2,
+        "docId": "info/detail/2/1706",
+        "date": "2017/08/17",
+        "icon": "campaign",
+        "important": false,
+        "title": "\"Season 3 Limited Edition Digital Version\" Now on Sale"
+      },
+      {
         "id": "1687",
         "cat": 3,
         "docId": "info/detail/3/1687",
@@ -5214,6 +6195,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[2,664 RTs Reached] Get presents by retweeting Season 3.0!"
+      },
+      {
+        "id": "1646",
+        "cat": 2,
+        "docId": "info/detail/2/1646",
+        "date": "2017/08/17",
+        "icon": "event",
+        "important": false,
+        "title": "Time Attack Event \"2nd White Dragon Cup\" Final Results Announced"
       },
       {
         "id": "1596",
@@ -5243,6 +6233,15 @@
         "title": "[Ending Soon] Advantageous course set and 5x subjugation experience points course on sale"
       },
       {
+        "id": "1692",
+        "cat": 3,
+        "docId": "info/detail/3/1692",
+        "date": "2017/08/15",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of August 22 Partial \"Credit Card Payment\" Maintenance"
+      },
+      {
         "id": "1699",
         "cat": 2,
         "docId": "info/detail/2/1699",
@@ -5261,6 +6260,15 @@
         "title": "\"Multiple Vocation Training Support Campaign\" to obtain LV72 equivalent equipment"
       },
       {
+        "id": "1645",
+        "cat": 2,
+        "docId": "info/detail/2/1645",
+        "date": "2017/08/10",
+        "icon": "event",
+        "important": false,
+        "title": "Super Defense of Fort Gritten: \"Cry or Laugh, This Is the Final Battle!!\""
+      },
+      {
         "id": "1684",
         "cat": 4,
         "docId": "info/detail/4/1684",
@@ -5268,6 +6276,15 @@
         "icon": "etc",
         "important": false,
         "title": "Defense Battle of the White Dragon Temple! \"Dragon's Dogma Revives\" Chapter 8"
+      },
+      {
+        "id": "1682",
+        "cat": 2,
+        "docId": "info/detail/2/1682",
+        "date": "2017/08/03",
+        "icon": "event",
+        "important": false,
+        "title": "Get a Golden Swimsuit! \"DDON Breya Summer Beach Fest 2017\" Held"
       },
       {
         "id": "1681",
@@ -5286,6 +6303,15 @@
         "icon": "event",
         "important": false,
         "title": "Final mission added: \"Play Season 3 to the Fullest!\""
+      },
+      {
+        "id": "1673",
+        "cat": 2,
+        "docId": "info/detail/2/1673",
+        "date": "2017/07/27",
+        "icon": "event",
+        "important": false,
+        "title": "2nd Anniversary of Service: \"Pawn Senryu Contest\" Held"
       },
       {
         "id": "1668",
@@ -5360,6 +6386,15 @@
         "title": "Activation bonus added [Instant Activation] Various courses (7 days) sale & simultaneous activation campaign"
       },
       {
+        "id": "1649",
+        "cat": 2,
+        "docId": "info/detail/2/1649",
+        "date": "2017/07/13",
+        "icon": "event",
+        "important": false,
+        "title": "Master Showcase Play! \"Showcase Play Video Contest\" Held"
+      },
+      {
         "id": "1610",
         "cat": 2,
         "docId": "info/detail/2/1610",
@@ -5414,6 +6449,24 @@
         "title": "[Get Growth Support Course Free] Tonio's! Muscle Week!"
       },
       {
+        "id": "1594",
+        "cat": 2,
+        "docId": "info/detail/2/1594",
+        "date": "2017/06/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Adventure + Storage Chest Passport (60 Days)\" On Sale"
+      },
+      {
+        "id": "1587",
+        "cat": 2,
+        "docId": "info/detail/2/1587",
+        "date": "2017/06/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Obtain 3 Rare Crests Together in the \"Crest Lot\""
+      },
+      {
         "id": "1602",
         "cat": 2,
         "docId": "info/detail/2/1602",
@@ -5430,6 +6483,33 @@
         "icon": "event",
         "important": false,
         "title": "[Until July 6] \"Bounty Monster Hunt\" held"
+      },
+      {
+        "id": "1590",
+        "cat": 2,
+        "docId": "info/detail/2/1590",
+        "date": "2017/06/22",
+        "icon": "event",
+        "important": false,
+        "title": "[Period 2] [Until June 29] \"Login BO-nus\" - Massive Blood Orbs for Consecutive Logins!"
+      },
+      {
+        "id": "1580",
+        "cat": 2,
+        "docId": "info/detail/2/1580",
+        "date": "2017/06/21",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
+        "id": "1589",
+        "cat": 2,
+        "docId": "info/detail/2/1589",
+        "date": "2017/06/16",
+        "icon": "event",
+        "important": false,
+        "title": "[Addendum] Extreme Missions \"Dark Resurgence\" and \"Descending Darkness: Limit Zone\" Unlocked"
       },
       {
         "id": "1575",
@@ -5540,6 +6620,15 @@
         "title": "Findand Continent Board Quest Reward \"2x\" & Other Areas \"5x\" event held"
       },
       {
+        "id": "1559",
+        "cat": 2,
+        "docId": "info/detail/2/1559",
+        "date": "2017/05/25",
+        "icon": "campaign",
+        "important": false,
+        "title": "e-Capcom Exclusive: \"Dragon's Dogma 5th Anniversary\" Goods Pre-Orders Begin"
+      },
+      {
         "id": "1558",
         "cat": 2,
         "docId": "info/detail/2/1558",
@@ -5547,6 +6636,15 @@
         "icon": "campaign",
         "important": false,
         "title": "\"Season 3 Limited Edition\" on sale"
+      },
+      {
+        "id": "1544",
+        "cat": 2,
+        "docId": "info/detail/2/1544",
+        "date": "2017/05/24",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Free Once Daily] All-Out Crest Lot"
       },
       {
         "id": "1552",
@@ -5774,6 +6872,15 @@
         "title": "Extreme Missions \"Descending Darkness\" unlocked"
       },
       {
+        "id": "1491",
+        "cat": 2,
+        "docId": "info/detail/2/1491",
+        "date": "2017/04/13",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until May 11] Sponsored by WebMoney: \"Chance & Get! Two Major Spring Campaigns\""
+      },
+      {
         "id": "1490",
         "cat": 2,
         "docId": "info/detail/2/1490",
@@ -5936,6 +7043,15 @@
         "title": "[Update] Get rusted weapons by defeating monsters: \"Fugitive! Light Pink Appraisers\""
       },
       {
+        "id": "1339",
+        "cat": 1,
+        "docId": "info/detail/1/1339",
+        "date": "2017/03/30",
+        "icon": "notice",
+        "important": false,
+        "title": "[Distribution Ends May 10] Notice of End of Distribution for Certain Cap Trophy Rewards"
+      },
+      {
         "id": "1460",
         "cat": 2,
         "docId": "info/detail/2/1460",
@@ -6033,6 +7149,24 @@
         "icon": "etc",
         "important": false,
         "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "1436",
+        "cat": 2,
+        "docId": "info/detail/2/1436",
+        "date": "2017/03/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until April 13] \"CAP Prepaid Card\" Campaign for Limited Weapons and More"
+      },
+      {
+        "id": "1386",
+        "cat": 2,
+        "docId": "info/detail/2/1386",
+        "date": "2017/03/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Obtain 5 Weapons and Full-Body Armor: \"Crimson & Knight Commander\" and \"Crimson & Vice Commander\" Sets"
       },
       {
         "id": "1428",
@@ -6161,6 +7295,33 @@
         "title": "[Until February 27] [End of Month is GM Week] All Grand Missions Available"
       },
       {
+        "id": "1394",
+        "cat": 1,
+        "docId": "info/detail/1/1394",
+        "date": "2017/02/16",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 16 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1393",
+        "cat": 1,
+        "docId": "info/detail/1/1393",
+        "date": "2017/02/16",
+        "icon": "demand",
+        "important": false,
+        "title": "[Addendum] [Resolved] Outage Where Logging Into the Game May Fail"
+      },
+      {
+        "id": "1392",
+        "cat": 3,
+        "docId": "info/detail/3/1392",
+        "date": "2017/02/16",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of February 16 Update Contents"
+      },
+      {
         "id": "1385",
         "cat": 2,
         "docId": "info/detail/2/1385",
@@ -6188,6 +7349,15 @@
         "title": "[Until February 20] Grand Missions Held This Week"
       },
       {
+        "id": "1382",
+        "cat": 2,
+        "docId": "info/detail/2/1382",
+        "date": "2017/02/16",
+        "icon": "event",
+        "important": false,
+        "title": "[Until March 9] Earn Up to 650 Silver Tickets! \"Winter Silver Ticket Festival\""
+      },
+      {
         "id": "1358",
         "cat": 2,
         "docId": "info/detail/2/1358",
@@ -6197,6 +7367,24 @@
         "title": "Thank You for Over 20 Million Deliveries! \"Valentine General Election\" Results Announced"
       },
       {
+        "id": "1388",
+        "cat": 1,
+        "docId": "info/detail/1/1388",
+        "date": "2017/02/15",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 15 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1377",
+        "cat": 3,
+        "docId": "info/detail/3/1377",
+        "date": "2017/02/15",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 22 \"Docomo Mobile Payment\" System Maintenance"
+      },
+      {
         "id": "1372",
         "cat": 2,
         "docId": "info/detail/2/1372",
@@ -6204,6 +7392,87 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Instant Activation] Various Option Courses (7 Days) on Sale"
+      },
+      {
+        "id": "1354",
+        "cat": 2,
+        "docId": "info/detail/2/1354",
+        "date": "2017/02/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Valentine's Limited \"Chocolate Fondue Lot\""
+      },
+      {
+        "id": "1387",
+        "cat": 1,
+        "docId": "info/detail/1/1387",
+        "date": "2017/02/14",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of February 14 PSN Outage"
+      },
+      {
+        "id": "1353",
+        "cat": 3,
+        "docId": "info/detail/3/1353",
+        "date": "2017/02/14",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 14:30] Notice of February 14 COG System Maintenance"
+      },
+      {
+        "id": "1379",
+        "cat": 3,
+        "docId": "info/detail/3/1379",
+        "date": "2017/02/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of \"au Easy Payment\" System Maintenance on February 20, 21, and 23"
+      },
+      {
+        "id": "1376",
+        "cat": 3,
+        "docId": "info/detail/3/1376",
+        "date": "2017/02/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 20 \"CardNet\" Maintenance"
+      },
+      {
+        "id": "1381",
+        "cat": 3,
+        "docId": "info/detail/3/1381",
+        "date": "2017/02/10",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 16 PSN System Maintenance"
+      },
+      {
+        "id": "1378",
+        "cat": 1,
+        "docId": "info/detail/1/1378",
+        "date": "2017/02/09",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 9 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1375",
+        "cat": 1,
+        "docId": "info/detail/1/1375",
+        "date": "2017/02/09",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of February 9 PSN Outage"
+      },
+      {
+        "id": "1374",
+        "cat": 3,
+        "docId": "info/detail/3/1374",
+        "date": "2017/02/09",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of February 9 Update Contents"
       },
       {
         "id": "1373",
@@ -6269,6 +7538,78 @@
         "title": "[Until February 13] \"Battle of the Ancient Temple\" Prepare for the \"Limit Zone\" with Strongest Armor!"
       },
       {
+        "id": "1362",
+        "cat": 3,
+        "docId": "info/detail/3/1362",
+        "date": "2017/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 15 \"Docomo Mobile Payment\" System Maintenance"
+      },
+      {
+        "id": "1359",
+        "cat": 3,
+        "docId": "info/detail/3/1359",
+        "date": "2017/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 15 \"Rakuten Edy\" Maintenance"
+      },
+      {
+        "id": "1370",
+        "cat": 1,
+        "docId": "info/detail/1/1370",
+        "date": "2017/02/07",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of February 7 PSN Outage"
+      },
+      {
+        "id": "1369",
+        "cat": 1,
+        "docId": "info/detail/1/1369",
+        "date": "2017/02/06",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 6 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1361",
+        "cat": 1,
+        "docId": "info/detail/1/1361",
+        "date": "2017/02/02",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] Issue Where Rift Crystals Earned from Clan Quests Were Incorrect"
+      },
+      {
+        "id": "1360",
+        "cat": 1,
+        "docId": "info/detail/1/1360",
+        "date": "2017/02/02",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 2 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1357",
+        "cat": 3,
+        "docId": "info/detail/3/1357",
+        "date": "2017/02/02",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of February 2 Update Contents"
+      },
+      {
+        "id": "1333",
+        "cat": 3,
+        "docId": "info/detail/3/1333",
+        "date": "2017/02/01",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 8 \"CAP Prepaid Card\" Maintenance"
+      },
+      {
         "id": "1347",
         "cat": 2,
         "docId": "info/detail/2/1347",
@@ -6278,6 +7619,42 @@
         "title": "[Ending Soon] [Instant Activation] Various Option Courses (7 Days) on Sale"
       },
       {
+        "id": "1352",
+        "cat": 3,
+        "docId": "info/detail/3/1352",
+        "date": "2017/01/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 1 PSN System Maintenance"
+      },
+      {
+        "id": "1351",
+        "cat": 1,
+        "docId": "info/detail/1/1351",
+        "date": "2017/01/27",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of January 27 PSN Outage"
+      },
+      {
+        "id": "1350",
+        "cat": 1,
+        "docId": "info/detail/1/1350",
+        "date": "2017/01/27",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] [PS4(R) Version] Issue Where the Purchased \"Marquis Set\" Cannot Be Claimed"
+      },
+      {
+        "id": "1349",
+        "cat": 1,
+        "docId": "info/detail/1/1349",
+        "date": "2017/01/26",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 26 Update to the \"Bug Response Status\" Page"
+      },
+      {
         "id": "1348",
         "cat": 2,
         "docId": "info/detail/2/1348",
@@ -6285,6 +7662,15 @@
         "icon": "event",
         "important": false,
         "title": "Target Area Board Quest Rewards \"5x\" Event Held"
+      },
+      {
+        "id": "1346",
+        "cat": 2,
+        "docId": "info/detail/2/1346",
+        "date": "2017/01/26",
+        "icon": "campaign",
+        "important": false,
+        "title": "Furniture Gift & Marquis Set Sale: \"PS Awards Commemoration\" Campaign"
       },
       {
         "id": "1345",
@@ -6323,6 +7709,15 @@
         "title": "[Until February 2] \"Findam BINGO!\" Get Rainbow Liquid Colorants and 10,000 Blood Orbs"
       },
       {
+        "id": "1340",
+        "cat": 1,
+        "docId": "info/detail/1/1340",
+        "date": "2017/01/19",
+        "icon": "demand",
+        "important": false,
+        "title": "Issue Where Previous Event Rankings Are Displayed in \"The Dazzling Gold\" Rankings"
+      },
+      {
         "id": "1325",
         "cat": 2,
         "docId": "info/detail/2/1325",
@@ -6330,6 +7725,69 @@
         "icon": "event",
         "important": false,
         "title": "[Phase 2] Collect Coins to Get Desired Crests! \"Crest x Quest\" Held"
+      },
+      {
+        "id": "1319",
+        "cat": 1,
+        "docId": "info/detail/1/1319",
+        "date": "2017/01/19",
+        "icon": "demand",
+        "important": false,
+        "title": "[Addendum] [Fixed] Bug Where Various \"Expedition Support\" Effects May Disappear"
+      },
+      {
+        "id": "1311",
+        "cat": 1,
+        "docId": "info/detail/1/1311",
+        "date": "2017/01/19",
+        "icon": "notice",
+        "important": false,
+        "title": "[Addendum] New Year Greeting Movie Released [Includes New Year's Gift Event Code Viewing Bonus]"
+      },
+      {
+        "id": "1338",
+        "cat": 1,
+        "docId": "info/detail/1/1338",
+        "date": "2017/01/17",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 17 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1327",
+        "cat": 2,
+        "docId": "info/detail/2/1327",
+        "date": "2017/01/17",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Addendum] Treasure Lot \"Fierce Flame Reminiscence\" Features IR55 Equipment with LV75-Equivalent Stats"
+      },
+      {
+        "id": "1331",
+        "cat": 3,
+        "docId": "info/detail/3/1331",
+        "date": "2017/01/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 23 \"CardNet\" Maintenance"
+      },
+      {
+        "id": "1332",
+        "cat": 1,
+        "docId": "info/detail/1/1332",
+        "date": "2017/01/12",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 12 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1328",
+        "cat": 3,
+        "docId": "info/detail/3/1328",
+        "date": "2017/01/12",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 12 Update Contents"
       },
       {
         "id": "1323",
@@ -6341,6 +7799,24 @@
         "title": "[Until January 16] Grand Missions Held This Week"
       },
       {
+        "id": "1321",
+        "cat": 3,
+        "docId": "info/detail/3/1321",
+        "date": "2017/01/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of \"WebMoney\" Maintenance on January 19 and February 23"
+      },
+      {
+        "id": "1320",
+        "cat": 3,
+        "docId": "info/detail/3/1320",
+        "date": "2017/01/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 19 \"au Easy Payment\" System Maintenance"
+      },
+      {
         "id": "1302",
         "cat": 2,
         "docId": "info/detail/2/1302",
@@ -6348,6 +7824,15 @@
         "icon": "event",
         "important": false,
         "title": "[Phase 2] [Until January 19] \"Blood Orb Mirror Opening\" Play Daily to Earn Blood Orbs"
+      },
+      {
+        "id": "1316",
+        "cat": 3,
+        "docId": "info/detail/3/1316",
+        "date": "2017/01/11",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 18 \"Rakuten Edy\" Maintenance"
       },
       {
         "id": "1304",
@@ -6368,6 +7853,15 @@
         "title": "[Ending Soon] New Year Limited Treasure Lot \"Stylish Lucky Bag\""
       },
       {
+        "id": "1315",
+        "cat": 1,
+        "docId": "info/detail/1/1315",
+        "date": "2017/01/06",
+        "icon": "demand",
+        "important": false,
+        "title": "[Addendum] [Fixed] Issue Where Rift Crystals from Clan Cumulative Area Point Rewards Were Not Distributed"
+      },
+      {
         "id": "1260",
         "cat": 3,
         "docId": "info/detail/3/1260",
@@ -6377,6 +7871,42 @@
         "title": "[Addendum] Notice of Season 2.2 Update Information"
       },
       {
+        "id": "1318",
+        "cat": 1,
+        "docId": "info/detail/1/1318",
+        "date": "2017/01/05",
+        "icon": "demand",
+        "important": false,
+        "title": "Regarding Compensation for the Bug in Crafting/Enhancing IR50+ Items"
+      },
+      {
+        "id": "1317",
+        "cat": 1,
+        "docId": "info/detail/1/1317",
+        "date": "2017/01/05",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 5 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1305",
+        "cat": 2,
+        "docId": "info/detail/2/1305",
+        "date": "2017/01/05",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until January 12] \"Beauty Salon\" Start-of-Month Discount: 5 Golden Gemstones to 3!"
+      },
+      {
+        "id": "1303",
+        "cat": 2,
+        "docId": "info/detail/2/1303",
+        "date": "2017/01/05",
+        "icon": "event",
+        "important": false,
+        "title": "Introduction to \"Findand Continent Insider Info\" including new quests and spot info"
+      },
+      {
         "id": "1284",
         "cat": 2,
         "docId": "info/detail/2/1284",
@@ -6384,6 +7914,51 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
+        "id": "1267",
+        "cat": 2,
+        "docId": "info/detail/2/1267",
+        "date": "2017/01/04",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Until January 5] Adventure Passport (90 Days) On Sale & Gift Campaign"
+      },
+      {
+        "id": "1314",
+        "cat": 1,
+        "docId": "info/detail/1/1314",
+        "date": "2017/01/01",
+        "icon": "notice",
+        "important": false,
+        "title": "New Year's Greetings"
+      },
+      {
+        "id": "1313",
+        "cat": 3,
+        "docId": "info/detail/3/1313",
+        "date": "2016/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 27, 15:00 - 16:00] Notice of Emergency Maintenance Completion"
+      },
+      {
+        "id": "1312",
+        "cat": 3,
+        "docId": "info/detail/3/1312",
+        "date": "2016/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 27, 15:00 - 16:00] Notice of Emergency Maintenance"
+      },
+      {
+        "id": "1309",
+        "cat": 1,
+        "docId": "info/detail/1/1309",
+        "date": "2016/12/27",
+        "icon": "demand",
+        "important": false,
+        "title": "Issue Where \"Farana Plains Trial: Mystery of the Crimson Ghostly Light\" May Not Progress"
       },
       {
         "id": "1300",
@@ -6431,6 +8006,51 @@
         "title": "[Until January 2] [End of Month is GM Week] All Grand Missions Available"
       },
       {
+        "id": "1310",
+        "cat": 1,
+        "docId": "info/detail/1/1310",
+        "date": "2016/12/26",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of December 26 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1308",
+        "cat": 3,
+        "docId": "info/detail/3/1308",
+        "date": "2016/12/26",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 27 \"Docomo Mobile Payment\" Emergency Maintenance"
+      },
+      {
+        "id": "1298",
+        "cat": 3,
+        "docId": "info/detail/3/1298",
+        "date": "2016/12/22",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 22 \"Docomo Mobile Payment\" Emergency Maintenance"
+      },
+      {
+        "id": "1297",
+        "cat": 1,
+        "docId": "info/detail/1/1297",
+        "date": "2016/12/22",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of December 22 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1290",
+        "cat": 3,
+        "docId": "info/detail/3/1290",
+        "date": "2016/12/22",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of December 22 Update Contents"
+      },
+      {
         "id": "1286",
         "cat": 2,
         "docId": "info/detail/2/1286",
@@ -6458,6 +8078,33 @@
         "title": "[Official Net Cafe] Weapon Giveaway Campaign Held"
       },
       {
+        "id": "1279",
+        "cat": 1,
+        "docId": "info/detail/1/1279",
+        "date": "2016/12/22",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] Bug Where Hotspot Information in Pawn Expedition Corps May Be Incorrect"
+      },
+      {
+        "id": "1276",
+        "cat": 3,
+        "docId": "info/detail/3/1276",
+        "date": "2016/12/22",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Regarding Year-End and New Year Regular Maintenance"
+      },
+      {
+        "id": "1293",
+        "cat": 1,
+        "docId": "info/detail/1/1293",
+        "date": "2016/12/21",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of December 21 Update to the \"Bug Response Status\" Page"
+      },
+      {
         "id": "1289",
         "cat": 1,
         "docId": "info/detail/1/1289",
@@ -6465,6 +8112,42 @@
         "icon": "demand",
         "important": false,
         "title": "Notice of December 20 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1281",
+        "cat": 3,
+        "docId": "info/detail/3/1281",
+        "date": "2016/12/19",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of Partial \"Credit Card Payment\" Maintenance on December 20 and 22"
+      },
+      {
+        "id": "1280",
+        "cat": 3,
+        "docId": "info/detail/3/1280",
+        "date": "2016/12/17",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 17, 4:30 - 6:00] Notice of Emergency Maintenance Completion"
+      },
+      {
+        "id": "1278",
+        "cat": 3,
+        "docId": "info/detail/3/1278",
+        "date": "2016/12/17",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 17, 4:30 - 6:00] Notice of Emergency Maintenance"
+      },
+      {
+        "id": "1277",
+        "cat": 3,
+        "docId": "info/detail/3/1277",
+        "date": "2016/12/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 19 PSN System Maintenance"
       },
       {
         "id": "1275",
@@ -6483,6 +8166,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Clan Hall Implementation Commemoration] Clan Growth & New Arisen Clan Recruitment Campaign"
+      },
+      {
+        "id": "1257",
+        "cat": 3,
+        "docId": "info/detail/3/1257",
+        "date": "2016/12/15",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 18:00] December 15 Season 2.2 Update Maintenance"
       },
       {
         "id": "1274",
@@ -6521,6 +8213,15 @@
         "title": "\"CAP Prepaid Cards\" on Sale at Lawson! \"Commemorative Campaign\" Also Held"
       },
       {
+        "id": "1242",
+        "cat": 2,
+        "docId": "info/detail/2/1242",
+        "date": "2016/12/01",
+        "icon": "event",
+        "important": false,
+        "title": "[Until December 8] Board Quest 5x Experience Points Event Held"
+      },
+      {
         "id": "1221",
         "cat": 2,
         "docId": "info/detail/2/1221",
@@ -6546,6 +8247,15 @@
         "icon": "campaign",
         "important": false,
         "title": "Play \"DDON\" for a Head Start in the PS4(R) version of \"MHF-Z\"!"
+      },
+      {
+        "id": "1193",
+        "cat": 2,
+        "docId": "info/detail/2/1193",
+        "date": "2016/11/10",
+        "icon": "campaign",
+        "important": false,
+        "title": "Endless Coordination: \"White Wing Fashion Equipment\" Now on Sale"
       },
       {
         "id": "1192",
@@ -6591,6 +8301,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] \"Buy Golden Gemstones, Get Blood Orbs\" Campaign"
+      },
+      {
+        "id": "1181",
+        "cat": 2,
+        "docId": "info/detail/2/1181",
+        "date": "2016/11/02",
+        "icon": "event",
+        "important": false,
+        "title": "Get Your Hands on the \"Frozen Crest - Modified\"! \"Crest x Quest\" Period 1 Held"
       },
       {
         "id": "1160",
@@ -6872,6 +8591,15 @@
         "title": "[Ending Soon] [Until September 8] \"Present with Golden Gemstone Purchase\" Campaign"
       },
       {
+        "id": "1033",
+        "cat": 2,
+        "docId": "info/detail/2/1033",
+        "date": "2016/09/01",
+        "icon": "event",
+        "important": false,
+        "title": "Period 2 Begins: \"Composite Crest Debut\" - Get Composite Crests"
+      },
+      {
         "id": "993",
         "cat": 2,
         "docId": "info/detail/2/993",
@@ -6879,6 +8607,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Broadcast Coming Soon] [Live Broadcast from August 31 at 20:00] Official Service 1st Anniversary Special Program"
+      },
+      {
+        "id": "1031",
+        "cat": 2,
+        "docId": "info/detail/2/1031",
+        "date": "2016/08/25",
+        "icon": "event",
+        "important": false,
+        "title": "[Until August 29] Earn Experience Points in Result Rewards for \"Ancient Mighty Foes\""
       },
       {
         "id": "981",
@@ -6998,6 +8735,15 @@
         "title": "[Ending Soon] Adventure Passport (90 Days) Release & \"9000\" Blood Orbs Present"
       },
       {
+        "id": "945",
+        "cat": 4,
+        "docId": "info/detail/4/945",
+        "date": "2016/07/07",
+        "icon": "etc",
+        "important": false,
+        "title": "Includes an Exclusive Warrior Weapon! HORI Co., Ltd. \"DDON\" Recommended Gamepad"
+      },
+      {
         "id": "927",
         "cat": 2,
         "docId": "info/detail/2/927",
@@ -7032,6 +8778,15 @@
         "icon": "maintenance",
         "important": false,
         "title": "[Extended until 19:00] June 30 Season 2.0 Update Maintenance"
+      },
+      {
+        "id": "839",
+        "cat": 2,
+        "docId": "info/detail/2/839",
+        "date": "2016/06/30",
+        "icon": "campaign",
+        "important": false,
+        "title": "[1,000,000 Gold Gift] Season 2 Limited Edition Early Purchase Campaign"
       },
       {
         "id": "914",
@@ -7241,6 +8996,24 @@
         "title": "[Update] \"Crucible of Monsters\" Obtain Zangief-Motif Head Armor and Collaboration BGM"
       },
       {
+        "id": "752",
+        "cat": 2,
+        "docId": "info/detail/2/752",
+        "date": "2016/04/14",
+        "icon": "event",
+        "important": false,
+        "title": "[Exchange Materials Added] All Extract Materials Appear in Blood Orb Exchange Special Week"
+      },
+      {
+        "id": "746",
+        "cat": 2,
+        "docId": "info/detail/2/746",
+        "date": "2016/04/07",
+        "icon": "event",
+        "important": false,
+        "title": "Area Master's Emergency Request! Acquire a Total of 4800 Blood Orbs Across 6 Areas"
+      },
+      {
         "id": "690",
         "cat": 2,
         "docId": "info/detail/2/690",
@@ -7331,6 +9104,15 @@
         "title": "\"New Arisen Support Campaign\" Where You Can Get 300 Silver Tickets and More"
       },
       {
+        "id": "673",
+        "cat": 1,
+        "docId": "info/detail/1/673",
+        "date": "2016/02/29",
+        "icon": "notice",
+        "important": false,
+        "title": "Regarding the March 10 Area Point Requirement Relaxation"
+      },
+      {
         "id": "663",
         "cat": 2,
         "docId": "info/detail/2/663",
@@ -7365,6 +9147,15 @@
         "icon": "event",
         "important": false,
         "title": "\"Job BINGO!\" Achieve 3 Lines to Obtain Alchemist Weapons"
+      },
+      {
+        "id": "648",
+        "cat": 4,
+        "docId": "info/detail/4/648",
+        "date": "2016/02/18",
+        "icon": "etc",
+        "important": false,
+        "title": "[February 27, 21:00] DDON TV! Guests: Hiroshi Kamiya and Tomoko Kaneda"
       },
       {
         "id": "647",
@@ -7779,6 +9570,24 @@
         "icon": "campaign",
         "important": false,
         "title": "Who is Your Favorite Character? Twitter Campaign Held"
+      },
+      {
+        "id": "181",
+        "cat": 1,
+        "docId": "info/detail/1/181",
+        "date": "2015/08/25",
+        "icon": "demand",
+        "important": false,
+        "title": "Regarding Error Display for the \"Limited Edition\" Product Code"
+      },
+      {
+        "id": "170",
+        "cat": 1,
+        "docId": "info/detail/1/170",
+        "date": "2015/08/25",
+        "icon": "notice",
+        "important": false,
+        "title": "[Addendum] Notice of Official Service Start Date and Play Preparation"
       },
       {
         "id": "171",
@@ -8458,6 +10267,33 @@
         "title": "[Fixed] [PC Version] Issue Where the Game May Force Quit in The Epitaph Road"
       },
       {
+        "id": "2394",
+        "cat": 1,
+        "docId": "info/detail/1/2394",
+        "date": "2018/09/13",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of September 13 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "2387",
+        "cat": 1,
+        "docId": "info/detail/1/2387",
+        "date": "2018/09/11",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of September 11 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "2384",
+        "cat": 1,
+        "docId": "info/detail/1/2384",
+        "date": "2018/09/11",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Regarding the Outage Preventing CAP Charges"
+      },
+      {
         "id": "2379",
         "cat": 1,
         "docId": "info/detail/1/2379",
@@ -8530,6 +10366,15 @@
         "title": "Notice of September 15 Update to the \"Bug Response Status\" Page"
       },
       {
+        "id": "1738",
+        "cat": 1,
+        "docId": "info/detail/1/1738",
+        "date": "2017/08/25",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] Bug Where Crests on Emblem Stones Are Unintentionally Discarded"
+      },
+      {
         "id": "1588",
         "cat": 1,
         "docId": "info/detail/1/1588",
@@ -8557,6 +10402,15 @@
         "title": "[Beginner's Guide] Introducing How to Raise LV and Obtain Equipment"
       },
       {
+        "id": "1339",
+        "cat": 1,
+        "docId": "info/detail/1/1339",
+        "date": "2017/03/30",
+        "icon": "notice",
+        "important": false,
+        "title": "[Distribution Ends May 10] Notice of End of Distribution for Certain Cap Trophy Rewards"
+      },
+      {
         "id": "1428",
         "cat": 1,
         "docId": "info/detail/1/1428",
@@ -8573,6 +10427,249 @@
         "icon": "demand",
         "important": false,
         "title": "Regarding Content Changes for Certain Clan Quests"
+      },
+      {
+        "id": "1394",
+        "cat": 1,
+        "docId": "info/detail/1/1394",
+        "date": "2017/02/16",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 16 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1393",
+        "cat": 1,
+        "docId": "info/detail/1/1393",
+        "date": "2017/02/16",
+        "icon": "demand",
+        "important": false,
+        "title": "[Addendum] [Resolved] Outage Where Logging Into the Game May Fail"
+      },
+      {
+        "id": "1388",
+        "cat": 1,
+        "docId": "info/detail/1/1388",
+        "date": "2017/02/15",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 15 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1387",
+        "cat": 1,
+        "docId": "info/detail/1/1387",
+        "date": "2017/02/14",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of February 14 PSN Outage"
+      },
+      {
+        "id": "1378",
+        "cat": 1,
+        "docId": "info/detail/1/1378",
+        "date": "2017/02/09",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 9 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1375",
+        "cat": 1,
+        "docId": "info/detail/1/1375",
+        "date": "2017/02/09",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of February 9 PSN Outage"
+      },
+      {
+        "id": "1370",
+        "cat": 1,
+        "docId": "info/detail/1/1370",
+        "date": "2017/02/07",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of February 7 PSN Outage"
+      },
+      {
+        "id": "1369",
+        "cat": 1,
+        "docId": "info/detail/1/1369",
+        "date": "2017/02/06",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 6 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1361",
+        "cat": 1,
+        "docId": "info/detail/1/1361",
+        "date": "2017/02/02",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] Issue Where Rift Crystals Earned from Clan Quests Were Incorrect"
+      },
+      {
+        "id": "1360",
+        "cat": 1,
+        "docId": "info/detail/1/1360",
+        "date": "2017/02/02",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of February 2 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1351",
+        "cat": 1,
+        "docId": "info/detail/1/1351",
+        "date": "2017/01/27",
+        "icon": "demand",
+        "important": false,
+        "title": "[Resolved] Notice of January 27 PSN Outage"
+      },
+      {
+        "id": "1350",
+        "cat": 1,
+        "docId": "info/detail/1/1350",
+        "date": "2017/01/27",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] [PS4(R) Version] Issue Where the Purchased \"Marquis Set\" Cannot Be Claimed"
+      },
+      {
+        "id": "1349",
+        "cat": 1,
+        "docId": "info/detail/1/1349",
+        "date": "2017/01/26",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 26 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1340",
+        "cat": 1,
+        "docId": "info/detail/1/1340",
+        "date": "2017/01/19",
+        "icon": "demand",
+        "important": false,
+        "title": "Issue Where Previous Event Rankings Are Displayed in \"The Dazzling Gold\" Rankings"
+      },
+      {
+        "id": "1319",
+        "cat": 1,
+        "docId": "info/detail/1/1319",
+        "date": "2017/01/19",
+        "icon": "demand",
+        "important": false,
+        "title": "[Addendum] [Fixed] Bug Where Various \"Expedition Support\" Effects May Disappear"
+      },
+      {
+        "id": "1311",
+        "cat": 1,
+        "docId": "info/detail/1/1311",
+        "date": "2017/01/19",
+        "icon": "notice",
+        "important": false,
+        "title": "[Addendum] New Year Greeting Movie Released [Includes New Year's Gift Event Code Viewing Bonus]"
+      },
+      {
+        "id": "1338",
+        "cat": 1,
+        "docId": "info/detail/1/1338",
+        "date": "2017/01/17",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 17 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1332",
+        "cat": 1,
+        "docId": "info/detail/1/1332",
+        "date": "2017/01/12",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 12 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1315",
+        "cat": 1,
+        "docId": "info/detail/1/1315",
+        "date": "2017/01/06",
+        "icon": "demand",
+        "important": false,
+        "title": "[Addendum] [Fixed] Issue Where Rift Crystals from Clan Cumulative Area Point Rewards Were Not Distributed"
+      },
+      {
+        "id": "1318",
+        "cat": 1,
+        "docId": "info/detail/1/1318",
+        "date": "2017/01/05",
+        "icon": "demand",
+        "important": false,
+        "title": "Regarding Compensation for the Bug in Crafting/Enhancing IR50+ Items"
+      },
+      {
+        "id": "1317",
+        "cat": 1,
+        "docId": "info/detail/1/1317",
+        "date": "2017/01/05",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of January 5 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1314",
+        "cat": 1,
+        "docId": "info/detail/1/1314",
+        "date": "2017/01/01",
+        "icon": "notice",
+        "important": false,
+        "title": "New Year's Greetings"
+      },
+      {
+        "id": "1309",
+        "cat": 1,
+        "docId": "info/detail/1/1309",
+        "date": "2016/12/27",
+        "icon": "demand",
+        "important": false,
+        "title": "Issue Where \"Farana Plains Trial: Mystery of the Crimson Ghostly Light\" May Not Progress"
+      },
+      {
+        "id": "1310",
+        "cat": 1,
+        "docId": "info/detail/1/1310",
+        "date": "2016/12/26",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of December 26 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1297",
+        "cat": 1,
+        "docId": "info/detail/1/1297",
+        "date": "2016/12/22",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of December 22 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1279",
+        "cat": 1,
+        "docId": "info/detail/1/1279",
+        "date": "2016/12/22",
+        "icon": "demand",
+        "important": false,
+        "title": "[Fixed] Bug Where Hotspot Information in Pawn Expedition Corps May Be Incorrect"
+      },
+      {
+        "id": "1293",
+        "cat": 1,
+        "docId": "info/detail/1/1293",
+        "date": "2016/12/21",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of December 21 Update to the \"Bug Response Status\" Page"
       },
       {
         "id": "1289",
@@ -8627,6 +10724,15 @@
         "icon": "notice",
         "important": false,
         "title": "[Season 1.3] Guide to Crafting Equivalent LV60 Equipment ~The Path to the Strongest~"
+      },
+      {
+        "id": "673",
+        "cat": 1,
+        "docId": "info/detail/1/673",
+        "date": "2016/02/29",
+        "icon": "notice",
+        "important": false,
+        "title": "Regarding the March 10 Area Point Requirement Relaxation"
       },
       {
         "id": "505",
@@ -8726,6 +10832,24 @@
         "icon": "notice",
         "important": false,
         "title": "\"Dragon's Dogma Online\" Official Service Started!"
+      },
+      {
+        "id": "181",
+        "cat": 1,
+        "docId": "info/detail/1/181",
+        "date": "2015/08/25",
+        "icon": "demand",
+        "important": false,
+        "title": "Regarding Error Display for the \"Limited Edition\" Product Code"
+      },
+      {
+        "id": "170",
+        "cat": 1,
+        "docId": "info/detail/1/170",
+        "date": "2015/08/25",
+        "icon": "notice",
+        "important": false,
+        "title": "[Addendum] Notice of Official Service Start Date and Play Preparation"
       },
       {
         "id": "127",
@@ -9342,6 +11466,15 @@
         "title": "Clear Main Quests to get a total of Silver Ticket x600!"
       },
       {
+        "id": "2641",
+        "cat": 2,
+        "docId": "info/detail/2/2641",
+        "date": "2019/04/04",
+        "icon": "event",
+        "important": false,
+        "title": "Extreme Mission \"War Demon Alliance Echoing in the Fortress\" Now Available"
+      },
+      {
         "id": "2640",
         "cat": 2,
         "docId": "info/detail/2/2640",
@@ -9450,6 +11583,15 @@
         "title": "Get rare crests in \"Special! Crest RUSH\""
       },
       {
+        "id": "2616",
+        "cat": 2,
+        "docId": "info/detail/2/2616",
+        "date": "2019/03/14",
+        "icon": "event",
+        "important": false,
+        "title": "[Starts March 20] \"White Dragon Festival - Dedication\" Advance Information"
+      },
+      {
         "id": "2615",
         "cat": 2,
         "docId": "info/detail/2/2615",
@@ -9531,6 +11673,15 @@
         "title": "\"Akkershell Retrospective Chronicles\" 2nd Cumulative Point Ranking Announced"
       },
       {
+        "id": "2598",
+        "cat": 2,
+        "docId": "info/detail/2/2598",
+        "date": "2019/03/01",
+        "icon": "campaign",
+        "important": false,
+        "title": "Guaranteed to Receive! 7-Eleven x BitCash Campaign"
+      },
+      {
         "id": "2602",
         "cat": 2,
         "docId": "info/detail/2/2602",
@@ -9567,6 +11718,24 @@
         "title": "[Ending Soon] [Addictive! Rich Concentrated Chocolate Style] Valentine's Equipment Sale"
       },
       {
+        "id": "2596",
+        "cat": 2,
+        "docId": "info/detail/2/2596",
+        "date": "2019/02/21",
+        "icon": "event",
+        "important": false,
+        "title": "Obtain Massive Experience points! 'Board Quest Festa & Bounty Grand Subjugation'"
+      },
+      {
+        "id": "2591",
+        "cat": 2,
+        "docId": "info/detail/2/2591",
+        "date": "2019/02/21",
+        "icon": "event",
+        "important": false,
+        "title": "\"Akkershell Retrospective Chronicles\" 1st Cumulative Points Ranking Published"
+      },
+      {
         "id": "2578",
         "cat": 2,
         "docId": "info/detail/2/2578",
@@ -9574,6 +11743,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] Box Treasure Lot \"Stylish Head Armor Box\" Sale"
+      },
+      {
+        "id": "2586",
+        "cat": 2,
+        "docId": "info/detail/2/2586",
+        "date": "2019/02/15",
+        "icon": "event",
+        "important": false,
+        "title": "[Addendum] [Starts February 21] \"White Dragon Festival - Dedication\" Advance Information"
       },
       {
         "id": "2588",
@@ -9601,6 +11779,15 @@
         "icon": "campaign",
         "important": false,
         "title": "Armor Box Treasure Lot \"Battle-Tested Military Uniform\" Sale"
+      },
+      {
+        "id": "2584",
+        "cat": 2,
+        "docId": "info/detail/2/2584",
+        "date": "2019/02/14",
+        "icon": "campaign",
+        "important": false,
+        "title": "Weapon Box Treasure Lot \"Glacial Fierce Blade\" On Sale"
       },
       {
         "id": "2567",
@@ -9666,6 +11853,60 @@
         "title": "[Addendum] [Until January 31] [Overall Reward Item Sale] \"White Dragon Festival ~Dedication~\""
       },
       {
+        "id": "2547",
+        "cat": 2,
+        "docId": "info/detail/2/2547",
+        "date": "2019/01/30",
+        "icon": "campaign",
+        "important": false,
+        "title": "Treasure Lot \"Sacred Relics of Heroic Spirits\" On Sale"
+      },
+      {
+        "id": "2563",
+        "cat": 2,
+        "docId": "info/detail/2/2563",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "[Until January 31] [War Mission] \"Special Battle Condition\" Guaranteed from 22:00 to 24:00!"
+      },
+      {
+        "id": "2562",
+        "cat": 2,
+        "docId": "info/detail/2/2562",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "[Let's Head to Bitterblack!] Get Massive Amounts of Two Types of Deed Boxes!"
+      },
+      {
+        "id": "2561",
+        "cat": 2,
+        "docId": "info/detail/2/2561",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "[Preview] [From February 7] \"[Limit Zone] Power to Destroy Logic\" Now Available"
+      },
+      {
+        "id": "2560",
+        "cat": 2,
+        "docId": "info/detail/2/2560",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "Main Quest \"Where All Paths Lead\" & Extreme Mission \"Great Dragon Crystal Destruction Battle: Offered Ruined Capital\" Now Available"
+      },
+      {
+        "id": "2559",
+        "cat": 2,
+        "docId": "info/detail/2/2559",
+        "date": "2019/01/24",
+        "icon": "event",
+        "important": false,
+        "title": "\"Daily Thrills! Rare Steal [Red] Appraisal Squad\" Held"
+      },
+      {
         "id": "2554",
         "cat": 2,
         "docId": "info/detail/2/2554",
@@ -9700,6 +11941,51 @@
         "icon": "event",
         "important": false,
         "title": "Target Extreme Mission JP Acquisition 3x & Blood Orbs 4x! 'Aran Fever'"
+      },
+      {
+        "id": "2548",
+        "cat": 2,
+        "docId": "info/detail/2/2548",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "Main Quest \"Arisen of the White Dragon\" & Extreme Mission \"Great Dragon Crystal Destruction Battle: Masterless Old Castle\" Now Available"
+      },
+      {
+        "id": "2546",
+        "cat": 2,
+        "docId": "info/detail/2/2546",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "[Starts January 17] \"White Dragon Festival - Dedication\" Advance Information"
+      },
+      {
+        "id": "2545",
+        "cat": 2,
+        "docId": "info/detail/2/2545",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "[Until January 17] [War Mission] \"Special Battle Condition\" Guaranteed from 22:00 to 24:00!"
+      },
+      {
+        "id": "2544",
+        "cat": 2,
+        "docId": "info/detail/2/2544",
+        "date": "2019/01/10",
+        "icon": "event",
+        "important": false,
+        "title": "Get Up to 4 Golden Gemstones! \"Special Login Bonus\""
+      },
+      {
+        "id": "2535",
+        "cat": 2,
+        "docId": "info/detail/2/2535",
+        "date": "2019/01/09",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Bursting with Treasures! \"DDON Lucky Bag 2019\" On Sale"
       },
       {
         "id": "2523",
@@ -9738,6 +12024,15 @@
         "title": "[Until January 3] [War Missions] \"Special BattleSituation\" guaranteed delivery from 22:00 to 24:00!"
       },
       {
+        "id": "2539",
+        "cat": 2,
+        "docId": "info/detail/2/2539",
+        "date": "2018/12/27",
+        "icon": "event",
+        "important": false,
+        "title": "Clear Eligible World Quests to Earn Up to 28,000 Blood Orbs & 7,000 High Orbs!"
+      },
+      {
         "id": "2537",
         "cat": 2,
         "docId": "info/detail/2/2537",
@@ -9745,6 +12040,24 @@
         "icon": "campaign",
         "important": false,
         "title": "[Until January 10] Start the New Year with a makeover! \"Beauty Salon\" discounted from 5 to 3 tokens"
+      },
+      {
+        "id": "2536",
+        "cat": 2,
+        "docId": "info/detail/2/2536",
+        "date": "2018/12/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "Year-End & New Year Limited Value Box Treasure Lot: \"Stylish Lucky Bag Vol. 3\""
+      },
+      {
+        "id": "2532",
+        "cat": 2,
+        "docId": "info/detail/2/2532",
+        "date": "2018/12/27",
+        "icon": "event",
+        "important": false,
+        "title": "Win 100 Million Gold or Golden Gemstones! \"2019 New Year DDON Jumbo\" Held"
       },
       {
         "id": "2526",
@@ -9882,6 +12195,15 @@
         "title": "[Limited Time] Season 3.4 Update Commemorative \"Become LV.90 Right Now\" Campaign"
       },
       {
+        "id": "2495",
+        "cat": 2,
+        "docId": "info/detail/2/2495",
+        "date": "2018/12/06",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get rewards for Clan membership! \"New Arisen Clan Joining & Clan Development\" Campaign]"
+      },
+      {
         "id": "2493",
         "cat": 2,
         "docId": "info/detail/2/2493",
@@ -9925,6 +12247,15 @@
         "icon": "event",
         "important": false,
         "title": "[[Let's go to Bitterblack Maze.] Get massive Bitterblack Deed Boxes!]"
+      },
+      {
+        "id": "2451",
+        "cat": 2,
+        "docId": "info/detail/2/2451",
+        "date": "2018/11/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Angel and Demon-Themed Costume Equipment On Sale"
       },
       {
         "id": "2466",
@@ -9988,6 +12319,15 @@
         "icon": "event",
         "important": false,
         "title": "[Starting November 15] \"White Dragon Festival ~Dedication~\" Advance Information"
+      },
+      {
+        "id": "2453",
+        "cat": 2,
+        "docId": "info/detail/2/2453",
+        "date": "2018/10/31",
+        "icon": "event",
+        "important": false,
+        "title": "Event \"Gifts of Angels and Demons\" - Obtain Limited Angel and Demon-Themed Equipment!"
       },
       {
         "id": "2413",
@@ -10134,6 +12474,15 @@
         "title": "[Halloween Event \"Horror Night Lestania\" Held]"
       },
       {
+        "id": "2409",
+        "cat": 2,
+        "docId": "info/detail/2/2409",
+        "date": "2018/09/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get Halloween Items] Adventure Passport Exclusive Treasure Lot"
+      },
+      {
         "id": "2402",
         "cat": 2,
         "docId": "info/detail/2/2402",
@@ -10152,6 +12501,15 @@
         "title": "[Thank you for over 200 million deliveries! \"Overlord\" Collaboration Part 2 Held!]"
       },
       {
+        "id": "2399",
+        "cat": 2,
+        "docId": "info/detail/2/2399",
+        "date": "2018/09/26",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
         "id": "2382",
         "cat": 2,
         "docId": "info/detail/2/2382",
@@ -10159,6 +12517,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] Selling \"Dragon-Slaying Crest 4\" and more effective for Area Missions"
+      },
+      {
+        "id": "2403",
+        "cat": 2,
+        "docId": "info/detail/2/2403",
+        "date": "2018/09/20",
+        "icon": "event",
+        "important": false,
+        "title": "Chance to Obtain IR118 Weapons in \"Epitaph Road Section 3\"!"
       },
       {
         "id": "2388",
@@ -10393,6 +12760,15 @@
         "icon": "campaign",
         "important": false,
         "title": "Guaranteed to Receive! 'DDON 3.3 Update Commemorative Lawson Campaign'"
+      },
+      {
+        "id": "2259",
+        "cat": 2,
+        "docId": "info/detail/2/2259",
+        "date": "2018/08/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Alluring Swimwear 2018 On Sale] A Cheerful Arisen's Summer Has Arrived!"
       },
       {
         "id": "2331",
@@ -10674,6 +13050,15 @@
         "title": "[Ending Soon] Play Points Acquisition 5x Course Sale"
       },
       {
+        "id": "2254",
+        "cat": 2,
+        "docId": "info/detail/2/2254",
+        "date": "2018/06/28",
+        "icon": "event",
+        "important": false,
+        "title": "Earn Up to 84,000 Blood Orbs in \"Heaping BO Chance!\""
+      },
+      {
         "id": "2248",
         "cat": 2,
         "docId": "info/detail/2/2248",
@@ -10836,6 +13221,15 @@
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
       },
       {
+        "id": "2212",
+        "cat": 2,
+        "docId": "info/detail/2/2212",
+        "date": "2018/05/31",
+        "icon": "event",
+        "important": false,
+        "title": "Get Limited Animal Equipment and a Steaming Hell Bath! \"Animal Panic\""
+      },
+      {
         "id": "2170",
         "cat": 2,
         "docId": "info/detail/2/2170",
@@ -10899,6 +13293,15 @@
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
       },
       {
+        "id": "2187",
+        "cat": 2,
+        "docId": "info/detail/2/2187",
+        "date": "2018/05/23",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Appraisal Jewelry Fever [Water]\" - Chance to Get Fleetness LV4 and Protection LV4"
+      },
+      {
         "id": "2189",
         "cat": 2,
         "docId": "info/detail/2/2189",
@@ -10924,6 +13327,15 @@
         "icon": "event",
         "important": false,
         "title": "Chance to Get Season 3.2 Strongest 'Leg Clothing' in 'The Epitaph Road' Sector 2!"
+      },
+      {
+        "id": "2135",
+        "cat": 2,
+        "docId": "info/detail/2/2135",
+        "date": "2018/05/09",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Adventure + Storage Chest Passport 1 (90 Days)\" on sale"
       },
       {
         "id": "2177",
@@ -11025,6 +13437,24 @@
         "title": "Movie 'Berserk: The Golden Age Arc' Collaboration Decision Commemoration! Countdown Campaign"
       },
       {
+        "id": "2138",
+        "cat": 2,
+        "docId": "info/detail/2/2138",
+        "date": "2018/04/20",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Addendum] [Gift for Everyone] 1,000,000 Experience Points Gift Campaign"
+      },
+      {
+        "id": "2132",
+        "cat": 2,
+        "docId": "info/detail/2/2132",
+        "date": "2018/04/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[New Products] Treasure Lots and \"Orb to Reach LV90\" On Sale"
+      },
+      {
         "id": "2131",
         "cat": 2,
         "docId": "info/detail/2/2131",
@@ -11050,6 +13480,15 @@
         "icon": "event",
         "important": false,
         "title": "Obtain Rewards by Training High Scepter: 'LV UP Challenge!'"
+      },
+      {
+        "id": "2128",
+        "cat": 2,
+        "docId": "info/detail/2/2128",
+        "date": "2018/04/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get Rewards by Joining a Clan!] New Arisen Clan Joining & Clan Development Campaign"
       },
       {
         "id": "2127",
@@ -11151,6 +13590,15 @@
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
       },
       {
+        "id": "2082",
+        "cat": 2,
+        "docId": "info/detail/2/2082",
+        "date": "2018/03/28",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Appraisal Jewelry Fever\" Chance to get high-performance jewelry"
+      },
+      {
         "id": "2099",
         "cat": 2,
         "docId": "info/detail/2/2099",
@@ -11178,6 +13626,24 @@
         "title": "Defeat 1 Monster Daily to Obtain a Total of 1.4 Million Experience points and 252 Play Points: 'Daily Missions'"
       },
       {
+        "id": "2089",
+        "cat": 2,
+        "docId": "info/detail/2/2089",
+        "date": "2018/03/22",
+        "icon": "event",
+        "important": false,
+        "title": "[War Mission] \"Battle for Fort Jifool\" 3rd Cumulative Points Ranking Published"
+      },
+      {
+        "id": "2087",
+        "cat": 2,
+        "docId": "info/detail/2/2087",
+        "date": "2018/03/15",
+        "icon": "event",
+        "important": false,
+        "title": "Get Wind-Crest Ring Plates! \"White Dragon Festival Support BINGO\" Held"
+      },
+      {
         "id": "2084",
         "cat": 2,
         "docId": "info/detail/2/2084",
@@ -11185,6 +13651,42 @@
         "icon": "campaign",
         "important": false,
         "title": "[March 21st Limited] '24-Hour All Courses Free Access Day' Held"
+      },
+      {
+        "id": "2075",
+        "cat": 2,
+        "docId": "info/detail/2/2075",
+        "date": "2018/03/12",
+        "icon": "event",
+        "important": false,
+        "title": "[Addendum] Get Rewards by Subduing Cyclopes Daily! \"Step-Up Cyclops\" Held"
+      },
+      {
+        "id": "2074",
+        "cat": 2,
+        "docId": "info/detail/2/2074",
+        "date": "2018/03/08",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until March 22] Receive \"PP x1,008\" When Purchasing an \"Adventure Passport\""
+      },
+      {
+        "id": "2073",
+        "cat": 2,
+        "docId": "info/detail/2/2073",
+        "date": "2018/03/08",
+        "icon": "event",
+        "important": false,
+        "title": "[Receive Daily!] \"Stamp Bonus\" Reward Amount 3x!"
+      },
+      {
+        "id": "2071",
+        "cat": 2,
+        "docId": "info/detail/2/2071",
+        "date": "2018/03/08",
+        "icon": "event",
+        "important": false,
+        "title": "[Mogok Appears] Recommended LV90 Extreme Mission \"Defense of Fort Gritten\""
       },
       {
         "id": "2057",
@@ -11203,6 +13705,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
+        "id": "2031",
+        "cat": 2,
+        "docId": "info/detail/2/2031",
+        "date": "2018/03/07",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Crests Effective in War Missions On Sale"
       },
       {
         "id": "2065",
@@ -11331,6 +13842,24 @@
         "title": "[Results Announcement] Valentine's Event \"True Love Choco Project\""
       },
       {
+        "id": "2034",
+        "cat": 2,
+        "docId": "info/detail/2/2034",
+        "date": "2018/02/08",
+        "icon": "event",
+        "important": false,
+        "title": "Clear Quests to Obtain the Newly Introduced \"War-Ready Crushing Crest 4\"!"
+      },
+      {
+        "id": "2033",
+        "cat": 2,
+        "docId": "info/detail/2/2033",
+        "date": "2018/02/08",
+        "icon": "event",
+        "important": false,
+        "title": "Subdue Daily to Get High-Grade Cocoa Powder and More! \"Daily Subjugation Missions\" Held"
+      },
+      {
         "id": "2012",
         "cat": 2,
         "docId": "info/detail/2/2012",
@@ -11356,6 +13885,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[\"Appraisal Jewelry Fever [Soar]\" Chance to Obtain Onslaught LV4 or Twin Magic LV4]"
+      },
+      {
+        "id": "2004",
+        "cat": 2,
+        "docId": "info/detail/2/2004",
+        "date": "2018/01/31",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Crests Effective Against Evil Eye On Sale"
       },
       {
         "id": "2013",
@@ -11421,6 +13959,15 @@
         "title": "[Until January 25] [War Missions] Special Battle Situation \"General Subjugation\" Guaranteed Distribution!"
       },
       {
+        "id": "2003",
+        "cat": 2,
+        "docId": "info/detail/2/2003",
+        "date": "2018/01/18",
+        "icon": "event",
+        "important": false,
+        "title": "Area Mission \"Into the Ancient Darkness\" Now Available"
+      },
+      {
         "id": "1997",
         "cat": 2,
         "docId": "info/detail/2/1997",
@@ -11475,6 +14022,15 @@
         "title": "[Complete Daily Tasks to Get New Year's Money] \"New Year! Greeting the Area Master\""
       },
       {
+        "id": "1980",
+        "cat": 2,
+        "docId": "info/detail/2/1980",
+        "date": "2018/01/04",
+        "icon": "event",
+        "important": false,
+        "title": "[Until January 11] [War Mission] Special Battle Condition \"Subdue the General\" Guaranteed!"
+      },
+      {
         "id": "1979",
         "cat": 2,
         "docId": "info/detail/2/1979",
@@ -11482,6 +14038,33 @@
         "icon": "campaign",
         "important": false,
         "title": "[Until January 11] Start of Month Makeover Special! \"Hairdresser\" Discounted from 5 to 3"
+      },
+      {
+        "id": "1961",
+        "cat": 2,
+        "docId": "info/detail/2/1961",
+        "date": "2018/01/04",
+        "icon": "event",
+        "important": false,
+        "title": "\"Overlord\" Collaboration Confirmed! \"Memory Battle\" Held"
+      },
+      {
+        "id": "1978",
+        "cat": 2,
+        "docId": "info/detail/2/1978",
+        "date": "2018/01/01",
+        "icon": "campaign",
+        "important": false,
+        "title": "[New Year's 3-Day Exclusive] Adventure Passport Exclusive Treasure Lot with Guaranteed Raffle Tickets"
+      },
+      {
+        "id": "1977",
+        "cat": 2,
+        "docId": "info/detail/2/1977",
+        "date": "2017/12/26",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until January 3] Save Up to 47 Golden Gemstones! \"Pine-Bamboo-Plum Course Sets\" On Sale"
       },
       {
         "id": "1975",
@@ -11538,6 +14121,15 @@
         "title": "[Until February 1] Get Rewards Based on Total Level! \"Total LV Training Event\""
       },
       {
+        "id": "1963",
+        "cat": 2,
+        "docId": "info/detail/2/1963",
+        "date": "2017/12/21",
+        "icon": "event",
+        "important": false,
+        "title": "[Until December 28] [War Mission] Special Battle Condition \"Subdue the General\" Guaranteed!"
+      },
+      {
         "id": "1959",
         "cat": 2,
         "docId": "info/detail/2/1959",
@@ -11556,6 +14148,15 @@
         "title": "[Until January 4] [Immediate Activation] Various Courses (7 Days) on Sale & Simultaneous Activation Campaign"
       },
       {
+        "id": "1942",
+        "cat": 2,
+        "docId": "info/detail/2/1942",
+        "date": "2017/12/21",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Purchase Bonus Added] Treasure Lot \"Decorations Coloring the Holy Night\""
+      },
+      {
         "id": "1935",
         "cat": 2,
         "docId": "info/detail/2/1935",
@@ -11563,6 +14164,24 @@
         "icon": "event",
         "important": false,
         "title": "[Reprint] \"Monster Hunter x DDON Collaboration\" Held!"
+      },
+      {
+        "id": "1917",
+        "cat": 2,
+        "docId": "info/detail/2/1917",
+        "date": "2017/12/21",
+        "icon": "event",
+        "important": false,
+        "title": "Time Attack \"Roar of Despair and Tragedy: Limit Zone\" Final Ranking Results Announced!"
+      },
+      {
+        "id": "1945",
+        "cat": 2,
+        "docId": "info/detail/2/1945",
+        "date": "2017/12/14",
+        "icon": "campaign",
+        "important": false,
+        "title": "Obtain Powerful Weapons from the Silver Ticket Exclusive \"Campaign Instigator\""
       },
       {
         "id": "1944",
@@ -11635,6 +14254,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[13,876 RTs Achieved] Get Gifts by Retweeting Season 3.1!"
+      },
+      {
+        "id": "1926",
+        "cat": 2,
+        "docId": "info/detail/2/1926",
+        "date": "2017/12/13",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Play Points (PP) 5x Gain Course & 3x Gain Course On Sale"
       },
       {
         "id": "1915",
@@ -11727,6 +14355,42 @@
         "title": "[Get Your Hands on \"Supreme Jewelry\"!] \"White Dragon Festival ~Offering~\" Held"
       },
       {
+        "id": "1883",
+        "cat": 2,
+        "docId": "info/detail/2/1883",
+        "date": "2017/11/21",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Appraisal Jewelry Fever\" Chance to get high-performance jewelry"
+      },
+      {
+        "id": "1892",
+        "cat": 2,
+        "docId": "info/detail/2/1892",
+        "date": "2017/11/16",
+        "icon": "event",
+        "important": false,
+        "title": "[Until November 22] \"Alternating Monsters!\" Earn Daily Rewards"
+      },
+      {
+        "id": "1890",
+        "cat": 2,
+        "docId": "info/detail/2/1890",
+        "date": "2017/11/16",
+        "icon": "campaign",
+        "important": false,
+        "title": "Increased Drop Rate for IR83 Equipment in Treasure Lots \"Pioneer of the Pale Storm\" and \"Vast Storm\""
+      },
+      {
+        "id": "1884",
+        "cat": 2,
+        "docId": "info/detail/2/1884",
+        "date": "2017/11/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
         "id": "1863",
         "cat": 2,
         "docId": "info/detail/2/1863",
@@ -11734,6 +14398,24 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Roomwear Sale] Your Evening Begins with This Outfit"
+      },
+      {
+        "id": "1885",
+        "cat": 2,
+        "docId": "info/detail/2/1885",
+        "date": "2017/11/09",
+        "icon": "event",
+        "important": false,
+        "title": "Earn Rewards in Undiscovered Quests! \"Treasure Rush\" Event Held"
+      },
+      {
+        "id": "1882",
+        "cat": 2,
+        "docId": "info/detail/2/1882",
+        "date": "2017/11/09",
+        "icon": "event",
+        "important": false,
+        "title": "Board Quest Reward Boost Event Held for Eligible Areas"
       },
       {
         "id": "1867",
@@ -12177,6 +14859,15 @@
         "title": "[Limited-Time Crests Also Available] Crest sales begin in the Online Shop"
       },
       {
+        "id": "1761",
+        "cat": 2,
+        "docId": "info/detail/2/1761",
+        "date": "2017/09/07",
+        "icon": "event",
+        "important": false,
+        "title": "Board Quest Reward Boost Event Held for Eligible Areas"
+      },
+      {
         "id": "1689",
         "cat": 2,
         "docId": "info/detail/2/1689",
@@ -12229,6 +14920,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Chance to Get 30 Ghosts 'n Goblins Coins] Adventure Passport Exclusive Treasure Lot"
+      },
+      {
+        "id": "1746",
+        "cat": 2,
+        "docId": "info/detail/2/1746",
+        "date": "2017/09/01",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Addendum] For Everyone Without Exception! Get 10 Golden Gemstones Campaign"
       },
       {
         "id": "1747",
@@ -12348,6 +15048,15 @@
         "title": "Progress your training to earn rewards! \"Mandragora Observation Diary\" held"
       },
       {
+        "id": "1706",
+        "cat": 2,
+        "docId": "info/detail/2/1706",
+        "date": "2017/08/17",
+        "icon": "campaign",
+        "important": false,
+        "title": "\"Season 3 Limited Edition Digital Version\" Now on Sale"
+      },
+      {
         "id": "1662",
         "cat": 2,
         "docId": "info/detail/2/1662",
@@ -12355,6 +15064,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[2,664 RTs Reached] Get presents by retweeting Season 3.0!"
+      },
+      {
+        "id": "1646",
+        "cat": 2,
+        "docId": "info/detail/2/1646",
+        "date": "2017/08/17",
+        "icon": "event",
+        "important": false,
+        "title": "Time Attack Event \"2nd White Dragon Cup\" Final Results Announced"
       },
       {
         "id": "1702",
@@ -12393,6 +15111,24 @@
         "title": "\"Multiple Vocation Training Support Campaign\" to obtain LV72 equivalent equipment"
       },
       {
+        "id": "1645",
+        "cat": 2,
+        "docId": "info/detail/2/1645",
+        "date": "2017/08/10",
+        "icon": "event",
+        "important": false,
+        "title": "Super Defense of Fort Gritten: \"Cry or Laugh, This Is the Final Battle!!\""
+      },
+      {
+        "id": "1682",
+        "cat": 2,
+        "docId": "info/detail/2/1682",
+        "date": "2017/08/03",
+        "icon": "event",
+        "important": false,
+        "title": "Get a Golden Swimsuit! \"DDON Breya Summer Beach Fest 2017\" Held"
+      },
+      {
         "id": "1681",
         "cat": 2,
         "docId": "info/detail/2/1681",
@@ -12409,6 +15145,15 @@
         "icon": "event",
         "important": false,
         "title": "Final mission added: \"Play Season 3 to the Fullest!\""
+      },
+      {
+        "id": "1673",
+        "cat": 2,
+        "docId": "info/detail/2/1673",
+        "date": "2017/07/27",
+        "icon": "event",
+        "important": false,
+        "title": "2nd Anniversary of Service: \"Pawn Senryu Contest\" Held"
       },
       {
         "id": "1668",
@@ -12483,6 +15228,15 @@
         "title": "Activation bonus added [Instant Activation] Various courses (7 days) sale & simultaneous activation campaign"
       },
       {
+        "id": "1649",
+        "cat": 2,
+        "docId": "info/detail/2/1649",
+        "date": "2017/07/13",
+        "icon": "event",
+        "important": false,
+        "title": "Master Showcase Play! \"Showcase Play Video Contest\" Held"
+      },
+      {
         "id": "1610",
         "cat": 2,
         "docId": "info/detail/2/1610",
@@ -12528,6 +15282,24 @@
         "title": "[Get Growth Support Course Free] Tonio's! Muscle Week!"
       },
       {
+        "id": "1594",
+        "cat": 2,
+        "docId": "info/detail/2/1594",
+        "date": "2017/06/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] \"Adventure + Storage Chest Passport (60 Days)\" On Sale"
+      },
+      {
+        "id": "1587",
+        "cat": 2,
+        "docId": "info/detail/2/1587",
+        "date": "2017/06/27",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Obtain 3 Rare Crests Together in the \"Crest Lot\""
+      },
+      {
         "id": "1602",
         "cat": 2,
         "docId": "info/detail/2/1602",
@@ -12544,6 +15316,33 @@
         "icon": "event",
         "important": false,
         "title": "[Until July 6] \"Bounty Monster Hunt\" held"
+      },
+      {
+        "id": "1590",
+        "cat": 2,
+        "docId": "info/detail/2/1590",
+        "date": "2017/06/22",
+        "icon": "event",
+        "important": false,
+        "title": "[Period 2] [Until June 29] \"Login BO-nus\" - Massive Blood Orbs for Consecutive Logins!"
+      },
+      {
+        "id": "1580",
+        "cat": 2,
+        "docId": "info/detail/2/1580",
+        "date": "2017/06/21",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
+        "id": "1589",
+        "cat": 2,
+        "docId": "info/detail/2/1589",
+        "date": "2017/06/16",
+        "icon": "event",
+        "important": false,
+        "title": "[Addendum] Extreme Missions \"Dark Resurgence\" and \"Descending Darkness: Limit Zone\" Unlocked"
       },
       {
         "id": "1575",
@@ -12654,6 +15453,15 @@
         "title": "Findand Continent Board Quest Reward \"2x\" & Other Areas \"5x\" event held"
       },
       {
+        "id": "1559",
+        "cat": 2,
+        "docId": "info/detail/2/1559",
+        "date": "2017/05/25",
+        "icon": "campaign",
+        "important": false,
+        "title": "e-Capcom Exclusive: \"Dragon's Dogma 5th Anniversary\" Goods Pre-Orders Begin"
+      },
+      {
         "id": "1558",
         "cat": 2,
         "docId": "info/detail/2/1558",
@@ -12661,6 +15469,15 @@
         "icon": "campaign",
         "important": false,
         "title": "\"Season 3 Limited Edition\" on sale"
+      },
+      {
+        "id": "1544",
+        "cat": 2,
+        "docId": "info/detail/2/1544",
+        "date": "2017/05/24",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Free Once Daily] All-Out Crest Lot"
       },
       {
         "id": "1552",
@@ -12841,6 +15658,15 @@
         "icon": "event",
         "important": false,
         "title": "Extreme Missions \"Descending Darkness\" unlocked"
+      },
+      {
+        "id": "1491",
+        "cat": 2,
+        "docId": "info/detail/2/1491",
+        "date": "2017/04/13",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until May 11] Sponsored by WebMoney: \"Chance & Get! Two Major Spring Campaigns\""
       },
       {
         "id": "1490",
@@ -13068,6 +15894,24 @@
         "title": "[6,300 RTs Reached] Season 2.3 UD Preview Release Commemorative \"Retweet\" Campaign"
       },
       {
+        "id": "1436",
+        "cat": 2,
+        "docId": "info/detail/2/1436",
+        "date": "2017/03/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until April 13] \"CAP Prepaid Card\" Campaign for Limited Weapons and More"
+      },
+      {
+        "id": "1386",
+        "cat": 2,
+        "docId": "info/detail/2/1386",
+        "date": "2017/03/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Obtain 5 Weapons and Full-Body Armor: \"Crimson & Knight Commander\" and \"Crimson & Vice Commander\" Sets"
+      },
+      {
         "id": "1424",
         "cat": 2,
         "docId": "info/detail/2/1424",
@@ -13203,6 +16047,15 @@
         "title": "[Until February 20] Grand Missions Held This Week"
       },
       {
+        "id": "1382",
+        "cat": 2,
+        "docId": "info/detail/2/1382",
+        "date": "2017/02/16",
+        "icon": "event",
+        "important": false,
+        "title": "[Until March 9] Earn Up to 650 Silver Tickets! \"Winter Silver Ticket Festival\""
+      },
+      {
         "id": "1358",
         "cat": 2,
         "docId": "info/detail/2/1358",
@@ -13219,6 +16072,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Instant Activation] Various Option Courses (7 Days) on Sale"
+      },
+      {
+        "id": "1354",
+        "cat": 2,
+        "docId": "info/detail/2/1354",
+        "date": "2017/02/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] Valentine's Limited \"Chocolate Fondue Lot\""
       },
       {
         "id": "1373",
@@ -13302,6 +16164,15 @@
         "title": "Target Area Board Quest Rewards \"5x\" Event Held"
       },
       {
+        "id": "1346",
+        "cat": 2,
+        "docId": "info/detail/2/1346",
+        "date": "2017/01/26",
+        "icon": "campaign",
+        "important": false,
+        "title": "Furniture Gift & Marquis Set Sale: \"PS Awards Commemoration\" Campaign"
+      },
+      {
         "id": "1345",
         "cat": 2,
         "docId": "info/detail/2/1345",
@@ -13347,6 +16218,15 @@
         "title": "[Phase 2] Collect Coins to Get Desired Crests! \"Crest x Quest\" Held"
       },
       {
+        "id": "1327",
+        "cat": 2,
+        "docId": "info/detail/2/1327",
+        "date": "2017/01/17",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Addendum] Treasure Lot \"Fierce Flame Reminiscence\" Features IR55 Equipment with LV75-Equivalent Stats"
+      },
+      {
         "id": "1323",
         "cat": 2,
         "docId": "info/detail/2/1323",
@@ -13383,6 +16263,24 @@
         "title": "[Ending Soon] New Year Limited Treasure Lot \"Stylish Lucky Bag\""
       },
       {
+        "id": "1305",
+        "cat": 2,
+        "docId": "info/detail/2/1305",
+        "date": "2017/01/05",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until January 12] \"Beauty Salon\" Start-of-Month Discount: 5 Golden Gemstones to 3!"
+      },
+      {
+        "id": "1303",
+        "cat": 2,
+        "docId": "info/detail/2/1303",
+        "date": "2017/01/05",
+        "icon": "event",
+        "important": false,
+        "title": "Introduction to \"Findand Continent Insider Info\" including new quests and spot info"
+      },
+      {
         "id": "1284",
         "cat": 2,
         "docId": "info/detail/2/1284",
@@ -13390,6 +16288,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] [Instant Activation] Various Courses (7 Days) Sale & Simultaneous Activation Campaign"
+      },
+      {
+        "id": "1267",
+        "cat": 2,
+        "docId": "info/detail/2/1267",
+        "date": "2017/01/04",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Ending Soon] [Until January 5] Adventure Passport (90 Days) On Sale & Gift Campaign"
       },
       {
         "id": "1300",
@@ -13500,6 +16407,15 @@
         "title": "\"CAP Prepaid Cards\" on Sale at Lawson! \"Commemorative Campaign\" Also Held"
       },
       {
+        "id": "1242",
+        "cat": 2,
+        "docId": "info/detail/2/1242",
+        "date": "2016/12/01",
+        "icon": "event",
+        "important": false,
+        "title": "[Until December 8] Board Quest 5x Experience Points Event Held"
+      },
+      {
         "id": "1221",
         "cat": 2,
         "docId": "info/detail/2/1221",
@@ -13525,6 +16441,15 @@
         "icon": "campaign",
         "important": false,
         "title": "Play \"DDON\" for a Head Start in the PS4(R) version of \"MHF-Z\"!"
+      },
+      {
+        "id": "1193",
+        "cat": 2,
+        "docId": "info/detail/2/1193",
+        "date": "2016/11/10",
+        "icon": "campaign",
+        "important": false,
+        "title": "Endless Coordination: \"White Wing Fashion Equipment\" Now on Sale"
       },
       {
         "id": "1192",
@@ -13570,6 +16495,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Ending Soon] \"Buy Golden Gemstones, Get Blood Orbs\" Campaign"
+      },
+      {
+        "id": "1181",
+        "cat": 2,
+        "docId": "info/detail/2/1181",
+        "date": "2016/11/02",
+        "icon": "event",
+        "important": false,
+        "title": "Get Your Hands on the \"Frozen Crest - Modified\"! \"Crest x Quest\" Period 1 Held"
       },
       {
         "id": "1160",
@@ -13824,6 +16758,15 @@
         "title": "[Ending Soon] [Until September 8] \"Present with Golden Gemstone Purchase\" Campaign"
       },
       {
+        "id": "1033",
+        "cat": 2,
+        "docId": "info/detail/2/1033",
+        "date": "2016/09/01",
+        "icon": "event",
+        "important": false,
+        "title": "Period 2 Begins: \"Composite Crest Debut\" - Get Composite Crests"
+      },
+      {
         "id": "993",
         "cat": 2,
         "docId": "info/detail/2/993",
@@ -13831,6 +16774,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Broadcast Coming Soon] [Live Broadcast from August 31 at 20:00] Official Service 1st Anniversary Special Program"
+      },
+      {
+        "id": "1031",
+        "cat": 2,
+        "docId": "info/detail/2/1031",
+        "date": "2016/08/25",
+        "icon": "event",
+        "important": false,
+        "title": "[Until August 29] Earn Experience Points in Result Rewards for \"Ancient Mighty Foes\""
       },
       {
         "id": "981",
@@ -13957,6 +16909,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[New Product] Treasure Lots and Expanded Storage \"Storage Chest\" Sales Start"
+      },
+      {
+        "id": "839",
+        "cat": 2,
+        "docId": "info/detail/2/839",
+        "date": "2016/06/30",
+        "icon": "campaign",
+        "important": false,
+        "title": "[1,000,000 Gold Gift] Season 2 Limited Edition Early Purchase Campaign"
       },
       {
         "id": "912",
@@ -14146,6 +17107,24 @@
         "icon": "event",
         "important": false,
         "title": "[Update] \"Crucible of Monsters\" Obtain Zangief-Motif Head Armor and Collaboration BGM"
+      },
+      {
+        "id": "752",
+        "cat": 2,
+        "docId": "info/detail/2/752",
+        "date": "2016/04/14",
+        "icon": "event",
+        "important": false,
+        "title": "[Exchange Materials Added] All Extract Materials Appear in Blood Orb Exchange Special Week"
+      },
+      {
+        "id": "746",
+        "cat": 2,
+        "docId": "info/detail/2/746",
+        "date": "2016/04/07",
+        "icon": "event",
+        "important": false,
+        "title": "Area Master's Emergency Request! Acquire a Total of 4800 Blood Orbs Across 6 Areas"
       },
       {
         "id": "690",
@@ -14879,6 +17858,51 @@
         "title": "Notice Regarding February 20th Rakuten Edy Maintenance"
       },
       {
+        "id": "2583",
+        "cat": 3,
+        "docId": "info/detail/3/2583",
+        "date": "2019/02/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Schedule Changed] Notice of February 14 COG System Maintenance"
+      },
+      {
+        "id": "2581",
+        "cat": 3,
+        "docId": "info/detail/3/2581",
+        "date": "2019/02/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 19 \"NET CASH\" Maintenance"
+      },
+      {
+        "id": "2580",
+        "cat": 3,
+        "docId": "info/detail/3/2580",
+        "date": "2019/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 18 \"au Easy Payment\" Maintenance"
+      },
+      {
+        "id": "2579",
+        "cat": 3,
+        "docId": "info/detail/3/2579",
+        "date": "2019/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 18 \"WebMoney\" Maintenance"
+      },
+      {
+        "id": "2571",
+        "cat": 3,
+        "docId": "info/detail/3/2571",
+        "date": "2019/01/31",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 31 Update Contents"
+      },
+      {
         "id": "2565",
         "cat": 3,
         "docId": "info/detail/3/2565",
@@ -14906,6 +17930,96 @@
         "title": "Notice Regarding January 21st au Easy Payment System Maintenance"
       },
       {
+        "id": "2551",
+        "cat": 3,
+        "docId": "info/detail/3/2551",
+        "date": "2019/01/10",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 10 Update Contents"
+      },
+      {
+        "id": "2549",
+        "cat": 3,
+        "docId": "info/detail/3/2549",
+        "date": "2019/01/09",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 16 \"Rakuten Edy\" Maintenance"
+      },
+      {
+        "id": "2538",
+        "cat": 3,
+        "docId": "info/detail/3/2538",
+        "date": "2018/12/27",
+        "icon": "update",
+        "important": false,
+        "title": "Regarding Adjustments to the Extreme Mission \"Great Dragon Crystal Destruction Battle: Stolen Royal Palace\""
+      },
+      {
+        "id": "2534",
+        "cat": 3,
+        "docId": "info/detail/3/2534",
+        "date": "2018/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 15:00] Notice of Time Change for Thursday, January 10 Regular Maintenance"
+      },
+      {
+        "id": "2533",
+        "cat": 3,
+        "docId": "info/detail/3/2533",
+        "date": "2018/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Regarding the Skipping of Regular Maintenance on Thursday, January 3"
+      },
+      {
+        "id": "2528",
+        "cat": 3,
+        "docId": "info/detail/3/2528",
+        "date": "2018/12/20",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of December 20 Update Contents"
+      },
+      {
+        "id": "2521",
+        "cat": 3,
+        "docId": "info/detail/3/2521",
+        "date": "2018/12/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 14:30] Notice of Completion of Thursday, December 13 Regular Maintenance"
+      },
+      {
+        "id": "2520",
+        "cat": 3,
+        "docId": "info/detail/3/2520",
+        "date": "2018/12/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 14:30] Notice of Thursday, December 13 Regular Maintenance"
+      },
+      {
+        "id": "2519",
+        "cat": 3,
+        "docId": "info/detail/3/2519",
+        "date": "2018/12/13",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of December 13 Update Contents"
+      },
+      {
+        "id": "2515",
+        "cat": 3,
+        "docId": "info/detail/3/2515",
+        "date": "2018/12/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 19 \"Rakuten Edy\" Maintenance"
+      },
+      {
         "id": "2480",
         "cat": 3,
         "docId": "info/detail/3/2480",
@@ -14913,6 +18027,96 @@
         "icon": "update",
         "important": false,
         "title": "[Update] Notice Regarding Season 3.4 Update Information"
+      },
+      {
+        "id": "2499",
+        "cat": 3,
+        "docId": "info/detail/3/2499",
+        "date": "2018/12/03",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 10 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "2498",
+        "cat": 3,
+        "docId": "info/detail/3/2498",
+        "date": "2018/12/03",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 10 \"WebMoney\" Maintenance"
+      },
+      {
+        "id": "2487",
+        "cat": 3,
+        "docId": "info/detail/3/2487",
+        "date": "2018/11/29",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 6 Season 3.4 Update Maintenance"
+      },
+      {
+        "id": "2475",
+        "cat": 3,
+        "docId": "info/detail/3/2475",
+        "date": "2018/11/14",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of November 21 \"Rakuten Edy\" Maintenance"
+      },
+      {
+        "id": "2469",
+        "cat": 3,
+        "docId": "info/detail/3/2469",
+        "date": "2018/11/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of November 19 \"Credit Card Payment\" Maintenance"
+      },
+      {
+        "id": "2468",
+        "cat": 3,
+        "docId": "info/detail/3/2468",
+        "date": "2018/11/09",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[November 9, 11:00 - 11:55] Notice of Emergency Maintenance Completion"
+      },
+      {
+        "id": "2467",
+        "cat": 3,
+        "docId": "info/detail/3/2467",
+        "date": "2018/11/09",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Addendum] [November 9, 11:00 - 11:55] Notice of Emergency Maintenance"
+      },
+      {
+        "id": "2452",
+        "cat": 3,
+        "docId": "info/detail/3/2452",
+        "date": "2018/10/26",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of November 2 \"Credit Card Payment\" Maintenance"
+      },
+      {
+        "id": "2449",
+        "cat": 3,
+        "docId": "info/detail/3/2449",
+        "date": "2018/10/25",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of October 25 Update Contents"
+      },
+      {
+        "id": "2438",
+        "cat": 3,
+        "docId": "info/detail/3/2438",
+        "date": "2018/10/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Addendum] [October 12, 10:00 - 10:40] Notice of Temporary Maintenance"
       },
       {
         "id": "2436",
@@ -15014,6 +18218,69 @@
         "title": "Notice Regarding September 5th Partial Credit Card Payment Maintenance"
       },
       {
+        "id": "2116",
+        "cat": 3,
+        "docId": "info/detail/3/2116",
+        "date": "2018/04/17",
+        "icon": "update",
+        "important": false,
+        "title": "[Addendum] Notice of Season 3.2 Update Information"
+      },
+      {
+        "id": "2050",
+        "cat": 3,
+        "docId": "info/detail/3/2050",
+        "date": "2018/02/20",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of \"Credit Card Payment\" Maintenance on February 27, March 6, and March 9"
+      },
+      {
+        "id": "2030",
+        "cat": 3,
+        "docId": "info/detail/3/2030",
+        "date": "2018/02/06",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 13 \"NET CASH\" Maintenance"
+      },
+      {
+        "id": "2021",
+        "cat": 3,
+        "docId": "info/detail/3/2021",
+        "date": "2018/01/31",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 7 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "2001",
+        "cat": 3,
+        "docId": "info/detail/3/2001",
+        "date": "2018/01/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 23 COG System Maintenance"
+      },
+      {
+        "id": "1985",
+        "cat": 3,
+        "docId": "info/detail/3/1985",
+        "date": "2018/01/04",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 4 Update Contents"
+      },
+      {
+        "id": "1969",
+        "cat": 3,
+        "docId": "info/detail/3/1969",
+        "date": "2017/12/21",
+        "icon": "update",
+        "important": false,
+        "title": "[Addendum] Notice of December 21 Update Contents"
+      },
+      {
         "id": "1912",
         "cat": 3,
         "docId": "info/detail/3/1912",
@@ -15021,6 +18288,24 @@
         "icon": "update",
         "important": false,
         "title": "Notice Regarding Season 3.1 Update Information"
+      },
+      {
+        "id": "1936",
+        "cat": 3,
+        "docId": "info/detail/3/1936",
+        "date": "2017/12/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 20 \"Rakuten Edy\" Maintenance"
+      },
+      {
+        "id": "1925",
+        "cat": 3,
+        "docId": "info/detail/3/1925",
+        "date": "2017/12/07",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 14 Season 3.1 Update Maintenance"
       },
       {
         "id": "1859",
@@ -15059,6 +18344,15 @@
         "title": "Notice of Season 3.0 Update Information"
       },
       {
+        "id": "1692",
+        "cat": 3,
+        "docId": "info/detail/3/1692",
+        "date": "2017/08/15",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of August 22 Partial \"Credit Card Payment\" Maintenance"
+      },
+      {
         "id": "1420",
         "cat": 3,
         "docId": "info/detail/3/1420",
@@ -15068,6 +18362,159 @@
         "title": "[Addendum] Notice of Season 2.3 Update Information"
       },
       {
+        "id": "1392",
+        "cat": 3,
+        "docId": "info/detail/3/1392",
+        "date": "2017/02/16",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of February 16 Update Contents"
+      },
+      {
+        "id": "1377",
+        "cat": 3,
+        "docId": "info/detail/3/1377",
+        "date": "2017/02/15",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 22 \"Docomo Mobile Payment\" System Maintenance"
+      },
+      {
+        "id": "1353",
+        "cat": 3,
+        "docId": "info/detail/3/1353",
+        "date": "2017/02/14",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 14:30] Notice of February 14 COG System Maintenance"
+      },
+      {
+        "id": "1379",
+        "cat": 3,
+        "docId": "info/detail/3/1379",
+        "date": "2017/02/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of \"au Easy Payment\" System Maintenance on February 20, 21, and 23"
+      },
+      {
+        "id": "1376",
+        "cat": 3,
+        "docId": "info/detail/3/1376",
+        "date": "2017/02/13",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 20 \"CardNet\" Maintenance"
+      },
+      {
+        "id": "1381",
+        "cat": 3,
+        "docId": "info/detail/3/1381",
+        "date": "2017/02/10",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 16 PSN System Maintenance"
+      },
+      {
+        "id": "1374",
+        "cat": 3,
+        "docId": "info/detail/3/1374",
+        "date": "2017/02/09",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of February 9 Update Contents"
+      },
+      {
+        "id": "1362",
+        "cat": 3,
+        "docId": "info/detail/3/1362",
+        "date": "2017/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 15 \"Docomo Mobile Payment\" System Maintenance"
+      },
+      {
+        "id": "1359",
+        "cat": 3,
+        "docId": "info/detail/3/1359",
+        "date": "2017/02/08",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 15 \"Rakuten Edy\" Maintenance"
+      },
+      {
+        "id": "1357",
+        "cat": 3,
+        "docId": "info/detail/3/1357",
+        "date": "2017/02/02",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of February 2 Update Contents"
+      },
+      {
+        "id": "1333",
+        "cat": 3,
+        "docId": "info/detail/3/1333",
+        "date": "2017/02/01",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 8 \"CAP Prepaid Card\" Maintenance"
+      },
+      {
+        "id": "1352",
+        "cat": 3,
+        "docId": "info/detail/3/1352",
+        "date": "2017/01/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of February 1 PSN System Maintenance"
+      },
+      {
+        "id": "1331",
+        "cat": 3,
+        "docId": "info/detail/3/1331",
+        "date": "2017/01/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 23 \"CardNet\" Maintenance"
+      },
+      {
+        "id": "1328",
+        "cat": 3,
+        "docId": "info/detail/3/1328",
+        "date": "2017/01/12",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of January 12 Update Contents"
+      },
+      {
+        "id": "1321",
+        "cat": 3,
+        "docId": "info/detail/3/1321",
+        "date": "2017/01/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of \"WebMoney\" Maintenance on January 19 and February 23"
+      },
+      {
+        "id": "1320",
+        "cat": 3,
+        "docId": "info/detail/3/1320",
+        "date": "2017/01/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 19 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "1316",
+        "cat": 3,
+        "docId": "info/detail/3/1316",
+        "date": "2017/01/11",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of January 18 \"Rakuten Edy\" Maintenance"
+      },
+      {
         "id": "1260",
         "cat": 3,
         "docId": "info/detail/3/1260",
@@ -15075,6 +18522,105 @@
         "icon": "update",
         "important": false,
         "title": "[Addendum] Notice of Season 2.2 Update Information"
+      },
+      {
+        "id": "1313",
+        "cat": 3,
+        "docId": "info/detail/3/1313",
+        "date": "2016/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 27, 15:00 - 16:00] Notice of Emergency Maintenance Completion"
+      },
+      {
+        "id": "1312",
+        "cat": 3,
+        "docId": "info/detail/3/1312",
+        "date": "2016/12/27",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 27, 15:00 - 16:00] Notice of Emergency Maintenance"
+      },
+      {
+        "id": "1308",
+        "cat": 3,
+        "docId": "info/detail/3/1308",
+        "date": "2016/12/26",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 27 \"Docomo Mobile Payment\" Emergency Maintenance"
+      },
+      {
+        "id": "1298",
+        "cat": 3,
+        "docId": "info/detail/3/1298",
+        "date": "2016/12/22",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 22 \"Docomo Mobile Payment\" Emergency Maintenance"
+      },
+      {
+        "id": "1290",
+        "cat": 3,
+        "docId": "info/detail/3/1290",
+        "date": "2016/12/22",
+        "icon": "update",
+        "important": false,
+        "title": "Notice of December 22 Update Contents"
+      },
+      {
+        "id": "1276",
+        "cat": 3,
+        "docId": "info/detail/3/1276",
+        "date": "2016/12/22",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Regarding Year-End and New Year Regular Maintenance"
+      },
+      {
+        "id": "1281",
+        "cat": 3,
+        "docId": "info/detail/3/1281",
+        "date": "2016/12/19",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of Partial \"Credit Card Payment\" Maintenance on December 20 and 22"
+      },
+      {
+        "id": "1280",
+        "cat": 3,
+        "docId": "info/detail/3/1280",
+        "date": "2016/12/17",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 17, 4:30 - 6:00] Notice of Emergency Maintenance Completion"
+      },
+      {
+        "id": "1278",
+        "cat": 3,
+        "docId": "info/detail/3/1278",
+        "date": "2016/12/17",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[December 17, 4:30 - 6:00] Notice of Emergency Maintenance"
+      },
+      {
+        "id": "1277",
+        "cat": 3,
+        "docId": "info/detail/3/1277",
+        "date": "2016/12/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of December 19 PSN System Maintenance"
+      },
+      {
+        "id": "1257",
+        "cat": 3,
+        "docId": "info/detail/3/1257",
+        "date": "2016/12/15",
+        "icon": "maintenance",
+        "important": false,
+        "title": "[Extended Until 18:00] December 15 Season 2.2 Update Maintenance"
       },
       {
         "id": "1101",
@@ -15529,6 +19075,24 @@
         "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
       },
       {
+        "id": "2283",
+        "cat": 4,
+        "docId": "info/detail/4/2283",
+        "date": "2018/07/11",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "2242",
+        "cat": 4,
+        "docId": "info/detail/4/2242",
+        "date": "2018/06/15",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding the End of In-Game CAP Charging via \"Docomo Payment\""
+      },
+      {
         "id": "2229",
         "cat": 4,
         "docId": "info/detail/4/2229",
@@ -15536,6 +19100,42 @@
         "icon": "etc",
         "important": false,
         "title": "AP Kitamura Plays War Missions! \"AP Kitamura's DDON Now!\""
+      },
+      {
+        "id": "2240",
+        "cat": 4,
+        "docId": "info/detail/4/2240",
+        "date": "2018/06/13",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "2227",
+        "cat": 4,
+        "docId": "info/detail/4/2227",
+        "date": "2018/06/11",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      },
+      {
+        "id": "2200",
+        "cat": 4,
+        "docId": "info/detail/4/2200",
+        "date": "2018/05/17",
+        "icon": "etc",
+        "important": false,
+        "title": "AP Kitamura Plays an Area Mission! \"AP Kitamura's DDON Now!\""
+      },
+      {
+        "id": "2162",
+        "cat": 4,
+        "docId": "info/detail/4/2162",
+        "date": "2018/05/10",
+        "icon": "etc",
+        "important": false,
+        "title": "[DDON Raji Friday] DDON After Golden Week!"
       },
       {
         "id": "2191",
@@ -15725,6 +19325,24 @@
         "icon": "etc",
         "important": false,
         "title": "[Official Blog] \"Novice Arisen Takashi's DDON Life! TGS 2016 Report Edition\" Released"
+      },
+      {
+        "id": "945",
+        "cat": 4,
+        "docId": "info/detail/4/945",
+        "date": "2016/07/07",
+        "icon": "etc",
+        "important": false,
+        "title": "Includes an Exclusive Warrior Weapon! HORI Co., Ltd. \"DDON\" Recommended Gamepad"
+      },
+      {
+        "id": "648",
+        "cat": 4,
+        "docId": "info/detail/4/648",
+        "date": "2016/02/18",
+        "icon": "etc",
+        "important": false,
+        "title": "[February 27, 21:00] DDON TV! Guests: Hiroshi Kamiya and Tomoko Kaneda"
       },
       {
         "id": "451",

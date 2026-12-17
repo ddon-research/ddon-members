@@ -102,7 +102,7 @@ export default function DocItemLayout({ children }) {
     const bugBox = root.querySelector('[data-interactive="bug"]');
     if (bugBox) {
       const sel = bugBox.querySelector('#cate_sel');
-      const tabLinks = [...bugBox.querySelectorAll('#bugTab a, #bugTab .missing-link')];
+      const tabLinks = [...bugBox.querySelectorAll('#bugTab .missing-link')];
       const countEl = bugBox.querySelector('#catText');
       const resEl = bugBox.querySelector('#res');
       const panels = [...bugBox.querySelectorAll('._parts_ui_bugPanel')];
