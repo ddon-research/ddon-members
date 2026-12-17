@@ -13752,6 +13752,23 @@
       }
     ]
   },
+  "info/detail/2/2124": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Events & Campaigns",
+        "id": "info/list/2"
+      },
+      {
+        "label": "[Lawson Exclusive] \"CAP Prepaid Spring Major Update Campaign\""
+      }
+    ]
+  },
   "info/detail/2/2128": {
     "sectionLabel": "Information (Announcements)",
     "titleClass": "title_infomation",
@@ -18359,6 +18376,142 @@
       }
     ]
   },
+  "info/detail/0/122": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Bonus Weapons Added] Play \"DDON\" Comfortably on a Recommended PC"
+      }
+    ]
+  },
+  "info/detail/0/196": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Dragon's Dogma Online Strategy Wiki Now Open"
+      }
+    ]
+  },
+  "info/detail/0/197": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Extended Until September 24] Regarding the Extension of Active Duration for Select Option Services"
+      }
+    ]
+  },
+  "info/detail/0/229": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "DDON TV Commercial Released! Experience Monster-Sized Immersion"
+      }
+    ]
+  },
+  "info/detail/0/240": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Collect Area Points to Obtain Powerful Weapons"
+      }
+    ]
+  },
+  "info/detail/0/246": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice Regarding Enhancing the \"Bellwether Robe\""
+      }
+    ]
+  },
+  "info/detail/0/256": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Update] Over 100,000 Concurrent Players! Presenting 5,000 Rift Crystals in Celebration"
+      }
+    ]
+  },
+  "info/detail/0/262": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Important Reminders When Playing \"DDON\""
+      }
+    ]
+  },
   "info/detail/0/292": {
     "sectionLabel": "Information (Announcements)",
     "titleClass": "title_infomation",
@@ -18373,6 +18526,23 @@
       },
       {
         "label": "A Must-See! Useful Gameplay Information"
+      }
+    ]
+  },
+  "info/detail/0/422": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Aim for This in Season 1.1] Roadmap Revealed for Becoming a Stronger Arisen"
       }
     ]
   },
@@ -18393,6 +18563,312 @@
       }
     ]
   },
+  "info/detail/0/1266": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[New Items] New Treasures Lots, \"Board Quest Bulk Clear,\" and More Now on Sale"
+      }
+    ]
+  },
+  "info/detail/0/1268": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Obtain \"Excavated Weapons\" Equivalent to LV75 ★4 via the \"Pawn Expedition Corps\""
+      }
+    ]
+  },
+  "info/detail/0/1269": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Silver Ticket Exclusive: Crimson Lotus Guard Sword] Obtain Powerful Weapons with Silver Tickets"
+      }
+    ]
+  },
+  "info/detail/0/1322": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Join & Craft Weapons for Rewards] Extreme Mission \"Wrath of the Earth\" Campaign"
+      }
+    ]
+  },
+  "info/detail/0/1326": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Until January 26] Guaranteed Set of 3! \"Attribute & Modified Crest Lot\" Now on Sale"
+      }
+    ]
+  },
+  "info/detail/0/1395": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Official Net Cafe] \"Marquis Set\" Granting 11 Weapons & 5 Armor Pieces Now on Sale"
+      }
+    ]
+  },
+  "info/detail/0/1447": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of March 17 Update to the \"Bug Response Status\" Page"
+      }
+    ]
+  },
+  "info/detail/0/1501": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of April 27 \"au Easy Payment\" Maintenance"
+      }
+    ]
+  },
+  "info/detail/0/1509": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of April 25 PSN System Maintenance"
+      }
+    ]
+  },
+  "info/detail/0/1533": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Episodes & GM Now Live!] Season 2 Final Update Information"
+      }
+    ]
+  },
+  "info/detail/0/1554": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of May 18 Update to the \"Bug Response Status\" Page"
+      }
+    ]
+  },
+  "info/detail/0/1595": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of June 15 Update to the \"Bug Response Status\" Page"
+      }
+    ]
+  },
+  "info/detail/0/1771": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of September 19, 21, and 28 Maintenance for Select \"Credit Card Payment\" Services"
+      }
+    ]
+  },
+  "info/detail/0/1782": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      }
+    ]
+  },
+  "info/detail/0/1783": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      }
+    ]
+  },
+  "info/detail/0/1879": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Volume 2 Released] \"Dragon's Dogma Revives\" Comes with Luxury Bonuses!"
+      }
+    ]
+  },
+  "info/detail/0/2035": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      }
+    ]
+  },
+  "info/detail/0/2079": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of March 19 \"WebMoney\" Maintenance"
+      }
+    ]
+  },
   "info/detail/0/2125": {
     "sectionLabel": "Information (Announcements)",
     "titleClass": "title_infomation",
@@ -18407,6 +18883,108 @@
       },
       {
         "label": "[Finally Implemented] Mandragora Design Contest Grand Prize Winners"
+      }
+    ]
+  },
+  "info/detail/0/2148": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of April 23 \"WebMoney\" Maintenance"
+      }
+    ]
+  },
+  "info/detail/0/2149": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of April 23 \"au Easy Payment\" System Maintenance"
+      }
+    ]
+  },
+  "info/detail/0/2280": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of July 18 \"Rakuten Edy\" Maintenance"
+      }
+    ]
+  },
+  "info/detail/0/2281": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Notice of July 18 \"au Easy Payment\" System Maintenance"
+      }
+    ]
+  },
+  "info/detail/0/2496": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Get Limited Merchandise] Internet Cafe \"DiCE\" Collaboration Campaign"
+      }
+    ]
+  },
+  "info/detail/0/2501": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[AP Kitamura's DDON Now!] Net Cafe DiCE Collaboration Edition"
       }
     ]
   },

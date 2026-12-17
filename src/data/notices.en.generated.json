@@ -2399,6 +2399,15 @@
         "title": "[Get Golden Gemstones in Season 3.4 Update Commemorative \"Reward Mission\"]"
       },
       {
+        "id": "2501",
+        "cat": 0,
+        "docId": "info/detail/0/2501",
+        "date": "2018/12/06",
+        "icon": "event",
+        "important": false,
+        "title": "[AP Kitamura's DDON Now!] Net Cafe DiCE Collaboration Edition"
+      },
+      {
         "id": "2500",
         "cat": 2,
         "docId": "info/detail/2/2500",
@@ -2415,6 +2424,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Limited Time] Season 3.4 Update Commemorative \"Become LV.90 Right Now\" Campaign"
+      },
+      {
+        "id": "2496",
+        "cat": 0,
+        "docId": "info/detail/0/2496",
+        "date": "2018/12/06",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get Limited Merchandise] Internet Cafe \"DiCE\" Collaboration Campaign"
       },
       {
         "id": "2495",
@@ -3785,6 +3803,24 @@
         "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
       },
       {
+        "id": "2281",
+        "cat": 0,
+        "docId": "info/detail/0/2281",
+        "date": "2018/07/11",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of July 18 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "2280",
+        "cat": 0,
+        "docId": "info/detail/0/2280",
+        "date": "2018/07/11",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of July 18 \"Rakuten Edy\" Maintenance"
+      },
+      {
         "id": "2271",
         "cat": 2,
         "docId": "info/detail/2/2271",
@@ -4307,6 +4343,24 @@
         "title": "[Addendum] Notice of Season 3.2 Update Information"
       },
       {
+        "id": "2149",
+        "cat": 0,
+        "docId": "info/detail/0/2149",
+        "date": "2018/04/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 23 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "2148",
+        "cat": 0,
+        "docId": "info/detail/0/2148",
+        "date": "2018/04/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 23 \"WebMoney\" Maintenance"
+      },
+      {
         "id": "2132",
         "cat": 2,
         "docId": "info/detail/2/2132",
@@ -4368,6 +4422,15 @@
         "icon": "event",
         "important": false,
         "title": "[Finally Implemented] Mandragora Design Contest Grand Prize Winners"
+      },
+      {
+        "id": "2124",
+        "cat": 2,
+        "docId": "info/detail/2/2124",
+        "date": "2018/04/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Lawson Exclusive] \"CAP Prepaid Spring Major Update Campaign\""
       },
       {
         "id": "2123",
@@ -4539,6 +4602,15 @@
         "icon": "etc",
         "important": false,
         "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      },
+      {
+        "id": "2079",
+        "cat": 0,
+        "docId": "info/detail/0/2079",
+        "date": "2018/03/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of March 19 \"WebMoney\" Maintenance"
       },
       {
         "id": "2075",
@@ -4764,6 +4836,15 @@
         "icon": "etc",
         "important": false,
         "title": "Featuring Voice Actress Rie Tanaka! [DDON Mini Radio] \"DDON Raji Friday\""
+      },
+      {
+        "id": "2035",
+        "cat": 0,
+        "docId": "info/detail/0/2035",
+        "date": "2018/02/07",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
       },
       {
         "id": "2030",
@@ -5405,6 +5486,15 @@
         "title": "Board Quest Reward Boost Event Held for Eligible Areas"
       },
       {
+        "id": "1879",
+        "cat": 0,
+        "docId": "info/detail/0/1879",
+        "date": "2017/11/09",
+        "icon": "etc",
+        "important": false,
+        "title": "[Volume 2 Released] \"Dragon's Dogma Revives\" Comes with Luxury Bonuses!"
+      },
+      {
         "id": "1867",
         "cat": 2,
         "docId": "info/detail/2/1867",
@@ -5916,6 +6006,33 @@
         "icon": "event",
         "important": false,
         "title": "[Period 2] \"Conquer Monster Caution Spots!\" Earn up to 378,000 Experience points every week"
+      },
+      {
+        "id": "1783",
+        "cat": 0,
+        "docId": "info/detail/0/1783",
+        "date": "2017/09/13",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "1782",
+        "cat": 0,
+        "docId": "info/detail/0/1782",
+        "date": "2017/09/13",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      },
+      {
+        "id": "1771",
+        "cat": 0,
+        "docId": "info/detail/0/1771",
+        "date": "2017/09/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of September 19, 21, and 28 Maintenance for Select \"Credit Card Payment\" Services"
       },
       {
         "id": "1756",
@@ -6512,6 +6629,15 @@
         "title": "[Addendum] Extreme Missions \"Dark Resurgence\" and \"Descending Darkness: Limit Zone\" Unlocked"
       },
       {
+        "id": "1595",
+        "cat": 0,
+        "docId": "info/detail/0/1595",
+        "date": "2017/06/15",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of June 15 Update to the \"Bug Response Status\" Page"
+      },
+      {
         "id": "1575",
         "cat": 2,
         "docId": "info/detail/2/1575",
@@ -6647,6 +6773,15 @@
         "title": "[Ending Soon] [Free Once Daily] All-Out Crest Lot"
       },
       {
+        "id": "1554",
+        "cat": 0,
+        "docId": "info/detail/0/1554",
+        "date": "2017/05/18",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of May 18 Update to the \"Bug Response Status\" Page"
+      },
+      {
         "id": "1552",
         "cat": 2,
         "docId": "info/detail/2/1552",
@@ -6690,6 +6825,15 @@
         "icon": "event",
         "important": false,
         "title": "[Until May 15] New Grand Mission \"Awakened Dragon\" held"
+      },
+      {
+        "id": "1533",
+        "cat": 0,
+        "docId": "info/detail/0/1533",
+        "date": "2017/05/11",
+        "icon": "update",
+        "important": false,
+        "title": "[Episodes & GM Now Live!] Season 2 Final Update Information"
       },
       {
         "id": "1542",
@@ -6809,6 +6953,15 @@
         "title": "[4,386 RTs Reached] \"Monster Hunter Collaboration\" Retweet Campaign"
       },
       {
+        "id": "1509",
+        "cat": 0,
+        "docId": "info/detail/0/1509",
+        "date": "2017/04/21",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 25 PSN System Maintenance"
+      },
+      {
         "id": "1504",
         "cat": 2,
         "docId": "info/detail/2/1504",
@@ -6825,6 +6978,15 @@
         "icon": "event",
         "important": false,
         "title": "\"Area Master's Urgent Request\" Earn Sigils and Unidentified Equipment [King]"
+      },
+      {
+        "id": "1501",
+        "cat": 0,
+        "docId": "info/detail/0/1501",
+        "date": "2017/04/20",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 27 \"au Easy Payment\" Maintenance"
       },
       {
         "id": "1499",
@@ -7088,6 +7250,15 @@
         "title": "[Addendum] Season 2.3 Update Commemoration! \"Stamp Bonus\" Reward Amount Tripled"
       },
       {
+        "id": "1447",
+        "cat": 0,
+        "docId": "info/detail/0/1447",
+        "date": "2017/03/17",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of March 17 Update to the \"Bug Response Status\" Page"
+      },
+      {
         "id": "1439",
         "cat": 2,
         "docId": "info/detail/2/1439",
@@ -7293,6 +7464,15 @@
         "icon": "event",
         "important": false,
         "title": "[Until February 27] [End of Month is GM Week] All Grand Missions Available"
+      },
+      {
+        "id": "1395",
+        "cat": 0,
+        "docId": "info/detail/0/1395",
+        "date": "2017/02/17",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Official Net Cafe] \"Marquis Set\" Granting 11 Weapons & 5 Armor Pieces Now on Sale"
       },
       {
         "id": "1394",
@@ -7790,6 +7970,15 @@
         "title": "Notice of January 12 Update Contents"
       },
       {
+        "id": "1326",
+        "cat": 0,
+        "docId": "info/detail/0/1326",
+        "date": "2017/01/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until January 26] Guaranteed Set of 3! \"Attribute & Modified Crest Lot\" Now on Sale"
+      },
+      {
         "id": "1323",
         "cat": 2,
         "docId": "info/detail/2/1323",
@@ -7797,6 +7986,15 @@
         "icon": "event",
         "important": false,
         "title": "[Until January 16] Grand Missions Held This Week"
+      },
+      {
+        "id": "1322",
+        "cat": 0,
+        "docId": "info/detail/0/1322",
+        "date": "2017/01/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Join & Craft Weapons for Rewards] Extreme Mission \"Wrath of the Earth\" Campaign"
       },
       {
         "id": "1321",
@@ -8166,6 +8364,33 @@
         "icon": "campaign",
         "important": false,
         "title": "[Clan Hall Implementation Commemoration] Clan Growth & New Arisen Clan Recruitment Campaign"
+      },
+      {
+        "id": "1269",
+        "cat": 0,
+        "docId": "info/detail/0/1269",
+        "date": "2016/12/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Silver Ticket Exclusive: Crimson Lotus Guard Sword] Obtain Powerful Weapons with Silver Tickets"
+      },
+      {
+        "id": "1268",
+        "cat": 0,
+        "docId": "info/detail/0/1268",
+        "date": "2016/12/15",
+        "icon": "event",
+        "important": false,
+        "title": "Obtain \"Excavated Weapons\" Equivalent to LV75 ★4 via the \"Pawn Expedition Corps\""
+      },
+      {
+        "id": "1266",
+        "cat": 0,
+        "docId": "info/detail/0/1266",
+        "date": "2016/12/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[New Items] New Treasures Lots, \"Board Quest Bulk Clear,\" and More Now on Sale"
       },
       {
         "id": "1257",
@@ -9104,6 +9329,15 @@
         "title": "\"New Arisen Support Campaign\" Where You Can Get 300 Silver Tickets and More"
       },
       {
+        "id": "122",
+        "cat": 0,
+        "docId": "info/detail/0/122",
+        "date": "2016/03/10",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Bonus Weapons Added] Play \"DDON\" Comfortably on a Recommended PC"
+      },
+      {
         "id": "673",
         "cat": 1,
         "docId": "info/detail/1/673",
@@ -9329,6 +9563,15 @@
         "title": "First-Time Clear Selection Rewards Renewed! Recommended World Quests This Week"
       },
       {
+        "id": "422",
+        "cat": 0,
+        "docId": "info/detail/0/422",
+        "date": "2015/11/12",
+        "icon": "notice",
+        "important": true,
+        "title": "[Aim for This in Season 1.1] Roadmap Revealed for Becoming a Stronger Arisen"
+      },
+      {
         "id": "420",
         "cat": 1,
         "docId": "info/detail/1/420",
@@ -9428,6 +9671,15 @@
         "title": "A Must-See! Useful Gameplay Information"
       },
       {
+        "id": "197",
+        "cat": 0,
+        "docId": "info/detail/0/197",
+        "date": "2015/09/17",
+        "icon": "notice",
+        "important": false,
+        "title": "[Extended Until September 24] Regarding the Extension of Active Duration for Select Option Services"
+      },
+      {
         "id": "205",
         "cat": 2,
         "docId": "info/detail/2/205",
@@ -9464,6 +9716,24 @@
         "title": "[From September 9 at 16:00] Notice of Defense of Fort Gritten Test Run"
       },
       {
+        "id": "262",
+        "cat": 0,
+        "docId": "info/detail/0/262",
+        "date": "2015/09/08",
+        "icon": "notice",
+        "important": false,
+        "title": "Important Reminders When Playing \"DDON\""
+      },
+      {
+        "id": "256",
+        "cat": 0,
+        "docId": "info/detail/0/256",
+        "date": "2015/09/08",
+        "icon": "notice",
+        "important": false,
+        "title": "[Update] Over 100,000 Concurrent Players! Presenting 5,000 Rift Crystals in Celebration"
+      },
+      {
         "id": "254",
         "cat": 2,
         "docId": "info/detail/2/254",
@@ -9473,6 +9743,24 @@
         "title": "Regarding the Future Schedule of \"Defense of Fort Gritten\""
       },
       {
+        "id": "246",
+        "cat": 0,
+        "docId": "info/detail/0/246",
+        "date": "2015/09/05",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice Regarding Enhancing the \"Bellwether Robe\""
+      },
+      {
+        "id": "240",
+        "cat": 0,
+        "docId": "info/detail/0/240",
+        "date": "2015/09/04",
+        "icon": "notice",
+        "important": false,
+        "title": "Collect Area Points to Obtain Powerful Weapons"
+      },
+      {
         "id": "236",
         "cat": 2,
         "docId": "info/detail/2/236",
@@ -9480,6 +9768,15 @@
         "icon": "event",
         "important": false,
         "title": "[From September 6 at 10:00] Defense of Fort Gritten! Repel Enemies and Earn Gold"
+      },
+      {
+        "id": "229",
+        "cat": 0,
+        "docId": "info/detail/0/229",
+        "date": "2015/09/04",
+        "icon": "etc",
+        "important": false,
+        "title": "DDON TV Commercial Released! Experience Monster-Sized Immersion"
       },
       {
         "id": "233",
@@ -9543,6 +9840,15 @@
         "icon": "campaign",
         "important": false,
         "title": "Try Out the Adventure Passport for 3 Days!"
+      },
+      {
+        "id": "196",
+        "cat": 0,
+        "docId": "info/detail/0/196",
+        "date": "2015/08/27",
+        "icon": "etc",
+        "important": false,
+        "title": "Dragon's Dogma Online Strategy Wiki Now Open"
       },
       {
         "id": "179",
@@ -10384,6 +10690,24 @@
         "title": "Introducing New Custom Skills Added on Thursday, July 6"
       },
       {
+        "id": "1595",
+        "cat": 0,
+        "docId": "info/detail/0/1595",
+        "date": "2017/06/15",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of June 15 Update to the \"Bug Response Status\" Page"
+      },
+      {
+        "id": "1554",
+        "cat": 0,
+        "docId": "info/detail/0/1554",
+        "date": "2017/05/18",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of May 18 Update to the \"Bug Response Status\" Page"
+      },
+      {
         "id": "1518",
         "cat": 1,
         "docId": "info/detail/1/1518",
@@ -10409,6 +10733,15 @@
         "icon": "notice",
         "important": false,
         "title": "[Distribution Ends May 10] Notice of End of Distribution for Certain Cap Trophy Rewards"
+      },
+      {
+        "id": "1447",
+        "cat": 0,
+        "docId": "info/detail/0/1447",
+        "date": "2017/03/17",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice of March 17 Update to the \"Bug Response Status\" Page"
       },
       {
         "id": "1428",
@@ -10753,6 +11086,15 @@
         "title": "\"DDON Development & Operations Report (2015/11/27 Issue)\" Published!"
       },
       {
+        "id": "422",
+        "cat": 0,
+        "docId": "info/detail/0/422",
+        "date": "2015/11/12",
+        "icon": "notice",
+        "important": true,
+        "title": "[Aim for This in Season 1.1] Roadmap Revealed for Becoming a Stronger Arisen"
+      },
+      {
         "id": "420",
         "cat": 1,
         "docId": "info/detail/1/420",
@@ -10789,6 +11131,15 @@
         "title": "A Must-See! Useful Gameplay Information"
       },
       {
+        "id": "197",
+        "cat": 0,
+        "docId": "info/detail/0/197",
+        "date": "2015/09/17",
+        "icon": "notice",
+        "important": false,
+        "title": "[Extended Until September 24] Regarding the Extension of Active Duration for Select Option Services"
+      },
+      {
         "id": "266",
         "cat": 1,
         "docId": "info/detail/1/266",
@@ -10796,6 +11147,42 @@
         "icon": "notice",
         "important": false,
         "title": "Regarding Specifications such as Experience Points Scaling and World Quest Distribution"
+      },
+      {
+        "id": "262",
+        "cat": 0,
+        "docId": "info/detail/0/262",
+        "date": "2015/09/08",
+        "icon": "notice",
+        "important": false,
+        "title": "Important Reminders When Playing \"DDON\""
+      },
+      {
+        "id": "256",
+        "cat": 0,
+        "docId": "info/detail/0/256",
+        "date": "2015/09/08",
+        "icon": "notice",
+        "important": false,
+        "title": "[Update] Over 100,000 Concurrent Players! Presenting 5,000 Rift Crystals in Celebration"
+      },
+      {
+        "id": "246",
+        "cat": 0,
+        "docId": "info/detail/0/246",
+        "date": "2015/09/05",
+        "icon": "demand",
+        "important": false,
+        "title": "Notice Regarding Enhancing the \"Bellwether Robe\""
+      },
+      {
+        "id": "240",
+        "cat": 0,
+        "docId": "info/detail/0/240",
+        "date": "2015/09/04",
+        "icon": "notice",
+        "important": false,
+        "title": "Collect Area Points to Obtain Powerful Weapons"
       },
       {
         "id": "233",
@@ -12177,6 +12564,15 @@
         "title": "[Get Golden Gemstones in Season 3.4 Update Commemorative \"Reward Mission\"]"
       },
       {
+        "id": "2501",
+        "cat": 0,
+        "docId": "info/detail/0/2501",
+        "date": "2018/12/06",
+        "icon": "event",
+        "important": false,
+        "title": "[AP Kitamura's DDON Now!] Net Cafe DiCE Collaboration Edition"
+      },
+      {
         "id": "2500",
         "cat": 2,
         "docId": "info/detail/2/2500",
@@ -12193,6 +12589,15 @@
         "icon": "campaign",
         "important": false,
         "title": "[Limited Time] Season 3.4 Update Commemorative \"Become LV.90 Right Now\" Campaign"
+      },
+      {
+        "id": "2496",
+        "cat": 0,
+        "docId": "info/detail/0/2496",
+        "date": "2018/12/06",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Get Limited Merchandise] Internet Cafe \"DiCE\" Collaboration Campaign"
       },
       {
         "id": "2495",
@@ -13507,6 +13912,15 @@
         "icon": "event",
         "important": false,
         "title": "[Finally Implemented] Mandragora Design Contest Grand Prize Winners"
+      },
+      {
+        "id": "2124",
+        "cat": 2,
+        "docId": "info/detail/2/2124",
+        "date": "2018/04/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Lawson Exclusive] \"CAP Prepaid Spring Major Update Campaign\""
       },
       {
         "id": "2123",
@@ -16020,6 +16434,15 @@
         "title": "[Until February 27] [End of Month is GM Week] All Grand Missions Available"
       },
       {
+        "id": "1395",
+        "cat": 0,
+        "docId": "info/detail/0/1395",
+        "date": "2017/02/17",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Official Net Cafe] \"Marquis Set\" Granting 11 Weapons & 5 Armor Pieces Now on Sale"
+      },
+      {
         "id": "1385",
         "cat": 2,
         "docId": "info/detail/2/1385",
@@ -16227,6 +16650,15 @@
         "title": "[Addendum] Treasure Lot \"Fierce Flame Reminiscence\" Features IR55 Equipment with LV75-Equivalent Stats"
       },
       {
+        "id": "1326",
+        "cat": 0,
+        "docId": "info/detail/0/1326",
+        "date": "2017/01/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Until January 26] Guaranteed Set of 3! \"Attribute & Modified Crest Lot\" Now on Sale"
+      },
+      {
         "id": "1323",
         "cat": 2,
         "docId": "info/detail/2/1323",
@@ -16234,6 +16666,15 @@
         "icon": "event",
         "important": false,
         "title": "[Until January 16] Grand Missions Held This Week"
+      },
+      {
+        "id": "1322",
+        "cat": 0,
+        "docId": "info/detail/0/1322",
+        "date": "2017/01/12",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Join & Craft Weapons for Rewards] Extreme Mission \"Wrath of the Earth\" Campaign"
       },
       {
         "id": "1302",
@@ -16378,6 +16819,33 @@
         "icon": "campaign",
         "important": false,
         "title": "[Clan Hall Implementation Commemoration] Clan Growth & New Arisen Clan Recruitment Campaign"
+      },
+      {
+        "id": "1269",
+        "cat": 0,
+        "docId": "info/detail/0/1269",
+        "date": "2016/12/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Silver Ticket Exclusive: Crimson Lotus Guard Sword] Obtain Powerful Weapons with Silver Tickets"
+      },
+      {
+        "id": "1268",
+        "cat": 0,
+        "docId": "info/detail/0/1268",
+        "date": "2016/12/15",
+        "icon": "event",
+        "important": false,
+        "title": "Obtain \"Excavated Weapons\" Equivalent to LV75 ★4 via the \"Pawn Expedition Corps\""
+      },
+      {
+        "id": "1266",
+        "cat": 0,
+        "docId": "info/detail/0/1266",
+        "date": "2016/12/15",
+        "icon": "campaign",
+        "important": false,
+        "title": "[New Items] New Treasures Lots, \"Board Quest Bulk Clear,\" and More Now on Sale"
       },
       {
         "id": "1231",
@@ -17197,6 +17665,15 @@
         "icon": "campaign",
         "important": false,
         "title": "\"New Arisen Support Campaign\" Where You Can Get 300 Silver Tickets and More"
+      },
+      {
+        "id": "122",
+        "cat": 0,
+        "docId": "info/detail/0/122",
+        "date": "2016/03/10",
+        "icon": "campaign",
+        "important": false,
+        "title": "[Bonus Weapons Added] Play \"DDON\" Comfortably on a Recommended PC"
       },
       {
         "id": "663",
@@ -18218,6 +18695,24 @@
         "title": "Notice Regarding September 5th Partial Credit Card Payment Maintenance"
       },
       {
+        "id": "2281",
+        "cat": 0,
+        "docId": "info/detail/0/2281",
+        "date": "2018/07/11",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of July 18 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "2280",
+        "cat": 0,
+        "docId": "info/detail/0/2280",
+        "date": "2018/07/11",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of July 18 \"Rakuten Edy\" Maintenance"
+      },
+      {
         "id": "2116",
         "cat": 3,
         "docId": "info/detail/3/2116",
@@ -18225,6 +18720,33 @@
         "icon": "update",
         "important": false,
         "title": "[Addendum] Notice of Season 3.2 Update Information"
+      },
+      {
+        "id": "2149",
+        "cat": 0,
+        "docId": "info/detail/0/2149",
+        "date": "2018/04/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 23 \"au Easy Payment\" System Maintenance"
+      },
+      {
+        "id": "2148",
+        "cat": 0,
+        "docId": "info/detail/0/2148",
+        "date": "2018/04/16",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 23 \"WebMoney\" Maintenance"
+      },
+      {
+        "id": "2079",
+        "cat": 0,
+        "docId": "info/detail/0/2079",
+        "date": "2018/03/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of March 19 \"WebMoney\" Maintenance"
       },
       {
         "id": "2050",
@@ -18335,6 +18857,15 @@
         "title": "[Addendum] [October 20 12:15 - 16:15] Notice of Emergency Maintenance"
       },
       {
+        "id": "1771",
+        "cat": 0,
+        "docId": "info/detail/0/1771",
+        "date": "2017/09/12",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of September 19, 21, and 28 Maintenance for Select \"Credit Card Payment\" Services"
+      },
+      {
         "id": "1687",
         "cat": 3,
         "docId": "info/detail/3/1687",
@@ -18351,6 +18882,33 @@
         "icon": "maintenance",
         "important": false,
         "title": "Notice of August 22 Partial \"Credit Card Payment\" Maintenance"
+      },
+      {
+        "id": "1533",
+        "cat": 0,
+        "docId": "info/detail/0/1533",
+        "date": "2017/05/11",
+        "icon": "update",
+        "important": false,
+        "title": "[Episodes & GM Now Live!] Season 2 Final Update Information"
+      },
+      {
+        "id": "1509",
+        "cat": 0,
+        "docId": "info/detail/0/1509",
+        "date": "2017/04/21",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 25 PSN System Maintenance"
+      },
+      {
+        "id": "1501",
+        "cat": 0,
+        "docId": "info/detail/0/1501",
+        "date": "2017/04/20",
+        "icon": "maintenance",
+        "important": false,
+        "title": "Notice of April 27 \"au Easy Payment\" Maintenance"
       },
       {
         "id": "1420",
@@ -19183,6 +19741,24 @@
         "title": "Featuring Voice Actress Rie Tanaka! [DDON Mini Radio] \"DDON Raji Friday\""
       },
       {
+        "id": "2035",
+        "cat": 0,
+        "docId": "info/detail/0/2035",
+        "date": "2018/02/07",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
+      },
+      {
+        "id": "1879",
+        "cat": 0,
+        "docId": "info/detail/0/1879",
+        "date": "2017/11/09",
+        "icon": "etc",
+        "important": false,
+        "title": "[Volume 2 Released] \"Dragon's Dogma Revives\" Comes with Luxury Bonuses!"
+      },
+      {
         "id": "1810",
         "cat": 4,
         "docId": "info/detail/4/1810",
@@ -19208,6 +19784,24 @@
         "icon": "etc",
         "important": false,
         "title": "Dragon's Dogma Collaboration Decided to Return in the App \"Puzzle & Dragons\"!"
+      },
+      {
+        "id": "1783",
+        "cat": 0,
+        "docId": "info/detail/0/1783",
+        "date": "2017/09/13",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      },
+      {
+        "id": "1782",
+        "cat": 0,
+        "docId": "info/detail/0/1782",
+        "date": "2017/09/13",
+        "icon": "etc",
+        "important": false,
+        "title": "Regarding Vulnerability Countermeasures for Adobe Flash Player"
       },
       {
         "id": "1756",
@@ -19370,6 +19964,24 @@
         "icon": "etc",
         "important": false,
         "title": "Notice Regarding Change of Official Net Cafe Service Start Date and Bonus Weapons Campaign"
+      },
+      {
+        "id": "229",
+        "cat": 0,
+        "docId": "info/detail/0/229",
+        "date": "2015/09/04",
+        "icon": "etc",
+        "important": false,
+        "title": "DDON TV Commercial Released! Experience Monster-Sized Immersion"
+      },
+      {
+        "id": "196",
+        "cat": 0,
+        "docId": "info/detail/0/196",
+        "date": "2015/08/27",
+        "icon": "etc",
+        "important": false,
+        "title": "Dragon's Dogma Online Strategy Wiki Now Open"
       },
       {
         "id": "119",

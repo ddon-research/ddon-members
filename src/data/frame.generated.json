@@ -13752,6 +13752,23 @@
       }
     ]
   },
+  "info/detail/2/2124": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "イベント・キャンペーン",
+        "id": "info/list/2"
+      },
+      {
+        "label": "ローソン限定「CAPプリペイド春の大型アップデートキャンペーン」"
+      }
+    ]
+  },
   "info/detail/2/2128": {
     "sectionLabel": "Infomation(お知らせ)",
     "titleClass": "title_infomation",
@@ -18359,6 +18376,142 @@
       }
     ]
   },
+  "info/detail/0/122": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【特典武器追加】推奨パソコンで『DDON』を快適プレイ"
+      }
+    ]
+  },
+  "info/detail/0/196": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "ドラゴンズドグマ オンライン攻略wikiオープン"
+      }
+    ]
+  },
+  "info/detail/0/197": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【9月24日まで延長】一部オプションサービスの効果時間延長について"
+      }
+    ]
+  },
+  "info/detail/0/229": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "DDON TVCM公開！ 超モンスター級の臨場感を体験せよ"
+      }
+    ]
+  },
+  "info/detail/0/240": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "エリアポイントを集めて強力な武器を入手しよう"
+      }
+    ]
+  },
+  "info/detail/0/246": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "「ベルウェザーローブ」の強化に関するご注意"
+      }
+    ]
+  },
+  "info/detail/0/256": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【追記】同時接続者数10万人突破！ 記念として5,000リムをプレゼント"
+      }
+    ]
+  },
+  "info/detail/0/262": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "『DDON』をプレイいただくにあたり改めてご注意いただきたいこと"
+      }
+    ]
+  },
   "info/detail/0/292": {
     "sectionLabel": "Infomation(お知らせ)",
     "titleClass": "title_infomation",
@@ -18373,6 +18526,23 @@
       },
       {
         "label": "必見！ プレイに役立つ情報をご紹介"
+      }
+    ]
+  },
+  "info/detail/0/422": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【シーズン1.1はココを目指せ】より強き覚者になるためのロードマップ公開"
       }
     ]
   },
@@ -18393,6 +18563,312 @@
       }
     ]
   },
+  "info/detail/0/1266": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【新商品】新トレジャーズロットや「ボードクエスト一括クリア」など販売開始"
+      }
+    ]
+  },
+  "info/detail/0/1268": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "「ポーン遠征隊」でLV75★4相当の「発掘武器」を入手しよう"
+      }
+    ]
+  },
+  "info/detail/0/1269": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【シルバーチケット専用 紅蓮の護剣】シルバーチケットで強力な武器を入手"
+      }
+    ]
+  },
+  "info/detail/0/1322": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【参加＆武器生産で報酬GET】EXミッション「大地の怒り」キャンペーン"
+      }
+    ]
+  },
+  "info/detail/0/1326": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[1月26日まで]まとめて3個必ず入手「属性・改クレストロット」販売"
+      }
+    ]
+  },
+  "info/detail/0/1395": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【公認ネットカフェ】武器11種＆防具5種が手に入る「マーキスセット」販売"
+      }
+    ]
+  },
+  "info/detail/0/1447": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "3月17日「不具合対応状況」ページ更新のお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/1501": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "4月27日「au かんたん決済」メンテナンスのお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/1509": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "4月25日 PSNシステムメンテナンスのお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/1533": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【エピソード、GM配信開始！】シーズン2ファイナルアップデート情報"
+      }
+    ]
+  },
+  "info/detail/0/1554": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "5月18日「不具合対応状況」ページ更新のお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/1595": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "6月15日「不具合対応状況」ページ更新のお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/1771": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "9月19日、21日、28日 一部「クレジットカード決済」メンテナンスのお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/1782": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Adobe Flash Player の脆弱性対策について"
+      }
+    ]
+  },
+  "info/detail/0/1783": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Microsoft 製品の脆弱性対策について"
+      }
+    ]
+  },
+  "info/detail/0/1879": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【第2巻発売】『ドラゴンズドグマ リヴァイブス』豪華特典付き！"
+      }
+    ]
+  },
+  "info/detail/0/2035": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Adobe Flash Player の脆弱性対策について"
+      }
+    ]
+  },
+  "info/detail/0/2079": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "3月19日「WebMoney」メンテナンスのお知らせ"
+      }
+    ]
+  },
   "info/detail/0/2125": {
     "sectionLabel": "Infomation(お知らせ)",
     "titleClass": "title_infomation",
@@ -18407,6 +18883,108 @@
       },
       {
         "label": "【ついに実装】マンドラゴラデザインコンテスト最優秀作品"
+      }
+    ]
+  },
+  "info/detail/0/2148": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "4月23日「WebMoney」メンテナンスのお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/2149": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "4月23日「au かんたん決済」システムメンテナンスのお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/2280": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "7月18日「楽天Edy」メンテナンスのお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/2281": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "7月18日「au かんたん決済」システムメンテナンスのお知らせ"
+      }
+    ]
+  },
+  "info/detail/0/2496": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【限定グッズがもらえる】インターネットカフェ「DiCE」コラボキャンペーン"
+      }
+    ]
+  },
+  "info/detail/0/2501": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【北村APのDDONナウ！】ネットカフェDiCEコラボ編"
       }
     ]
   },

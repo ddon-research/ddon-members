@@ -2,7 +2,7 @@
 
 Written by `npm run port` (`tools/port.mjs`); the archive never captured these assets or pages on Wayback Machine (`members.dd-on.jp`).
 
-## Missing images / assets (673)
+## Missing images / assets (686)
 
 | target | referenced by |
 | --- | --- |
@@ -16,7 +16,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1047_2.jpg` | info/detail/2/1033/index.html |
 | `/info/u/image/1047_3.jpg` | info/detail/2/1033/index.html |
 | `/info/u/image/1047_5.jpg` | info/detail/2/1033/index.html |
-| `/info/u/image/1062_1.jpg` | info/detail/2/1242/index.html |
 | `/info/u/image/1094_1.jpg` | info/detail/4/1136/index.html |
 | `/info/u/image/1101_1.jpg` | info/detail/3/1101/index.html |
 | `/info/u/image/1101_10.jpg` | info/detail/3/1101/index.html |
@@ -56,6 +55,10 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1193_4.jpg` | info/detail/2/1193/index.html |
 | `/info/u/image/1193_5.jpg` | info/detail/2/1193/index.html |
 | `/info/u/image/121_1.png` | info/detail/1/127/index.html |
+| `/info/u/image/122_10.jpg` | info/detail/0/122/index.html |
+| `/info/u/image/122_11.jpg` | info/detail/0/122/index.html |
+| `/info/u/image/122_12.jpg` | info/detail/0/122/index.html |
+| `/info/u/image/122_13.jpg` | info/detail/0/122/index.html |
 | `/info/u/image/1245_4.jpg` | info/detail/2/1245/index.html |
 | `/info/u/image/1245_5.jpg` | info/detail/2/1245/index.html |
 | `/info/u/image/1245_6.jpg` | info/detail/2/1245/index.html, info/detail/2/1436/index.html |
@@ -98,9 +101,15 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1263_6.jpg` | info/detail/2/1295/index.html, info/detail/2/1303/index.html |
 | `/info/u/image/1263_7.jpg` | info/detail/2/1295/index.html, info/detail/2/1303/index.html |
 | `/info/u/image/1263_9.jpg` | info/detail/2/1295/index.html, info/detail/2/1303/index.html |
+| `/info/u/image/1266_1.jpg` | info/detail/0/1266/index.html |
+| `/info/u/image/1266_2.jpg` | info/detail/0/1266/index.html |
+| `/info/u/image/1266_3.jpg` | info/detail/0/1266/index.html |
+| `/info/u/image/1266_4.jpg` | info/detail/0/1266/index.html |
+| `/info/u/image/1266_5.png` | info/detail/0/1266/index.html |
 | `/info/u/image/1267_1.jpg` | info/detail/2/1267/index.html |
 | `/info/u/image/1267_2.jpg` | info/detail/2/1267/index.html |
 | `/info/u/image/1267_3.jpg` | info/detail/2/1267/index.html |
+| `/info/u/image/1268_13.jpg` | info/detail/0/1268/index.html |
 | `/info/u/image/1283_1.png` | info/detail/2/1283/index.html |
 | `/info/u/image/1283_2.jpg` | info/detail/2/1283/index.html |
 | `/info/u/image/1284_3.jpg` | info/detail/2/1284/index.html, info/detail/2/1300/index.html |
@@ -113,15 +122,14 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1303_2.jpg` | info/detail/2/1303/index.html |
 | `/info/u/image/1311_1.png` | info/detail/1/1311/index.html |
 | `/info/u/image/1314_1.jpg` | info/detail/1/1314/index.html |
+| `/info/u/image/1322_1.jpg` | info/detail/0/1322/index.html |
 | `/info/u/image/1327_1.png` | info/detail/2/1327/index.html |
-| `/info/u/image/1327_3.jpg` | info/detail/2/1327/index.html |
 | `/info/u/image/1346_1.jpg` | info/detail/2/1346/index.html |
-| `/info/u/image/1346_2.jpg` | info/detail/2/1346/index.html |
+| `/info/u/image/1346_2.jpg` | info/detail/0/1395/index.html, info/detail/2/1346/index.html |
 | `/info/u/image/1346_3.jpg` | info/detail/2/1346/index.html |
 | `/info/u/image/1354_2.jpg` | info/detail/2/1354/index.html |
-| `/info/u/image/1382_1.jpg` | info/detail/2/1382/index.html |
 | `/info/u/image/1382_2.jpg` | info/detail/2/1382/index.html |
-| `/info/u/image/1386_1.jpg` | info/detail/2/1386/index.html |
+| `/info/u/image/1395_1.jpg` | info/detail/0/1395/index.html |
 | `/info/u/image/1411_1.jpg` | info/detail/2/2055/index.html |
 | `/info/u/image/1420_10.jpg` | info/detail/3/1420/index.html |
 | `/info/u/image/1420_11.jpg` | info/detail/3/1420/index.html |
@@ -137,10 +145,14 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1430_8.jpg` | info/detail/2/1430/index.html |
 | `/info/u/image/1436_1.jpg` | info/detail/2/1436/index.html |
 | `/info/u/image/1491_1.jpg` | info/detail/2/1491/index.html |
-| `/info/u/image/1533_2.jpg` | info/detail/2/1589/index.html |
-| `/info/u/image/1533_3.jpg` | info/detail/2/1589/index.html |
-| `/info/u/image/1533_6.jpg` | info/detail/1/1588/index.html |
-| `/info/u/image/1533_7.jpg` | info/detail/1/1588/index.html |
+| `/info/u/image/1533_1.jpg` | info/detail/0/1533/index.html |
+| `/info/u/image/1533_2.jpg` | info/detail/0/1533/index.html, info/detail/2/1589/index.html |
+| `/info/u/image/1533_3.jpg` | info/detail/0/1533/index.html, info/detail/2/1589/index.html |
+| `/info/u/image/1533_4.jpg` | info/detail/0/1533/index.html |
+| `/info/u/image/1533_5.jpg` | info/detail/0/1533/index.html |
+| `/info/u/image/1533_6.jpg` | info/detail/0/1533/index.html, info/detail/1/1588/index.html |
+| `/info/u/image/1533_7.jpg` | info/detail/0/1533/index.html, info/detail/1/1588/index.html |
+| `/info/u/image/1533_8.jpg` | info/detail/0/1533/index.html |
 | `/info/u/image/1540_1.jpg` | info/detail/2/1540/index.html |
 | `/info/u/image/1544_1.jpg` | info/detail/2/1544/index.html |
 | `/info/u/image/1550_1.png` | info/detail/2/1550/index.html |
@@ -154,9 +166,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1580_2.jpg` | info/detail/2/1580/index.html |
 | `/info/u/image/1587_1.jpg` | info/detail/2/1587/index.html |
 | `/info/u/image/1589_1.jpg` | info/detail/2/1589/index.html |
-| `/info/u/image/1589_2.jpg` | info/detail/2/1589/index.html |
 | `/info/u/image/1590_1.jpg` | info/detail/2/1590/index.html |
-| `/info/u/image/1594_1.jpg` | info/detail/2/1594/index.html |
 | `/info/u/image/1620_1.jpg` | info/detail/2/1620/index.html |
 | `/info/u/image/1645_1.jpg` | info/detail/2/1645/index.html |
 | `/info/u/image/1645_2.jpg` | info/detail/2/1645/index.html |
@@ -178,7 +188,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1682_3.jpg` | info/detail/2/1682/index.html |
 | `/info/u/image/1682_4.jpg` | info/detail/2/1682/index.html |
 | `/info/u/image/1682_5.jpg` | info/detail/2/1682/index.html |
-| `/info/u/image/1682_7.jpg` | info/detail/2/1682/index.html |
 | `/info/u/image/1682_8.jpg` | info/detail/2/1682/index.html |
 | `/info/u/image/1706_2.png` | info/detail/2/1706/index.html |
 | `/info/u/image/1706_3.jpg` | info/detail/2/1706/index.html |
@@ -206,25 +215,20 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/1810_8.png` | info/detail/4/1810/index.html |
 | `/info/u/image/1810_9.png` | info/detail/4/1810/index.html |
 | `/info/u/image/1841_1.jpg` | info/detail/2/1841/index.html |
+| `/info/u/image/1879_1.jpg` | info/detail/0/1879/index.html |
 | `/info/u/image/1885_1.jpg` | info/detail/2/1885/index.html |
-| `/info/u/image/1890_1.jpg` | info/detail/2/1890/index.html |
 | `/info/u/image/1892_1.jpg` | info/detail/2/1892/index.html |
 | `/info/u/image/1899_1.jpg` | info/detail/2/1899/index.html |
 | `/info/u/image/1905_1.jpg` | info/detail/2/1917/index.html |
 | `/info/u/image/1917_1.png` | info/detail/2/1917/index.html |
 | `/info/u/image/1917_2.jpg` | info/detail/2/1917/index.html |
-| `/info/u/image/1926_1.jpg` | info/detail/2/1926/index.html |
 | `/info/u/image/1945_1.jpg` | info/detail/2/1945/index.html |
 | `/info/u/image/1961_2.png` | info/detail/2/1961/index.html |
 | `/info/u/image/1961_3.jpg` | info/detail/2/1961/index.html |
 | `/info/u/image/1963_1.jpg` | info/detail/2/1942/index.html |
 | `/info/u/image/1963_2.jpg` | info/detail/2/1942/index.html |
 | `/info/u/image/1963_3.jpg` | info/detail/2/1963/index.html |
-| `/info/u/image/1977_1.jpg` | info/detail/2/1977/index.html |
 | `/info/u/image/1978_1.jpg` | info/detail/2/1978/index.html |
-| `/info/u/image/2003_1.jpg` | info/detail/2/2003/index.html |
-| `/info/u/image/2003_2.jpg` | info/detail/2/2003/index.html |
-| `/info/u/image/2003_3.jpg` | info/detail/2/2003/index.html |
 | `/info/u/image/2004_1.jpg` | info/detail/2/2004/index.html |
 | `/info/u/image/2018_5.jpg` | info/detail/2/2018/index.html |
 | `/info/u/image/2022_1.jpg` | info/detail/2/2022/index.html |
@@ -293,6 +297,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/2116_7.jpg` | info/detail/3/2116/index.html |
 | `/info/u/image/2116_8.jpg` | info/detail/3/2116/index.html |
 | `/info/u/image/2116_9.jpg` | info/detail/3/2116/index.html |
+| `/info/u/image/2124_1.jpg` | info/detail/2/2124/index.html |
 | `/info/u/image/2128_1.jpg` | info/detail/2/2128/index.html |
 | `/info/u/image/2128_2.jpg` | info/detail/2/2128/index.html |
 | `/info/u/image/2130_1.jpg` | info/detail/2/2130/index.html |
@@ -439,9 +444,20 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/2490_2.jpg` | info/detail/2/2490/index.html |
 | `/info/u/image/2493_2.jpg` | info/detail/2/2493/index.html |
 | `/info/u/image/2495_1.jpg` | info/detail/2/2495/index.html |
+| `/info/u/image/2496_1.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_2.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_3.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_4.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_5.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_6.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_7.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_8.jpg` | info/detail/0/2496/index.html |
+| `/info/u/image/2496_9.jpg` | info/detail/0/2496/index.html |
 | `/info/u/image/2497_1.jpg` | info/detail/2/2497/index.html |
 | `/info/u/image/24_3.jpg` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `/info/u/image/24_4.jpg` | info/detail/0/24/index.html, info/detail/4/24/index.html |
+| `/info/u/image/2501_1.jpg` | info/detail/0/2501/index.html |
+| `/info/u/image/2501_2.jpg` | info/detail/0/2501/index.html |
 | `/info/u/image/2511_1.jpg` | info/detail/2/2511/index.html |
 | `/info/u/image/2511_2.jpg` | info/detail/2/2511/index.html |
 | `/info/u/image/2511_3.jpg` | info/detail/2/2511/index.html |
@@ -450,13 +466,10 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/2516_3.jpg` | info/detail/2/2516/index.html, info/detail/2/2542/index.html, info/detail/2/2545/index.html, info/detail/2/2563/index.html |
 | `/info/u/image/2516_4.jpg` | info/detail/2/2516/index.html, info/detail/2/2542/index.html, info/detail/2/2545/index.html, info/detail/2/2563/index.html |
 | `/info/u/image/2526_2.jpg` | info/detail/2/2526/index.html, info/detail/2/2597/index.html |
-| `/info/u/image/2532_1.jpg` | info/detail/2/2532/index.html |
 | `/info/u/image/2532_2.jpg` | info/detail/2/2532/index.html |
 | `/info/u/image/2535_1.jpg` | info/detail/2/2535/index.html |
 | `/info/u/image/2536_1.jpg` | info/detail/2/2536/index.html |
 | `/info/u/image/2536_2.jpg` | info/detail/2/2536/index.html |
-| `/info/u/image/2536_3.jpg` | info/detail/2/2536/index.html |
-| `/info/u/image/2539_1.jpg` | info/detail/2/2539/index.html |
 | `/info/u/image/2541_2.jpg` | info/detail/1/2541/index.html |
 | `/info/u/image/2541_3.jpg` | info/detail/1/2541/index.html |
 | `/info/u/image/2544_1.jpg` | info/detail/2/2544/index.html |
@@ -465,9 +478,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/2548_2.jpg` | info/detail/2/2548/index.html |
 | `/info/u/image/2558_1.png` | info/detail/2/2558/index.html |
 | `/info/u/image/2558_2.png` | info/detail/2/2558/index.html |
-| `/info/u/image/2559_1.jpg` | info/detail/2/2559/index.html |
 | `/info/u/image/2560_1.jpg` | info/detail/2/2560/index.html |
-| `/info/u/image/2560_2.jpg` | info/detail/2/2560/index.html |
 | `/info/u/image/2561_2.jpg` | info/detail/2/2561/index.html |
 | `/info/u/image/2562_1.jpg` | info/detail/2/2562/index.html |
 | `/info/u/image/2566_1.jpg` | info/detail/2/2566/index.html |
@@ -555,6 +566,9 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/382_1.jpg` | info/detail/1/1126/index.html |
 | `/info/u/image/386_2.jpg` | info/detail/2/685/index.html, info/detail/2/774/index.html |
 | `/info/u/image/386_5.jpg` | info/detail/2/685/index.html, info/detail/2/774/index.html |
+| `/info/u/image/422_1.jpg` | info/detail/0/422/index.html |
+| `/info/u/image/422_2.jpg` | info/detail/0/422/index.html |
+| `/info/u/image/422_3.jpg` | info/detail/0/422/index.html |
 | `/info/u/image/439_2.png` | info/detail/4/439/index.html |
 | `/info/u/image/439_3.png` | info/detail/4/439/index.html |
 | `/info/u/image/441_1.jpg` | info/detail/2/1031/index.html |
@@ -627,7 +641,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/u/image/752_1.jpg` | info/detail/2/752/index.html |
 | `/info/u/image/752_2.jpg` | info/detail/2/752/index.html, info/detail/2/819/index.html |
 | `/info/u/image/752_3.jpg` | info/detail/2/752/index.html, info/detail/2/819/index.html |
-| `/info/u/image/752_4.jpg` | info/detail/2/752/index.html |
 | `/info/u/image/752_6.jpg` | info/detail/2/752/index.html |
 | `/info/u/image/775_5.jpg` | info/detail/2/775/index.html, info/detail/2/970/index.html |
 | `/info/u/image/777_2.png` | info/detail/2/777/index.html |
@@ -680,7 +693,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/img/launcher_inquiry_rq.jpg` | support/inquiry.html |
 | `/support/img/launcher_support_qr.gif` | support/inquiry.html |
 
-## Missing pages (115)
+## Missing pages (113)
 
 | target | referenced by |
 | --- | --- |
@@ -702,9 +715,8 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/1/129` | info/detail/1/127/index.html |
 | `/info/detail/1/130` | info/detail/1/127/index.html |
 | `/info/detail/1/1973` | info/detail/2/1972/index.html |
-| `/info/detail/1/240` | info/detail/0/292/index.html, info/detail/1/266/index.html |
 | `/info/detail/1/371` | info/detail/2/427/index.html, info/detail/2/447/index.html, info/detail/2/660/index.html, info/detail/2/688/index.html, info/detail/2/794/index.html (+1 more) |
-| `/info/detail/1/422` | info/detail/2/427/index.html, info/detail/2/447/index.html |
+| `/info/detail/1/389` | info/detail/0/422/index.html |
 | `/info/detail/1/448` | info/detail/2/447/index.html |
 | `/info/detail/1/481` | info/detail/3/479/index.html |
 | `/info/detail/2/1029` | info/detail/2/970/index.html |
@@ -713,9 +725,6 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/2/1195` | info/detail/2/1170/index.html |
 | `/info/detail/2/1204` | info/detail/2/1192/index.html |
 | `/info/detail/2/1226` | info/detail/2/1239/index.html |
-| `/info/detail/2/1266` | info/detail/3/1260/index.html |
-| `/info/detail/2/1268` | info/detail/3/1260/index.html |
-| `/info/detail/2/1269` | info/detail/2/1385/index.html |
 | `/info/detail/2/1676` | info/detail/2/1682/index.html |
 | `/info/detail/2/1696` | info/detail/2/1698/index.html, info/detail/2/1699/index.html |
 | `/info/detail/2/1906` | info/detail/2/1915/index.html |
@@ -725,6 +734,8 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/2/2196` | info/detail/2/2295/index.html |
 | `/info/detail/2/2260%231` | info/detail/2/2260/index.html |
 | `/info/detail/2/400` | info/detail/2/401/index.html |
+| `/info/detail/2/418` | info/detail/0/422/index.html |
+| `/info/detail/2/421` | info/detail/0/422/index.html |
 | `/info/detail/2/643` | info/detail/2/651/index.html |
 | `/info/detail/2/750` | info/detail/2/752/index.html |
 | `/info/detail/2/751` | info/detail/2/752/index.html |
@@ -800,7 +811,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/qa/a7.html` | support/qa/search.html |
 | `/support/qa/a9.html` | support/qa/search.html |
 
-## External links (redirected to Wayback Machine) (196)
+## External links (redirected to Wayback Machine) (207)
 
 | target | referenced by |
 | --- | --- |
@@ -817,14 +828,15 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `http://search.rakuten.co.jp/search/inshop-mall/TK%EF%BC%8DFCM062/-/sid.193217-st.A` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `http://search.shopping.yahoo.co.jp/search?first=1&dnow=&dtype=&tab_ex=commerce&p=TK-FCM062&cid=` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `http://shoten.kadokawa.co.jp/emerald/` | info/detail/4/1462/index.html |
+| `http://wiki.famitsu.com/dd-online/` | info/detail/0/196/index.html |
 | `http://www.amazon.co.jp/s/ref=nb_sb_noss_2?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&url=search-alias%3Daps&field-keywords=TK-FCM062` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `http://www.calbee.co.jp/ddon/` | info/detail/2/610/index.html, info/detail/2/662/index.html |
 | `http://www.capcom-onlinegames.jp` | info/detail/2/177/index.html |
 | `http://www.capcom-onlinegames.jp/` | info/detail/0/963/index.html, info/detail/1/181/index.html, info/detail/1/218/index.html, support/bug/done.html |
-| `http://www.capcom-onlinegames.jp/auth/auth?url=http%3a%2f%2fwww%2ecapcom%2donlinegames%2ejp%2fpc%2fcap` | info/detail/2/493/index.html, info/detail/2/620/index.html, info/detail/2/647/index.html, info/detail/2/689/index.html, info/detail/2/690/index.html (+198 more) |
-| `http://www.capcom-onlinegames.jp/pc/ask?m=1` | info/detail/2/1245/index.html, info/detail/2/1436/index.html, info/detail/2/1491/index.html, info/detail/2/1937/index.html, info/detail/2/2272/index.html (+1 more) |
+| `http://www.capcom-onlinegames.jp/auth/auth?url=http%3a%2f%2fwww%2ecapcom%2donlinegames%2ejp%2fpc%2fcap` | info/detail/2/493/index.html, info/detail/2/620/index.html, info/detail/2/647/index.html, info/detail/2/689/index.html, info/detail/2/690/index.html (+199 more) |
+| `http://www.capcom-onlinegames.jp/pc/ask?m=1` | info/detail/2/1245/index.html, info/detail/2/1436/index.html, info/detail/2/1491/index.html, info/detail/2/1937/index.html, info/detail/2/2272/index.html (+2 more) |
 | `http://www.capcom-onlinegames.jp/pc/campaign/capprepaid/` | info/detail/2/1431/index.html, info/detail/2/1432/index.html, info/detail/2/1449/index.html, info/detail/2/1451/index.html, info/detail/2/1475/index.html (+126 more) |
-| `http://www.capcom-onlinegames.jp/pc/cap` | info/detail/1/2424/index.html, info/detail/2/1245/index.html, info/detail/2/1436/index.html, info/detail/2/1937/index.html, info/detail/2/2272/index.html (+1 more) |
+| `http://www.capcom-onlinegames.jp/pc/cap` | info/detail/1/2424/index.html, info/detail/2/1245/index.html, info/detail/2/1436/index.html, info/detail/2/1937/index.html, info/detail/2/2272/index.html (+2 more) |
 | `http://www.capcom-onlinegames.jp/pc/guide/capprepaid/guide_08.html` | info/detail/2/1399/index.html, info/detail/2/1400/index.html, info/detail/2/1403/index.html, info/detail/2/1408/index.html |
 | `http://www.capcom-onlinegames.jp/pc/info/info.html?news_id=1844` | info/detail/0/963/index.html |
 | `http://www.capcom-onlinegames.jp/pc/support/faq/answer.html#aboutIdPassword` | support/security/index.html |
@@ -842,19 +854,23 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `http://www.dd-on.jp/pkg/s3_limitededition/` | info/detail/2/1558/index.html, info/detail/2/1689/index.html |
 | `http://www.dd-on.jp/policy/purchase/` | info/detail/1/127/index.html |
 | `http://www.dd-on.jp/test/alpha/` | info/detail/1/25/index.html, info/detail/1/57/index.html |
+| `http://www.dospara.co.jp/5shopping/search.php?tg=13&tc=587` | info/detail/0/122/index.html |
 | `http://www.e-capcom.com/sp/kanakoba/` | info/detail/2/1559/index.html |
 | `http://www.edge-gaming.jp/edge_301/` | info/detail/4/945/index.html |
 | `http://www.elecom.co.jp/support/list/game/dd-on/index.html` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `http://www.famitsu.com/serial/ddo/` | info/detail/0/40/index.html, info/detail/4/40/index.html |
+| `http://www.frontier-direct.jp/direct/c/cG-DDON/?utm_medium=capcom&utm_campaign=game&utm_source=g-ddon` | info/detail/0/122/index.html |
+| `http://www.g-tune.jp/gaming/DDON` | info/detail/0/122/index.html |
 | `http://www.gaming-city.com/matome/2015042201` | info/detail/0/40/index.html, info/detail/4/40/index.html |
-| `http://www.jp.playstation.com/psn/state2.html` | info/detail/1/2379/index.html, info/detail/1/2443/index.html, info/detail/1/2460/index.html, info/detail/1/2503/index.html, info/detail/1/2570/index.html (+15 more) |
+| `http://www.jp.playstation.com/psn/state2.html` | info/detail/1/2379/index.html, info/detail/1/2443/index.html, info/detail/1/2460/index.html, info/detail/1/2503/index.html, info/detail/1/2570/index.html (+16 more) |
 | `http://www.mhf-z.jp/index.html` | info/detail/2/1220/index.html |
 | `http://www.paselabo.tv/capcombar` | info/detail/2/214/index.html |
 | `http://www.paynetcafe.com/campaign/ddon201512.html` | info/detail/2/501/index.html |
 | `http://www.paynetcafe.com/campaign/ddon201612.html` | info/detail/2/1283/index.html |
 | `http://www.paynetcafe.com/matsuri/2015autumn/title/ddon.html` | info/detail/4/361/index.html |
-| `http://www.paynetcafe.com/title/ddon.html` | info/detail/2/2028/index.html |
-| `http://www.shonenmagazine.com/bmaga/dragonsdogma` | info/detail/4/1462/index.html, info/detail/4/1485/index.html, info/detail/4/1529/index.html, info/detail/4/1684/index.html, info/detail/4/1756/index.html |
+| `http://www.paynetcafe.com/title/ddon.html` | info/detail/0/1395/index.html, info/detail/2/2028/index.html |
+| `http://www.pc-koubou.jp/pc/ddon.php` | info/detail/0/122/index.html |
+| `http://www.shonenmagazine.com/bmaga/dragonsdogma` | info/detail/4/1462/index.html, info/detail/4/1485/index.html, info/detail/4/1529/index.html, info/detail/4/1684/index.html, info/detail/4/1756/index.html (+1 more) |
 | `http://www.smbc-card.com/nyukai/campaign/cardinfo7120754.jsp` | info/detail/2/695/index.html |
 | `http://www.sonymusic.co.jp/artist/SoundTrack/discography/SMCL-413` | info/detail/4/451/index.html |
 | `http://www.webmoney.jp/campaign/201508ddon/` | info/detail/2/177/index.html |
@@ -908,6 +924,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `https://www.capcom-onlinegames.jp/pc/regist` | info/detail/1/127/index.html, info/detail/1/170/index.html, info/detail/2/2448/index.html |
 | `https://www.capcom-onlinegames.jp/pc/regist?service=ddo&link=ddo-lp&templateName=ddo-lp` | info/detail/2/1961/index.html |
 | `https://www.capcom-s.jp/campaign/id_link_cp/` | info/detail/2/2558/index.html |
+| `https://www.diskcity.co.jp/` | info/detail/0/2496/index.html |
 | `https://www.e-capcom.com/sp/dd-on` | info/detail/4/2300/index.html |
 | `https://www.facebook.com/notes/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%BA%E3%83%89%E3%82%B0%E3%83%9E-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3capcom/%E6%96%B0%E4%BA%BA%E8%A6%9A%E8%80%85%E3%82%BF%E3%82%AB%E3%82%B7%E3%81%AEddon%E3%83%A9%E3%82%A4%E3%83%95-%E5%8F%96%E6%9D%90%E3%83%8B%E3%82%B3%E3%83%8B%E3%82%B3%E7%94%9F%E6%94%BE%E9%80%81%E3%81%AE%E7%8F%BE%E5%A0%B4%E3%81%8C%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%8B%E3%82%92%E5%8B%89%E5%BC%B7%E3%81%97%E3%81%A6%E3%81%8D%E3%81%9F/689980634484011` | info/detail/4/1136/index.html |
 | `https://www.facebook.com/notes/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%82%BA%E3%83%89%E3%82%B0%E3%83%9E-%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3capcom/%E7%AC%AC1%E7%AB%A0%E3%82%BF%E3%82%AB%E3%82%B7%E8%A6%9A%E8%80%85%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%83%AA%E3%81%8B%E3%82%89%E5%88%9D%E3%82%B4%E3%83%96%E3%83%AA%E3%83%B3%E3%81%BE%E3%81%A7%E9%A0%91%E5%BC%B5%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/656535147828560` | info/detail/2/943/index.html, info/detail/4/1136/index.html |
@@ -921,6 +938,9 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `https://www.funity.jp/ddon3th-party/` | info/detail/4/2302/index.html |
 | `https://www.ipa.go.jp/security/ciadr/vul/20170315-ms.html` | info/detail/4/1440/index.html |
 | `https://www.ipa.go.jp/security/ciadr/vul/20170510-ms.html` | info/detail/4/1542/index.html |
+| `https://www.ipa.go.jp/security/ciadr/vul/20170913-adobeflashplayer.html` | info/detail/0/1782/index.html |
+| `https://www.ipa.go.jp/security/ciadr/vul/20170913-ms.html` | info/detail/0/1783/index.html |
+| `https://www.ipa.go.jp/security/ciadr/vul/20180202-adobeflashplayer.html` | info/detail/0/2035/index.html |
 | `https://www.ipa.go.jp/security/ciadr/vul/20180314-adobeflashplayer.html` | info/detail/4/2091/index.html |
 | `https://www.ipa.go.jp/security/ciadr/vul/20180509-adobeflashplayer.html` | info/detail/4/2191/index.html |
 | `https://www.ipa.go.jp/security/ciadr/vul/20180608-adobeflashplayer.html` | info/detail/4/2227/index.html |
@@ -956,6 +976,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `https://www.pasela.co.jp/shop/shinjuku/` | info/detail/4/1810/index.html |
 | `https://www.sie.com/privacy.html` | info/detail/2/1439/index.html |
 | `https://www.smbc-card.com/nyukai/affiliate/ddo/index.jsp` | info/detail/2/171/index.html |
+| `https://www.youtube.com/channel/UCmyUxlwYwDr18i7kmEQcjkg?view_as=subscriber` | info/detail/0/2501/index.html |
 | `https://www.youtube.com/user/cogmovie` | info/detail/2/2429/index.html, info/detail/4/2380/index.html, info/detail/4/2574/index.html |
 | `https://www.youtube.com/user/cogmovie/playlists` | info/detail/4/2162/index.html |
 | `https://www.youtube.com/watch?v=00ZrHhJlT0Q` | info/detail/4/2056/index.html |
@@ -999,4 +1020,5 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `https://www.youtube.com/watch?v=xmgGsk5gfik` | info/detail/4/2056/index.html |
 | `https://www.youtube.com/watch?v=yUs59XsMaes` | info/detail/4/2029/index.html, info/detail/4/2056/index.html |
 | `https://www.youtube.com/watch?v=yh6hEtPdVX4&feature=youtu.be` | info/detail/2/993/index.html, info/detail/4/1690/index.html, info/detail/4/439/index.html, info/detail/4/648/index.html |
+| `https://youtu.be/bRVbWGssZBg` | info/detail/0/229/index.html |
 | `https://youtu.be/nHBQ4YpN6tA` | info/detail/4/2297/index.html |
