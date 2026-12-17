@@ -1393,6 +1393,57 @@
       }
     ]
   },
+  "info/detail/1/382": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Operations & Service",
+        "id": "info/list/1"
+      },
+      {
+        "label": "\"Dragon's Dogma Online Development & Operations Report\" Published!"
+      }
+    ]
+  },
+  "info/detail/1/420": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Operations & Service",
+        "id": "info/list/1"
+      },
+      {
+        "label": "Regarding Season 1.1 Highest-Performance Equipment"
+      }
+    ]
+  },
+  "info/detail/1/505": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Operations & Service",
+        "id": "info/list/1"
+      },
+      {
+        "label": "Temporary Suspension of Random Reward Acquisition and \"Reward Support Course\" Sales"
+      }
+    ]
+  },
   "info/detail/2/21": {
     "sectionLabel": "Information (Announcements)",
     "titleClass": "title_infomation",
@@ -12086,6 +12137,23 @@
       }
     ]
   },
+  "info/detail/2/2260": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "Events & Campaigns",
+        "id": "info/list/2"
+      },
+      {
+        "label": "Hobgoblin Subjugation Count Results Announced! \"Midsummer! Lestania Summer Party!\""
+      }
+    ]
+  },
   "info/detail/3/17": {
     "sectionLabel": "Information (Announcements)",
     "titleClass": "title_infomation",
@@ -14871,6 +14939,57 @@
       },
       {
         "label": "Regarding Vulnerability Countermeasures for Microsoft Products"
+      }
+    ]
+  },
+  "info/detail/0/292": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "A Must-See! Useful Gameplay Information"
+      }
+    ]
+  },
+  "info/detail/0/463": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "\"DDON Development & Operations Report (2015/11/27 Issue)\" Published!"
+      }
+    ]
+  },
+  "info/detail/0/2125": {
+    "sectionLabel": "Information (Announcements)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "Announcements",
+        "id": "info/list/0"
+      },
+      {
+        "label": "List",
+        "id": "info/list/0"
+      },
+      {
+        "label": "[Finally Implemented] Mandragora Design Contest Grand Prize Winners"
       }
     ]
   },

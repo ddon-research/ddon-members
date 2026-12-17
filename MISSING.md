@@ -490,7 +490,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/img/launcher_inquiry_rq.jpg` | support/inquiry.html |
 | `/support/img/launcher_support_qr.gif` | support/inquiry.html |
 
-## Missing pages (116)
+## Missing pages (124)
 
 | target | referenced by |
 | --- | --- |
@@ -501,15 +501,20 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/form/purchase` | support/inquiry/index.html |
 | `/form/technical` | support/inquiry/index.html |
 | `/form/trouble` | support/inquiry/index.html |
+| `/info/detail/0/292%23area` | info/detail/0/292/index.html |
+| `/info/detail/0/292%23bazaar` | info/detail/0/292/index.html |
+| `/info/detail/0/292%23exp` | info/detail/0/292/index.html |
+| `/info/detail/0/292%23party` | info/detail/0/292/index.html |
+| `/info/detail/0/292%23quest` | info/detail/0/292/index.html |
+| `/info/detail/0/292%23top` | info/detail/0/292/index.html |
+| `/info/detail/0/292%23young` | info/detail/0/292/index.html |
 | `/info/detail/1/129` | info/detail/1/127/index.html |
 | `/info/detail/1/130` | info/detail/1/127/index.html |
 | `/info/detail/1/1973` | info/detail/2/1972/index.html |
-| `/info/detail/1/240` | info/detail/1/266/index.html |
+| `/info/detail/1/240` | info/detail/0/292/index.html, info/detail/1/266/index.html |
 | `/info/detail/1/371` | info/detail/2/427/index.html, info/detail/2/447/index.html, info/detail/2/660/index.html, info/detail/2/688/index.html, info/detail/2/794/index.html (+1 more) |
-| `/info/detail/1/382` | info/detail/3/479/index.html |
 | `/info/detail/1/422` | info/detail/2/427/index.html, info/detail/2/447/index.html |
 | `/info/detail/1/448` | info/detail/2/447/index.html |
-| `/info/detail/1/463` | info/detail/3/479/index.html |
 | `/info/detail/1/481` | info/detail/3/479/index.html |
 | `/info/detail/1/673` | info/detail/3/692/index.html |
 | `/info/detail/2/1029` | info/detail/2/970/index.html |
@@ -534,6 +539,8 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/2/2136` | info/detail/2/2130/index.html |
 | `/info/detail/2/2196` | info/detail/2/2295/index.html |
 | `/info/detail/2/2212` | info/detail/2/2211/index.html |
+| `/info/detail/2/2259` | info/detail/2/2260/index.html |
+| `/info/detail/2/2260%231` | info/detail/2/2260/index.html |
 | `/info/detail/2/2399` | info/detail/2/2402/index.html |
 | `/info/detail/2/2532` | info/detail/1/2541/index.html |
 | `/info/detail/2/2535` | info/detail/1/2541/index.html |
@@ -544,6 +551,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/2/887` | info/detail/2/896/index.html |
 | `/info/detail/2/895` | info/detail/2/896/index.html, info/detail/2/897/index.html |
 | `/info/detail/2/898` | info/detail/2/896/index.html |
+| `/info/detail/3/507` | info/detail/1/505/index.html |
 | `/info/detail/4/425` | info/detail/4/439/index.html |
 | `/info/u/image/1126_11.jpg` | info/detail/1/1126/index.html |
 | `/info/u/image/2327_1.jpg` | info/detail/2/2327/index.html |

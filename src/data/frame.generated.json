@@ -1393,6 +1393,57 @@
       }
     ]
   },
+  "info/detail/1/382": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "運営・サービス",
+        "id": "info/list/1"
+      },
+      {
+        "label": "「Dragon’s Dogma Online 開発運営レポート」公開！"
+      }
+    ]
+  },
+  "info/detail/1/420": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "運営・サービス",
+        "id": "info/list/1"
+      },
+      {
+        "label": "シーズン1.1最高性能装備について"
+      }
+    ]
+  },
+  "info/detail/1/505": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "運営・サービス",
+        "id": "info/list/1"
+      },
+      {
+        "label": "ランダム報酬入手と『報酬サポートコース』販売の一時停止について"
+      }
+    ]
+  },
   "info/detail/2/21": {
     "sectionLabel": "Infomation(お知らせ)",
     "titleClass": "title_infomation",
@@ -12086,6 +12137,23 @@
       }
     ]
   },
+  "info/detail/2/2260": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "イベント・キャンペーン",
+        "id": "info/list/2"
+      },
+      {
+        "label": "ホブゴブリン討伐数結果発表！「真夏の！ レスタニアサマーパーティー！」"
+      }
+    ]
+  },
   "info/detail/3/17": {
     "sectionLabel": "Infomation(お知らせ)",
     "titleClass": "title_infomation",
@@ -14871,6 +14939,57 @@
       },
       {
         "label": "Microsoft 製品の脆弱性対策について"
+      }
+    ]
+  },
+  "info/detail/0/292": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "必見！ プレイに役立つ情報をご紹介"
+      }
+    ]
+  },
+  "info/detail/0/463": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "「DDON開発運営レポート 2015/11/27号」公開！"
+      }
+    ]
+  },
+  "info/detail/0/2125": {
+    "sectionLabel": "Infomation(お知らせ)",
+    "titleClass": "title_infomation",
+    "crumbs": [
+      {
+        "label": "お知らせ",
+        "id": "info/list/0"
+      },
+      {
+        "label": "一覧",
+        "id": "info/list/0"
+      },
+      {
+        "label": "【ついに実装】マンドラゴラデザインコンテスト最優秀作品"
       }
     ]
   },

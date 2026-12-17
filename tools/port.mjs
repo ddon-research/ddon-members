@@ -146,19 +146,36 @@ function walkFiles(dir) {
 
 // ---- discover archived pages --------------------------------------------------------------
 const detailFiles = [];
+const detailSourceRoot = new Map();
 const detailDocIds = new Set();
 const articleIdToDocId = new Map(); // aid -> canonical cat/aid (prefer specific cat 1..4 over 0)
 for (const cat of ['1', '2', '3', '4', '0']) {
   const d = path.join(archRoot, 'info', 'detail', cat);
-  if (!fs.existsSync(d)) continue;
-  for (const aid of fs.readdirSync(d).sort((a, b) => Number(a) - Number(b))) {
-    const p = path.join(d, aid, 'index.html');
-    if (!fs.existsSync(p)) continue;
-    const rel = `info/detail/${cat}/${aid}/index.html`;
-    detailFiles.push(rel);
-    const id = `info/detail/${cat}/${aid}`;
-    detailDocIds.add(id);
-    if (!articleIdToDocId.has(aid)) articleIdToDocId.set(aid, id);
+  if (fs.existsSync(d)) {
+    for (const aid of fs.readdirSync(d).sort((a, b) => Number(a) - Number(b))) {
+      const p = path.join(d, aid, 'index.html');
+      if (!fs.existsSync(p)) continue;
+      const rel = `info/detail/${cat}/${aid}/index.html`;
+      detailFiles.push(rel);
+      detailSourceRoot.set(rel, archRoot);
+      const id = `info/detail/${cat}/${aid}`;
+      detailDocIds.add(id);
+      if (!articleIdToDocId.has(aid)) articleIdToDocId.set(aid, id);
+    }
+  }
+  const rd = path.join(recoveredRoot, 'info', 'detail', cat);
+  if (fs.existsSync(rd)) {
+    for (const aid of fs.readdirSync(rd).sort((a, b) => Number(a) - Number(b))) {
+      const p = path.join(rd, aid, 'index.html');
+      if (!fs.existsSync(p)) continue;
+      const rel = `info/detail/${cat}/${aid}/index.html`;
+      const id = `info/detail/${cat}/${aid}`;
+      if (detailDocIds.has(id)) continue;
+      detailFiles.push(rel);
+      detailSourceRoot.set(rel, recoveredRoot);
+      detailDocIds.add(id);
+      if (!articleIdToDocId.has(aid)) articleIdToDocId.set(aid, id);
+    }
   }
 }
 
@@ -319,26 +336,36 @@ function text(s) {
   if (SAFE_TEXT.test(t) && !/^\s*([-+>]|\d+[.)])/.test(t)) return t;
   return jsString(t);
 }
-function styleObject(css) {
+function styleObject(css, fromRel) {
   const out = [];
   for (const decl of css.split(';')) {
     const i = decl.indexOf(':');
     if (i < 0) continue;
     const k = decl.slice(0, i).trim();
-    const v = decl.slice(i + 1).trim();
+    let v = decl.slice(i + 1).trim();
     if (!k) continue;
+    if (/url\(/i.test(v)) {
+      v = v.replace(/url\(\s*(['"]?)(\/(?:info\/u|common\/img|search\/img)\/[^'")]+)\1\s*\)/gi, (_, q, p) => {
+        const res = resolveArchiveAsset(p, fromRel);
+        if (res && !res.missing) {
+          copyWebImage(res);
+          return `url("${baseUrl}img/${res.rel}")`;
+        }
+        return 'none';
+      });
+    }
     const key = k.startsWith('--') ? JSON.stringify(k) : k.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
     out.push(`${/^[A-Za-z]\w*$/.test(key) ? key : JSON.stringify(key)}: ${JSON.stringify(v)}`);
   }
   return `{{${out.join(', ')}}}`;
 }
-function attrs(n, skip = []) {
+function attrs(n, skip = [], fromRel = '') {
   const out = [];
   for (const a of n.attrs || []) {
     if (skip.includes(a.name) || SKIP_ATTR.has(a.name) || a.name.startsWith('on') || a.name.includes(':')) continue;
     const name = RENAME[a.name] || a.name;
     const rawVal = a.value;
-    if (a.name === 'style') out.push(`style=${styleObject(rawVal)}`);
+    if (a.name === 'style') out.push(`style=${styleObject(rawVal, fromRel)}`);
     else if (a.name === 'selected' || a.name === 'checked' || a.name === 'disabled') {
       if (a.name === 'selected') continue; // select uses defaultValue
       out.push(`${a.name}={true}`);
@@ -387,7 +414,7 @@ function jsx(n, fromRel) {
   if (tag === 'a') {
     const rawHref = attr(n, 'direct-link') || attr(n, 'href');
     const r = resolveLink(rawHref, fromRel);
-    const rest = attrs(n, ['href', 'target']);
+    const rest = attrs(n, ['href', 'target'], fromRel);
     if (r.kind === 'page') return `<Link to=${JSON.stringify(r.to)}${rest}>${kids()}</Link>`;
     if (r.kind === 'special') return `<a href=${JSON.stringify(r.to)} target="_blank" rel="noopener noreferrer"${rest}>${kids()}</a>`;
     if (r.kind === 'manual') {
@@ -428,7 +455,7 @@ function jsx(n, fromRel) {
   if (tag === 'img') {
     const src = attr(n, 'src') || attr(n, 'data-src');
     const r = resolveArchiveAsset(src, fromRel);
-    const rest = attrs(n, ['src', 'data-src', 'data-sp']);
+    const rest = attrs(n, ['src', 'data-src', 'data-sp'], fromRel);
     if (!r) return '';
     if (r.missing) {
       note(report.missingImages, r.missing, fromRel);
@@ -438,11 +465,11 @@ function jsx(n, fromRel) {
     return `<Img src=${JSON.stringify(r.rel)}${rest} />`;
   }
 
-  if (VOID.has(tag)) return `<${tag}${attrs(n)} />`;
+  if (VOID.has(tag)) return `<${tag}${attrs(n, [], fromRel)} />`;
   if (tag === 'table' && !(n.childNodes || []).some((c) => c.tagName === 'tbody' || c.tagName === 'thead')) {
-    return `<table${attrs(n)}><tbody>${kids()}</tbody></table>`;
+    return `<table${attrs(n, [], fromRel)}><tbody>${kids()}</tbody></table>`;
   }
-  return `<${tag}${attrs(n)}>${kids()}</${tag}>`;
+  return `<${tag}${attrs(n, [], fromRel)}>${kids()}</${tag}>`;
 }
 
 // ---- read SOURCES.tsv ---------------------------------------------------------------------
@@ -573,7 +600,8 @@ for (const rel of detailFiles) {
   const cat = Number(m[1]);
   const aid = m[2];
   const id = docIdOf(rel);
-  const doc = parse(readMaybeGz(path.join(archRoot, rel)));
+  const srcRoot = detailSourceRoot.get(rel) || archRoot;
+  const doc = parse(readMaybeGz(path.join(srcRoot, rel)));
   const titleNode = find(doc, (x) => x.tagName === 'div' && hasClass(x, 'informationTitleInr'));
   const dateNode = titleNode ? find(titleNode, (x) => x.tagName === 'span' && hasClass(x, 'date')) : null;
   const iconNode = titleNode ? find(titleNode, (x) => x.tagName === 'span' && hasClass(x, 'infoIcon')) : null;
@@ -598,7 +626,8 @@ for (const rel of detailFiles) {
     }
   }
   const body = detailRoot ? jsx(detailRoot, rel) : '';
-  writeMdxDoc(id, '/' + id, title, `<div className="contents members-info-detail">\n${body}\n</div>`, `Ported from archive/${rel} by tools/port.mjs`);
+  const srcPrefix = srcRoot === recoveredRoot ? 'recovered' : 'archive';
+  writeMdxDoc(id, '/' + id, title, `<div className="contents members-info-detail">\n${body}\n</div>`, `Ported from ${srcPrefix}/${rel} by tools/port.mjs`);
   if (sourcesMap.has(rel)) dates[id] = sourcesMap.get(rel);
 
   const infoBodyNode = find(doc, (x) => x.tagName === 'div' && hasClass(x, 'informationBody'));

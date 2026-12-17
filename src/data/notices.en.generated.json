@@ -3254,6 +3254,15 @@
         "title": "Obtain Massive Experience points! 'Board Quest Festa'"
       },
       {
+        "id": "2260",
+        "cat": 2,
+        "docId": "info/detail/2/2260",
+        "date": "2018/07/12",
+        "icon": "event",
+        "important": false,
+        "title": "Hobgoblin Subjugation Count Results Announced! \"Midsummer! Lestania Summer Party!\""
+      },
+      {
         "id": "2284",
         "cat": 4,
         "docId": "info/detail/4/2284",
@@ -3720,6 +3729,15 @@
         "icon": "event",
         "important": false,
         "title": "Season 3.2 Update Commemorative Login Bonus"
+      },
+      {
+        "id": "2125",
+        "cat": 0,
+        "docId": "info/detail/0/2125",
+        "date": "2018/04/12",
+        "icon": "event",
+        "important": false,
+        "title": "[Finally Implemented] Mandragora Design Contest Grand Prize Winners"
       },
       {
         "id": "2123",
@@ -7448,6 +7466,15 @@
         "title": "\"DDON for New Year's too!\" Get Internet Cafe Original Weapons"
       },
       {
+        "id": "505",
+        "cat": 1,
+        "docId": "info/detail/1/505",
+        "date": "2015/12/15",
+        "icon": "service",
+        "important": false,
+        "title": "Temporary Suspension of Random Reward Acquisition and \"Reward Support Course\" Sales"
+      },
+      {
         "id": "479",
         "cat": 3,
         "docId": "info/detail/3/479",
@@ -7475,6 +7502,15 @@
         "title": "[Cast Information Updated] December 13th DDON TV \"Season 1.2 Update Pre-Launch SP\""
       },
       {
+        "id": "463",
+        "cat": 0,
+        "docId": "info/detail/0/463",
+        "date": "2015/11/27",
+        "icon": "notice",
+        "important": true,
+        "title": "\"DDON Development & Operations Report (2015/11/27 Issue)\" Published!"
+      },
+      {
         "id": "447",
         "cat": 2,
         "docId": "info/detail/2/447",
@@ -7500,6 +7536,15 @@
         "icon": "event",
         "important": false,
         "title": "First-Time Clear Selection Rewards Renewed! Recommended World Quests This Week"
+      },
+      {
+        "id": "420",
+        "cat": 1,
+        "docId": "info/detail/1/420",
+        "date": "2015/11/12",
+        "icon": "service",
+        "important": false,
+        "title": "Regarding Season 1.1 Highest-Performance Equipment"
       },
       {
         "id": "419",
@@ -7538,6 +7583,15 @@
         "title": "\"Meet an Arisen Stronger Than Me!\" Login Campaign Held"
       },
       {
+        "id": "382",
+        "cat": 1,
+        "docId": "info/detail/1/382",
+        "date": "2015/10/26",
+        "icon": "service",
+        "important": false,
+        "title": "\"Dragon's Dogma Online Development & Operations Report\" Published!"
+      },
+      {
         "id": "370",
         "cat": 1,
         "docId": "info/detail/1/370",
@@ -7572,6 +7626,15 @@
         "icon": "event",
         "important": false,
         "title": "[From September 25] Crucible of Monsters Held! Obtain High-Performance Equipment"
+      },
+      {
+        "id": "292",
+        "cat": 0,
+        "docId": "info/detail/0/292",
+        "date": "2015/09/18",
+        "icon": "notice",
+        "important": false,
+        "title": "A Must-See! Useful Gameplay Information"
       },
       {
         "id": "205",
@@ -8566,6 +8629,42 @@
         "title": "[Season 1.3] Guide to Crafting Equivalent LV60 Equipment ~The Path to the Strongest~"
       },
       {
+        "id": "505",
+        "cat": 1,
+        "docId": "info/detail/1/505",
+        "date": "2015/12/15",
+        "icon": "service",
+        "important": false,
+        "title": "Temporary Suspension of Random Reward Acquisition and \"Reward Support Course\" Sales"
+      },
+      {
+        "id": "463",
+        "cat": 0,
+        "docId": "info/detail/0/463",
+        "date": "2015/11/27",
+        "icon": "notice",
+        "important": true,
+        "title": "\"DDON Development & Operations Report (2015/11/27 Issue)\" Published!"
+      },
+      {
+        "id": "420",
+        "cat": 1,
+        "docId": "info/detail/1/420",
+        "date": "2015/11/12",
+        "icon": "service",
+        "important": false,
+        "title": "Regarding Season 1.1 Highest-Performance Equipment"
+      },
+      {
+        "id": "382",
+        "cat": 1,
+        "docId": "info/detail/1/382",
+        "date": "2015/10/26",
+        "icon": "service",
+        "important": false,
+        "title": "\"Dragon's Dogma Online Development & Operations Report\" Published!"
+      },
+      {
         "id": "370",
         "cat": 1,
         "docId": "info/detail/1/370",
@@ -8573,6 +8672,15 @@
         "icon": "demand",
         "important": false,
         "title": "Issue Where the Acceptance Conditions for \"Deep Dunan Forest Trial: White Calamity\" are Incorrect"
+      },
+      {
+        "id": "292",
+        "cat": 0,
+        "docId": "info/detail/0/292",
+        "date": "2015/09/18",
+        "icon": "notice",
+        "important": false,
+        "title": "A Must-See! Useful Gameplay Information"
       },
       {
         "id": "266",
@@ -10503,6 +10611,15 @@
         "title": "Obtain Massive Experience points! 'Board Quest Festa'"
       },
       {
+        "id": "2260",
+        "cat": 2,
+        "docId": "info/detail/2/2260",
+        "date": "2018/07/12",
+        "icon": "event",
+        "important": false,
+        "title": "Hobgoblin Subjugation Count Results Announced! \"Midsummer! Lestania Summer Party!\""
+      },
+      {
         "id": "2271",
         "cat": 2,
         "docId": "info/detail/2/2271",
@@ -10942,6 +11059,15 @@
         "icon": "event",
         "important": false,
         "title": "Season 3.2 Update Commemorative Login Bonus"
+      },
+      {
+        "id": "2125",
+        "cat": 0,
+        "docId": "info/detail/0/2125",
+        "date": "2018/04/12",
+        "icon": "event",
+        "important": false,
+        "title": "[Finally Implemented] Mandragora Design Contest Grand Prize Winners"
       },
       {
         "id": "2123",
