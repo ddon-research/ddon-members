@@ -977,6 +977,44 @@ main[class*='docMainContainer'] > .container > .row > .col { padding: 0; max-wid
 }
 .pm-main code { background: #262523; color: #dcd6c4; border: 1px solid #3c3a36; padding: 1px 5px; }
 
+.community-reconstructed-notice {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  background: rgba(181, 146, 86, 0.12);
+  border: 1px solid #8a6e3e;
+  border-left: 4px solid #c5a468;
+  color: #e6dcc8;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.community-reconstructed-notice strong {
+  color: #f4d38a;
+}
+.community-reconstructed-notice code {
+  background: rgba(0, 0, 0, 0.35);
+  color: #e6dcc8;
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+.informationBody table.community-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 18px;
+  background: #1a1917;
+  color: #dcd6c4;
+}
+.informationBody table.community-table th,
+.informationBody table.community-table td {
+  border: 1px solid #3c3a36;
+  padding: 6px 10px;
+  text-align: left;
+  font-size: 13px;
+}
+.informationBody table.community-table th {
+  background: #2b2722;
+  color: #f0d79a;
+}
+
 /* ---- narrow widths ---- */
 @media (max-width: 996px) {
   html { background: #191919; }

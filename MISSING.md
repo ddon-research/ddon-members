@@ -693,7 +693,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/img/launcher_inquiry_rq.jpg` | support/inquiry.html |
 | `/support/img/launcher_support_qr.gif` | support/inquiry.html |
 
-## Missing pages (113)
+## Missing pages (94)
 
 | target | referenced by |
 | --- | --- |
@@ -717,35 +717,16 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/info/detail/1/1973` | info/detail/2/1972/index.html |
 | `/info/detail/1/371` | info/detail/2/427/index.html, info/detail/2/447/index.html, info/detail/2/660/index.html, info/detail/2/688/index.html, info/detail/2/794/index.html (+1 more) |
 | `/info/detail/1/389` | info/detail/0/422/index.html |
-| `/info/detail/1/448` | info/detail/2/447/index.html |
-| `/info/detail/1/481` | info/detail/3/479/index.html |
 | `/info/detail/2/1029` | info/detail/2/970/index.html |
 | `/info/detail/2/1183` | info/detail/2/1170/index.html |
-| `/info/detail/2/1186` | info/detail/2/1170/index.html |
 | `/info/detail/2/1195` | info/detail/2/1170/index.html |
-| `/info/detail/2/1204` | info/detail/2/1192/index.html |
-| `/info/detail/2/1226` | info/detail/2/1239/index.html |
 | `/info/detail/2/1676` | info/detail/2/1682/index.html |
-| `/info/detail/2/1696` | info/detail/2/1698/index.html, info/detail/2/1699/index.html |
-| `/info/detail/2/1906` | info/detail/2/1915/index.html |
-| `/info/detail/2/2006` | info/detail/2/2007/index.html |
 | `/info/detail/2/2078` | info/detail/2/2057/index.html |
 | `/info/detail/2/2136` | info/detail/2/2130/index.html |
-| `/info/detail/2/2196` | info/detail/2/2295/index.html |
 | `/info/detail/2/2260%231` | info/detail/2/2260/index.html |
-| `/info/detail/2/400` | info/detail/2/401/index.html |
 | `/info/detail/2/418` | info/detail/0/422/index.html |
 | `/info/detail/2/421` | info/detail/0/422/index.html |
-| `/info/detail/2/643` | info/detail/2/651/index.html |
-| `/info/detail/2/750` | info/detail/2/752/index.html |
-| `/info/detail/2/751` | info/detail/2/752/index.html |
-| `/info/detail/2/818` | info/detail/2/819/index.html |
-| `/info/detail/2/861` | info/detail/2/851/index.html |
-| `/info/detail/2/887` | info/detail/2/896/index.html |
-| `/info/detail/2/895` | info/detail/2/896/index.html, info/detail/2/897/index.html |
-| `/info/detail/2/898` | info/detail/2/896/index.html |
 | `/info/detail/3/507` | info/detail/1/505/index.html |
-| `/info/detail/4/425` | info/detail/4/439/index.html |
 | `/info/u/image/1126_11.jpg` | info/detail/1/1126/index.html |
 | `/info/u/image/2327_1.jpg` | info/detail/2/2327/index.html |
 | `/info/u/image/2327_2.jpg` | info/detail/2/2327/index.html |
@@ -811,7 +792,7 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `/support/qa/a7.html` | support/qa/search.html |
 | `/support/qa/a9.html` | support/qa/search.html |
 
-## External links (redirected to Wayback Machine) (207)
+## External links (redirected to Wayback Machine) (209)
 
 | target | referenced by |
 | --- | --- |
@@ -878,6 +859,8 @@ Written by `npm run port` (`tools/port.mjs`); the archive never captured these a
 | `http://www2.elecom.co.jp/peripheral/full-keyboard/tk-fcm062/` | info/detail/0/24/index.html, info/detail/4/24/index.html |
 | `https://capcom-netcatcher.com` | info/detail/2/2667/index.html |
 | `https://cp.dd-on.jp/vote2017` | info/detail/2/1681/index.html |
+| `https://ddon-research.github.io/ddon-manual/` | info/detail/2/750/index.html |
+| `https://ddon-research.github.io/ddon-netcafe/` | info/detail/4/425/index.html |
 | `https://event.dd-on.jp/overlord_collabo_game/` | info/detail/2/1961/index.html |
 | `https://expo.nikkeibp.co.jp/tgs/2018/` | info/detail/4/2369/index.html |
 | `https://freshlive.tv/capcomchannel/143515` | info/detail/4/1690/index.html |
